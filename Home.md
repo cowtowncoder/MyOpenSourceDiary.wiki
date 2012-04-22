@@ -6,4 +6,4 @@ This is my public record of Open Source activities.
 
 ### April
 
-* [Week of 16. 4. 2012](WeekOf2012_04_16)
+* [Week of 16. 4. 2012](wiki/WeekOf2012_04_16)
