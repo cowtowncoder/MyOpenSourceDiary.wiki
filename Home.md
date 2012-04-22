@@ -1,1 +1,9 @@
-Welcome to the MyOpenSourceDiary wiki!
+# Open Source Diary of @cowtowncoder
+
+This is my public record of Open Source activities.
+
+## 2012
+
+### April
+
+* [Week of 16. 4. 2012](WeekOf201210604)
