@@ -10,3 +10,8 @@ This is my public record of Open Source activities.
 * [Week of 23. 4. 2012](wiki/WeekOf2012-04-23): Jackson fixes, 2.0.1 release; ClassMate progress
 * [Week of 30. 4. 2012](wiki/WeekOf2012-04-30): Jackson fixes, 1.9.7 release; YAML plug-in 2.0.0
 
+### May
+
+* [Week of 7. 5. 2012](wiki/WeekOf2012-05-07): Minor Async HTTP Client cleanup
+* [Week of 14. 5. 2012](wiki/WeekOf2012-05-14): Jackson 2.0.2 releases
+
