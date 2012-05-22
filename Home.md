@@ -13,5 +13,5 @@ This is my public record of Open Source activities.
 ### May
 
 * [Week of 7. 5. 2012](wiki/WeekOf2012-05-07): Minor Async HTTP Client cleanup
-* [Week of 14. 5. 2012](wiki/WeekOf2012-05-14): Jackson 2.0.2 releases
-
+* [Week of 14. 5. 2012](wiki/WeekOf2012-05-14): Jackson 2.0.2 releases, Ning/compress work
+* [Week of 21. 5. 2012](wiki/WeekOf2012-05-21): ...
