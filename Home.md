@@ -19,3 +19,6 @@ This is my public record of Open Source activities.
 ### June
 
 * [Week of 11. 6. 2012](wiki/WeekOf2012-06-11): Streaming binary handling for Jackson, modules
+* Week of Vacation -- no activities beyond some email exchanges
+* [Week of 25. 6. 2012](wiki/WeekOf2012-06-25): Jackson 2.0.4 updates, completing binary handling, initial draft of Jackson 2.1 scope
+
