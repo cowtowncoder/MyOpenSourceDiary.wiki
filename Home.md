@@ -4,6 +4,15 @@ This is my public record of Open Source activities.
 
 ## 2012
 
+### August
+
+* Week of 22. 8. 2016:
+    * Released Jackson 2.7.7 patch
+* Week of 29. 8. 2016:
+    * Released Jackson 2.8.2
+
+## 2012
+
 ### April
 
 * [Week of 16. 4. 2012](wiki/WeekOf2012_04_16): starting Diary, minor Woodstox fixes
