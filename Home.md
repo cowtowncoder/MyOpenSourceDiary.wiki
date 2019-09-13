@@ -2,7 +2,16 @@
 
 This is my public record of Open Source activities.
 
-## 2012
+## 2019
+
+### September
+
+* Week of 9. 9. 2019
+    * Joined Tidelift as Lifter, subscribed the first packages
+    * Furious work towards Jackson 2.10 release
+    * BufferRecycler fixes for Aalto, Woodstox
+
+## 2018
 
 ### August
 
