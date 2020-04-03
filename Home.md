@@ -2,6 +2,12 @@
 
 This is my public record of Open Source activities.
 
+## 2020
+
+### March
+
+* Jackson 2.11.0.rc1 (first and probably only release candidate released
+
 ## 2019
 
 ### September
