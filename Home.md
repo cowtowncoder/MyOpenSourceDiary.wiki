@@ -6,7 +6,13 @@ This is my public record of Open Source activities.
 
 ### March
 
-* Jackson 2.11.0.rc1 (first and probably only release candidate released
+* Jackson 2.11.0.rc1 (first and only release candidate)
+
+### April
+
+* Week of 21.4 2020: [Jackson 2.11](https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.11) released!
+
+-----
 
 ## 2019
 
@@ -17,6 +23,8 @@ This is my public record of Open Source activities.
     * Furious work towards Jackson 2.10 release
     * BufferRecycler fixes for Aalto, Woodstox
 
+-----
+
 ## 2018
 
 ### August
@@ -25,6 +33,8 @@ This is my public record of Open Source activities.
     * Released Jackson 2.7.7 patch
 * Week of 29. 8. 2016:
     * Released Jackson 2.8.2
+
+-----
 
 ## 2012
 
