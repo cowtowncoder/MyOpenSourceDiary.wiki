@@ -2,6 +2,16 @@
 
 This is my public record of Open Source activities.
 
+## 2021
+
+(way too incomplete, partly due to starting my new job at DataStax in July)
+
+### November
+
+* 2021-11-20: Woodstox 6.2.7 release
+
+
+
 ## 2020
 
 ### March
