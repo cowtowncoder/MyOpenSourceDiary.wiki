@@ -10,7 +10,9 @@ This is my public record of Open Source activities.
 
 * 2021-11-20: Woodstox 6.2.7 release
 
+### September
 
+* 2021-09-30: Jackson 2.13.0 release -- right at the end of Q3 (time crunch)
 
 ## 2020
 
