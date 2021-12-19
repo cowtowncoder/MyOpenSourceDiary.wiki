@@ -6,6 +6,13 @@ This is my public record of Open Source activities.
 
 (way too incomplete, partly due to starting my new job at DataStax in July)
 
+### December
+
+* 2021-12-15: Jackson 2.12.6 patch (last 2.12)
+    * 1 CVE
+* 2021-12-19: Jackson 2.13.1 patch
+    * Same CVE as 2.12.6
+
 ### November
 
 * 2021-11-20: Woodstox 6.2.7 release
