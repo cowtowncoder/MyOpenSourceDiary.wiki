@@ -12,7 +12,7 @@ This is my public record of Open Source activities.
     * 1 CVE
 * 2021-12-18: Jackson 2.13.1 patch
     * Same CVE as 2.12.6
-* 2021-12-19: Blogged about "Jackson & log4j/Logback"
+* 2021-12-19: Blogged about "Jackson & log4j/Logback"; sent an email about CVE/sec-issue DB#3328
 
 ### November
 
