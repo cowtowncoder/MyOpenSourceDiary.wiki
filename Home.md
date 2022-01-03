@@ -24,7 +24,9 @@ This is my public record of Open Source activities.
 * 2021-12-19: Blogged about "Jackson & log4j/Logback"; sent an email about CVE/sec-issue DB#3328
 * 2021-12-26: Fixed a few issues from TODO list, thanks to being snowed in
 * 2021-12-27: more of the same
-* 2021-12-31: https://github.com/FasterXML/jackson-core/pull/732: Maven wrapper for `jackson-core`
+* 2021-12-31:
+    * https://github.com/FasterXML/jackson-core/pull/732: Maven wrapper for `jackson-core`
+    * Blog:https://cowtowncoder.medium.com/converting-between-java-util-uuid-and-byte-d53042789620
 
 ### November
 
