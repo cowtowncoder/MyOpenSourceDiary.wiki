@@ -4,6 +4,11 @@ This is my public record of Open Source activities.
 
 ## 2022
 
+### January
+
+* 2022-01-02: Work on issues from TODO list
+    * (core) https://github.com/FasterXML/jackson-core/pull/729 -- `TokenFilter`, empty Array / Object PR
+
 -----
 
 ## 2021
