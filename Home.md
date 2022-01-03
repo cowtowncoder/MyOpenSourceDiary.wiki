@@ -8,6 +8,7 @@ This is my public record of Open Source activities.
 
 * 2022-01-02: Work on issues from TODO list
     * (core) https://github.com/FasterXML/jackson-core/issues/715 -- `TokenFilter`, empty Array / Object filtering
+    * (core) https://github.com/FasterXML/jackson-core/issues/733 -- Add `StreamReadCapability.EXACT_FLOATS` to indicate whether parser reports exact floating-point values or not
 
 -----
 
