@@ -10,7 +10,9 @@ This is my public record of Open Source activities.
     * (core) https://github.com/FasterXML/jackson-core/issues/715 -- `TokenFilter`, empty Array / Object filtering
     * (core) https://github.com/FasterXML/jackson-core/issues/733 -- Add `StreamReadCapability.EXACT_FLOATS` to indicate whether parser reports exact floating-point values or not
 * 2022-01-09: (sunday) Some more minor work:
-    * Merged https://github.com/FasterXML/jackson-modules-base/pull/162 -- Blackbird, fix classloader for Java 17
+    * Merged
+         * https://github.com/FasterXML/jackson-modules-base/pull/162 -- Blackbird, fix classloader for Java 17
+         * https://github.com/FasterXML/jackson-jr/issues/91 -- jackson-jr, Enum + `@JsonCreator` / `@JsonValue`
 
 -----
 
