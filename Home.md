@@ -13,6 +13,8 @@ This is my public record of Open Source activities.
     * Merged
          * https://github.com/FasterXML/jackson-modules-base/pull/162 -- Blackbird, fix classloader for Java 17
          * https://github.com/FasterXML/jackson-jr/issues/91 -- jackson-jr, Enum + `@JsonCreator` / `@JsonValue`
+* 2022-01-12: (wed) Bit of work
+    * [dataformats-text#303](../../jackson-dataformats-text/issues/303): Update to SnakeYAML 1.30
 
 -----
 
