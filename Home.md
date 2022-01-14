@@ -15,6 +15,8 @@ This is my public record of Open Source activities.
          * https://github.com/FasterXML/jackson-jr/issues/91 -- jackson-jr, Enum + `@JsonCreator` / `@JsonValue`
 * 2022-01-12: (wed) Bit of work
     * [dataformats-text#303](../../jackson-dataformats-text/issues/303): Update to SnakeYAML 1.30
+* 2022-01-13: (thu) Woodstox 6.2.8 release after module-info fix
+* 2022-01-14: (fri) Aalto 1.3.1 release after merging PR: https://github.com/FasterXML/aalto-xml/pull/75
 
 -----
 
