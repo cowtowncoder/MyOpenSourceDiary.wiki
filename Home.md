@@ -19,6 +19,8 @@ This is my public record of Open Source activities.
 * 2022-01-14: (fri)
     * Aalto 1.3.1 release after merging PR: https://github.com/FasterXML/aalto-xml/pull/75
     * (databind) https://github.com/FasterXML/jackson-databind/issues/3369 -- Enum from Object fail (14-Jan-2022)
+* 2022-01-15: (sat)
+    * Add `StreamReadCapability.EXACT_FLOATS` defaults to binary formats (part via PR, part I had to add)
 
 
 -----
