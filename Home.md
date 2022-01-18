@@ -23,6 +23,8 @@ This is my public record of Open Source activities.
     * Add `StreamReadCapability.EXACT_FLOATS` defaults to binary formats (part via PR, part I had to add)
 * 2022-01-16: (sun)
     * Implement https://github.com/FasterXML/jackson-databind/issues/3373 -- writeTypeId with `null` ignored/skipped
+* 2022-01-17: (mon, MLK)
+    * Minor work on https://github.com/FasterXML/jackson-databind/issues/3352 -- Modules, setAccess(), Records
 
 
 -----
