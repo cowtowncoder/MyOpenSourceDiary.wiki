@@ -25,7 +25,8 @@ This is my public record of Open Source activities.
     * Implement https://github.com/FasterXML/jackson-databind/issues/3373 -- writeTypeId with `null` ignored/skipped
 * 2022-01-17: (mon, MLK)
     * Minor work on https://github.com/FasterXML/jackson-databind/issues/3352 -- Modules, setAccess(), Records
-
+* 2022-01-18: (tue)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/3368 -- SnakeCaseStrategy, mismatch?
 
 -----
 
