@@ -27,6 +27,7 @@ This is my public record of Open Source activities.
     * Minor work on https://github.com/FasterXML/jackson-databind/issues/3352 -- Modules, setAccess(), Records
 * 2022-01-18: (tue)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3368 -- SnakeCaseStrategy, mismatch?
+* 2022-01-24: (mon) -- minor work, merged a test improvement (`jackson-core`)
 
 -----
 
