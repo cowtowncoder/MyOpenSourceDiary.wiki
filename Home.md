@@ -28,6 +28,8 @@ This is my public record of Open Source activities.
 * 2022-01-18: (tue)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3368 -- SnakeCaseStrategy, mismatch?
 * 2022-01-24: (mon) -- minor work, merged a test improvement (`jackson-core`)
+* 2022-01-25: (tue) -- some more work
+    * https://github.com/FasterXML/jackson-databind/pull/3293 -- use `getParameterCount()` since JDK8 can be used
 
 -----
 
