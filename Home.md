@@ -30,6 +30,8 @@ This is my public record of Open Source activities.
 * 2022-01-24: (mon) -- minor work, merged a test improvement (`jackson-core`)
 * 2022-01-25: (tue) -- some more work
     * https://github.com/FasterXML/jackson-databind/pull/3293 -- use `getParameterCount()` since JDK8 can be used
+* 2022-01-26: (wed)
+    * https://github.com/FasterXML/jackson-modules-base/issues/152 -- Jakarta XML Bind annotation dep (2.13.2)
 
 -----
 
