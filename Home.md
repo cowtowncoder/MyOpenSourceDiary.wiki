@@ -34,6 +34,8 @@ This is my public record of Open Source activities.
     * https://github.com/FasterXML/jackson-modules-base/issues/152 -- Jakarta XML Bind annotation dep (2.13.2)
 * 2022-01-28: (fri)
     * https://github.com/FasterXML/jackson-bom/issues/46 -- Module-info, JDK-11 -> JDK-9
+* 2022-01-31: (mon)
+    * https://github.com/FasterXML/jackson-dataformats-text/issues/306 -- Error when generating/serializing keys with multilines and colon
 
 -----
 
