@@ -1,6 +1,6 @@
 # Open Source Diary of @cowtowncoder
 
-This is my public record of Open Source activities.
+This is my (woefully incomplete) public record of Open Source activities.
 
 ## 2022
 
