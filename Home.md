@@ -43,6 +43,10 @@ This is my (woefully incomplete) public record of Open Source activities.
     * https://github.com/FasterXML/jackson-dataformats-text/issues/308 -- CSV, default view, schema
 * 2022-02-13: (sun)
     * Release note updates wrt "Ion/#302" (fixed in 2.13.1), filed "databind#3397" (JsonNodeDeserializer, fixed in 2.13.0), links to README of `smile-format-specification` ("smile-format-specification#18")
+    * Investigation, thinking towards solving Performance/Security issues:
+        * [core#637](https://github.com/FasterXML/jackson-core/issues/637) -- Processing Limits for streaming API
+        * [core#736](https://github.com/FasterXML/jackson-core/issues/736) -- `JsonPointer`, excessive memory usage
+        * [databind#2816](https://github.com/FasterXML/jackson-databind/issues/2816) -- `UntypedObjectDeserializer`, recursion, OOME
 
 -----
 
