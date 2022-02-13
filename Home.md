@@ -39,6 +39,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 
 ### February
 
+* 2022-02-11: (fri)
+    * Met with nice folks of [OSTIF](https://ostif.org/) wrt Google's New OSS security effort ("SOS"?) -- https://security.googleblog.com/2021/10/introducing-secure-open-source-pilot.html
 * 2022-02-12: (sat)
     * https://github.com/FasterXML/jackson-dataformats-text/issues/308 -- CSV, default view, schema
 * 2022-02-13: (sun)
