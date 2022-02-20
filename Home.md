@@ -50,7 +50,7 @@ This is my (woefully incomplete) public record of Open Source activities.
         * [core#736](https://github.com/FasterXML/jackson-core/issues/736) -- `JsonPointer`, excessive memory usage
         * [databind#2816](https://github.com/FasterXML/jackson-databind/issues/2816) -- `UntypedObjectDeserializer`, recursion, OOME
 * 2022-02-20: (sun)
-    * ...
+    * Fixed https://github.com/FasterXML/smile-format-specification/issues/17 -- Smile spec expected handling of "unused" bits encoding
 
 -----
 
