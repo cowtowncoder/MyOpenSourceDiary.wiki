@@ -51,6 +51,10 @@ This is my (woefully incomplete) public record of Open Source activities.
         * [databind#2816](https://github.com/FasterXML/jackson-databind/issues/2816) -- `UntypedObjectDeserializer`, recursion, OOME
 * 2022-02-20: (sun)
     * Fixed https://github.com/FasterXML/smile-format-specification/issues/17 -- Smile spec expected handling of "unused" bits encoding
+* 2022-02-25: (fri)
+    * Added tests for https://github.com/FasterXML/jackson-dataformats-binary/issues/312 -- Names with `null` bytes colliding
+* 2022-02-26: (sat)
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/312 -- Names with `null` bytes colliding
 
 -----
 
