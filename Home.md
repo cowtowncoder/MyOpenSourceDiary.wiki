@@ -55,6 +55,7 @@ This is my (woefully incomplete) public record of Open Source activities.
     * Added tests for https://github.com/FasterXML/jackson-dataformats-binary/issues/312 -- Names with `null` bytes colliding
 * 2022-02-26: (sat)
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/312 -- Names with `null` bytes colliding
+    * Evaluated https://github.com/FasterXML/jackson-databind/issues/3404 and added a (passing) unit test (duplicate)
 
 -----
 
