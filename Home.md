@@ -10,11 +10,9 @@ This is my (woefully incomplete) public record of Open Source activities.
     * (core) https://github.com/FasterXML/jackson-core/issues/715 -- `TokenFilter`, empty Array / Object filtering
     * (core) https://github.com/FasterXML/jackson-core/issues/733 -- Add `StreamReadCapability.EXACT_FLOATS` to indicate whether parser reports exact floating-point values or not
 * 2022-01-09: (sunday) Some more minor work:
-    * Merged
-         * https://github.com/FasterXML/jackson-modules-base/pull/162 -- Blackbird, fix classloader for Java 17
-         * https://github.com/FasterXML/jackson-jr/issues/91 -- jackson-jr, Enum + `@JsonCreator` / `@JsonValue`
-* 2022-01-12: (wed) Bit of work
-    * [dataformats-text#303](../../jackson-dataformats-text/issues/303): Update to SnakeYAML 1.30
+    * Merged https://github.com/FasterXML/jackson-modules-base/pull/162 -- Blackbird, fix classloader for Java 17
+    * Merged https://github.com/FasterXML/jackson-jr/issues/91 -- jackson-jr, Enum + `@JsonCreator` / `@JsonValue`
+* 2022-01-12: (wed [dataformats-text#303](../../jackson-dataformats-text/issues/303): Update to SnakeYAML 1.30
 * 2022-01-13: (thu) Woodstox 6.2.8 release after module-info fix
 * 2022-01-14: (fri)
     * Aalto 1.3.1 release after merging PR: https://github.com/FasterXML/aalto-xml/pull/75
@@ -32,10 +30,8 @@ This is my (woefully incomplete) public record of Open Source activities.
     * https://github.com/FasterXML/jackson-databind/pull/3293 -- use `getParameterCount()` since JDK8 can be used
 * 2022-01-26: (wed)
     * https://github.com/FasterXML/jackson-modules-base/issues/152 -- Jakarta XML Bind annotation dep (2.13.2)
-* 2022-01-28: (fri)
-    * https://github.com/FasterXML/jackson-bom/issues/46 -- Module-info, JDK-11 -> JDK-9
-* 2022-01-31: (mon)
-    * https://github.com/FasterXML/jackson-dataformats-text/issues/306 -- Error when generating/serializing keys with multilines and colon
+* 2022-01-28: (fri) https://github.com/FasterXML/jackson-bom/issues/46 -- Module-info, JDK-11 -> JDK-9
+* 2022-01-31: (mon) https://github.com/FasterXML/jackson-dataformats-text/issues/306 -- Error when generating/serializing keys with multilines and colon
 
 ### February
 
@@ -58,7 +54,9 @@ This is my (woefully incomplete) public record of Open Source activities.
 ### March
 
 * 2022-03-02: (wed) https://github.com/FasterXML/jackson-databind/issues/3405 -- preliminary work (create issue, start branch) on `JSTEP-7`  / `DataTypeFeature`
-* 2022-03-04: (fri) https://github.com/FasterXML/jackson-databind/issues/3405 -- continue work
+* 2022-03-04: (fri)
+    * merged https://github.com/FasterXML/jackson-dataformats-binary/issues/311 -- `IonObjectMapper` does not throw JacksonException for some invalid Ion
+    * continue work on https://github.com/FasterXML/jackson-databind/issues/3405 -- `DataTypeFeature` scaffolding
 
 -----
 
