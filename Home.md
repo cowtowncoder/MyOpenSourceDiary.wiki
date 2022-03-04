@@ -39,10 +39,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 
 ### February
 
-* 2022-02-11: (fri)
-    * Met with nice folks of [OSTIF](https://ostif.org/) wrt Google's New OSS security effort ("SOS"?) -- https://security.googleblog.com/2021/10/introducing-secure-open-source-pilot.html
-* 2022-02-12: (sat)
-    * https://github.com/FasterXML/jackson-dataformats-text/issues/308 -- CSV, default view, schema
+* 2022-02-11: (fri) Met with nice folks of [OSTIF](https://ostif.org/) wrt Google's New OSS security effort ("SOS"?) -- https://security.googleblog.com/2021/10/introducing-secure-open-source-pilot.html
+* 2022-02-12: (sat) https://github.com/FasterXML/jackson-dataformats-text/issues/308 -- CSV, default view, schema
 * 2022-02-13: (sun)
     * Release note updates wrt "Ion/#302" (fixed in 2.13.1), filed "databind#3397" (JsonNodeDeserializer, fixed in 2.13.0), links to README of `smile-format-specification` ("smile-format-specification#18")
     * Investigation, thinking towards solving Performance/Security issues:
@@ -56,6 +54,11 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-02-26: (sat)
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/312 -- Names with `null` bytes colliding
     * Evaluated https://github.com/FasterXML/jackson-databind/issues/3404 and added a (passing) unit test (duplicate)
+
+### March
+
+* 2022-03-02: (wed) https://github.com/FasterXML/jackson-databind/issues/3405 -- preliminary work (create issue, start branch) on `JSTEP-7`  / `DataTypeFeature`
+* 2022-03-04: (fri) https://github.com/FasterXML/jackson-databind/issues/3405 -- continue work
 
 -----
 
