@@ -53,10 +53,13 @@ This is my (woefully incomplete) public record of Open Source activities.
 
 ### March
 
-* 2022-03-02: (wed) https://github.com/FasterXML/jackson-databind/issues/3405 -- preliminary work (create issue, start branch) on `JSTEP-7`  / `DataTypeFeature`
-* 2022-03-04: (fri)
+* 2022-03-02 (wed): https://github.com/FasterXML/jackson-databind/issues/3405 -- preliminary work (create issue, start branch) on `JSTEP-7`  / `DataTypeFeature`
+* 2022-03-04 (fri):
     * merged https://github.com/FasterXML/jackson-dataformats-binary/issues/311 -- `IonObjectMapper` does not throw JacksonException for some invalid Ion
     * continue work on https://github.com/FasterXML/jackson-databind/issues/3405 -- `DataTypeFeature` scaffolding
+* 2022-03-05 (sat): Bit of work on issue #3405 (see above)
+* 2022-03-06 (sun):
+    * Jackson 2.13.2 release! https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.13.2
 
 -----
 
