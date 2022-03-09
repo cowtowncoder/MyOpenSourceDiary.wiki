@@ -60,6 +60,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-03-05 (sat): Bit of work on issue #3405 (see above)
 * 2022-03-06 (sun):
     * Jackson 2.13.2 release! https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.13.2
+* 2022-03-08 (tue):
+    * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/20 -- JSON-P/jsr-353: missing `JsonValue` to `null`
 
 -----
 
