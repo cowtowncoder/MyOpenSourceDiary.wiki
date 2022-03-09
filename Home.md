@@ -62,6 +62,8 @@ This is my (woefully incomplete) public record of Open Source activities.
     * Jackson 2.13.2 release! https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.13.2
 * 2022-03-08 (tue):
     * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/20 -- JSON-P/jsr-353: missing `JsonValue` to `null`
+* 2022-03-09 (wed):
+    * https://github.com/FasterXML/jackson-databind/issues/3412: Revert earlier [databind#3293] for 2.13 to help with Android compatibility
 
 -----
 
