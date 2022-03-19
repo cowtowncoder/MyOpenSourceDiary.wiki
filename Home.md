@@ -64,6 +64,10 @@ This is my (woefully incomplete) public record of Open Source activities.
     * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/20 -- JSON-P/jsr-353: missing `JsonValue` to `null`
 * 2022-03-09 (wed):
     * https://github.com/FasterXML/jackson-databind/issues/3412: Revert earlier [databind#3293] for 2.13 to help with Android compatibility
+* 2022-03-17 (thu):
+    * Released 2.13.2 of Kotlin module
+* 2022-03-19 (sat):
+    * Major work on https://github.com/FasterXML/jackson-databind/issues/3405 -- `DatatypeFeature` -- finally
 
 -----
 
