@@ -72,6 +72,7 @@ This is my (woefully incomplete) public record of Open Source activities.
     * Implemented https://github.com/FasterXML/jackson-databind/issues/3421 -- Add `JsonNodeFeature.READ_NULL_PROPERTIES`
 * 2022-03-21 (mon): 
     * Merge fix for https://github.com/FasterXML/jackson-databind/issues/3419 -- `UnresolvedForwardReference` performance improvements
+    * Merged 2.13 fix for https://github.com/FasterXML/jackson-databind/issues/2816 -- Deep UntypedObjectDeserializer -- need to release a micro-patch
 
 -----
 
