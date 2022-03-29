@@ -73,8 +73,11 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-03-21 (mon): 
     * Merge fix for https://github.com/FasterXML/jackson-databind/issues/3419 -- `UnresolvedForwardReference` performance improvements
     * Merged 2.13 fix for https://github.com/FasterXML/jackson-databind/issues/2816 -- Deep UntypedObjectDeserializer -- need to release a micro-patch
-* 2022-03-24 (thu): 
-    * Released Jackson 2.13.2.1 micro-release for [CVE-2020-36518]
+* 2022-03-24 (thu): Released Jackson 2.13.2.1 micro-release for [CVE-2020-36518]
+* 2022-03-26 (sat): Released Jackson 2.12.6.1 micro-release for [CVE-2020-36518]
+* 2022-03-28 (mon):
+    * Released Jackson 2.13.2.2 micro-release to fix issues wrt GMM in 2.13.2.1
+    * Merged for Joda: https://github.com/FasterXML/jackson-datatype-joda/pull/125
 
 -----
 
