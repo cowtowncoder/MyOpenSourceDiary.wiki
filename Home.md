@@ -60,16 +60,11 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-03-05 (sat): Bit of work on issue #3405 (see above)
 * 2022-03-06 (sun):
     * Jackson 2.13.2 release! https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.13.2
-* 2022-03-08 (tue):
-    * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/20 -- JSON-P/jsr-353: missing `JsonValue` to `null`
-* 2022-03-09 (wed):
-    * https://github.com/FasterXML/jackson-databind/issues/3412: Revert earlier [databind#3293] for 2.13 to help with Android compatibility
-* 2022-03-17 (thu):
-    * Released 2.13.2 of Kotlin module
-* 2022-03-19 (sat):
-    * Major work on https://github.com/FasterXML/jackson-databind/issues/3405 -- `DatatypeFeature` -- finally
-* 2022-03-20 (sun):
-    * Implemented https://github.com/FasterXML/jackson-databind/issues/3421 -- Add `JsonNodeFeature.READ_NULL_PROPERTIES`
+* 2022-03-08 (tue): Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/20 -- JSON-P/jsr-353: missing `JsonValue` to `null`
+* 2022-03-09 (wed): https://github.com/FasterXML/jackson-databind/issues/3412: Revert earlier [databind#3293] for 2.13 to help with Android compatibility
+* 2022-03-17 (thu): Released 2.13.2 of Kotlin module
+* 2022-03-19 (sat): Major work on https://github.com/FasterXML/jackson-databind/issues/3405 -- `DatatypeFeature` -- finally
+* 2022-03-20 (sun): Implemented https://github.com/FasterXML/jackson-databind/issues/3421 -- Add `JsonNodeFeature.READ_NULL_PROPERTIES`
 * 2022-03-21 (mon): 
     * Merge fix for https://github.com/FasterXML/jackson-databind/issues/3419 -- `UnresolvedForwardReference` performance improvements
     * Merged 2.13 fix for https://github.com/FasterXML/jackson-databind/issues/2816 -- Deep UntypedObjectDeserializer -- need to release a micro-patch
@@ -78,6 +73,11 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-03-28 (mon):
     * Released Jackson 2.13.2.2 micro-release to fix issues wrt GMM in 2.13.2.1
     * Merged for Joda: https://github.com/FasterXML/jackson-datatype-joda/pull/125
+
+### April
+
+* 2022-04-01 (fri)
+    * Merged https://github.com/FasterXML/jackson-core/pull/744: (too long exception for BigDecimal parse)
 
 -----
 
