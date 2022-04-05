@@ -78,6 +78,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 
 * 2022-04-01 (fri)
     * Merged https://github.com/FasterXML/jackson-core/pull/744: (too long exception for BigDecimal parse)
+* 2022-04-05 (tue)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/3446 -- can't deserialize `java.lang.StringBuffer`
 
 -----
 
