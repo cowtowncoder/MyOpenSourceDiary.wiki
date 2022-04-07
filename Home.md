@@ -17,10 +17,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-01-14: (fri)
     * Aalto 1.3.1 release after merging PR: https://github.com/FasterXML/aalto-xml/pull/75
     * (databind) https://github.com/FasterXML/jackson-databind/issues/3369 -- Enum from Object fail (14-Jan-2022)
-* 2022-01-15: (sat)
-    * Add `StreamReadCapability.EXACT_FLOATS` defaults to binary formats (part via PR, part I had to add)
-* 2022-01-16: (sun)
-    * Implement https://github.com/FasterXML/jackson-databind/issues/3373 -- writeTypeId with `null` ignored/skipped
+* 2022-01-15: (sat): Add `StreamReadCapability.EXACT_FLOATS` defaults to binary formats (part via PR, part I had to add)
+* 2022-01-16: (sun): Implement https://github.com/FasterXML/jackson-databind/issues/3373 -- writeTypeId with `null` ignored/skipped
 * 2022-01-17: (mon, MLK)
     * Minor work on https://github.com/FasterXML/jackson-databind/issues/3352 -- Modules, setAccess(), Records
 * 2022-01-18: (tue)
@@ -81,6 +79,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-04-05 (tue)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3446 -- can't deserialize `java.lang.StringBuffer`
     * Backported https://github.com/FasterXML/jackson-databind/pull/3422 fix in 2.13.3
+* 2022-04-07 (thu)
+    * Merged  https://github.com/FasterXML/jackson-databind/pull/3445 -- Do not strip generic type from `Class<C>` when resolving `JavaType`
 
 -----
 
