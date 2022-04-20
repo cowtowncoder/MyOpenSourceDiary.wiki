@@ -81,6 +81,8 @@ This is my (woefully incomplete) public record of Open Source activities.
     * Backported https://github.com/FasterXML/jackson-databind/pull/3422 fix in 2.13.3
 * 2022-04-07 (thu)
     * Merged  https://github.com/FasterXML/jackson-databind/pull/3445 -- Do not strip generic type from `Class<C>` when resolving `JavaType`
+* 2022-04-20 (wed)
+    * Merged https://github.com/FasterXML/jackson-core/issues/750 -- Remove workaround for old issue with a particular double
 
 -----
 
