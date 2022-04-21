@@ -84,6 +84,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-04-20 (wed)
     * Merged https://github.com/FasterXML/jackson-core/issues/750 -- Remove workaround for old issue with a particular double
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3450 -- DeserializationProblemHandler is not working with wrapper type when returning null
+* 2022-04-21 (thu)
+    * Merged https://github.com/FasterXML/jackson-modules-java8/pull/240 -- `LocalDateDeserializer` should ue CoercionConfig
 
 -----
 
