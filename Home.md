@@ -43,8 +43,7 @@ This is my (woefully incomplete) public record of Open Source activities.
         * [databind#2816](https://github.com/FasterXML/jackson-databind/issues/2816) -- `UntypedObjectDeserializer`, recursion, OOME
 * 2022-02-20: (sun)
     * Fixed https://github.com/FasterXML/smile-format-specification/issues/17 -- Smile spec expected handling of "unused" bits encoding
-* 2022-02-25: (fri)
-    * Added tests for https://github.com/FasterXML/jackson-dataformats-binary/issues/312 -- Names with `null` bytes colliding
+* 2022-02-25: (fri) Added tests for https://github.com/FasterXML/jackson-dataformats-binary/issues/312 -- Names with `null` bytes colliding
 * 2022-02-26: (sat)
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/312 -- Names with `null` bytes colliding
     * Evaluated https://github.com/FasterXML/jackson-databind/issues/3404 and added a (passing) unit test (duplicate)
@@ -74,8 +73,7 @@ This is my (woefully incomplete) public record of Open Source activities.
 
 ### April
 
-* 2022-04-01 (fri)
-    * Merged https://github.com/FasterXML/jackson-core/pull/744: (too long exception for BigDecimal parse)
+* 2022-04-01 (fri): Merged https://github.com/FasterXML/jackson-core/pull/744: (too long exception for BigDecimal parse)
 * 2022-04-05 (tue)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3446 -- can't deserialize `java.lang.StringBuffer`
     * Backported https://github.com/FasterXML/jackson-databind/pull/3422 fix in 2.13.3
@@ -84,8 +82,10 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-04-20 (wed)
     * Merged https://github.com/FasterXML/jackson-core/issues/750 -- Remove workaround for old issue with a particular double
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3450 -- DeserializationProblemHandler is not working with wrapper type when returning null
-* 2022-04-21 (thu)
-    * Merged https://github.com/FasterXML/jackson-modules-java8/pull/240 -- `LocalDateDeserializer` should ue CoercionConfig
+* 2022-04-21 (thu): * Merged https://github.com/FasterXML/jackson-modules-java8/pull/240 -- `LocalDateDeserializer` should use CoercionConfig
+* 2022-04-24 (sun)
+    * Fixed https://github.com/FasterXML/aalto-xml/issues/78 -- Async parsing turns &quot; inside element content into apostrophe
+    * Release Aalto 1.3.2 with above fix
 
 -----
 
