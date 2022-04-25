@@ -86,6 +86,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-04-24 (sun)
     * Fixed https://github.com/FasterXML/aalto-xml/issues/78 -- Async parsing turns &quot; inside element content into apostrophe
     * Release Aalto 1.3.2 with above fix
+* 2022-04-25 (mon)
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/322 (to fix matching 317) -- Ion error handling
 
 -----
 
