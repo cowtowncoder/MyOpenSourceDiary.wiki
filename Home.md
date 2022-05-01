@@ -28,23 +28,22 @@ This is my (woefully incomplete) public record of Open Source activities.
     * https://github.com/FasterXML/jackson-databind/pull/3293 -- use `getParameterCount()` since JDK8 can be used
 * 2022-01-26: (wed)
     * https://github.com/FasterXML/jackson-modules-base/issues/152 -- Jakarta XML Bind annotation dep (2.13.2)
-* 2022-01-28: (fri) https://github.com/FasterXML/jackson-bom/issues/46 -- Module-info, JDK-11 -> JDK-9
-* 2022-01-31: (mon) https://github.com/FasterXML/jackson-dataformats-text/issues/306 -- Error when generating/serializing keys with multilines and colon
+* 2022-01-28 (fri): https://github.com/FasterXML/jackson-bom/issues/46 -- Module-info, JDK-11 -> JDK-9
+* 2022-01-31 (mon): https://github.com/FasterXML/jackson-dataformats-text/issues/306 -- Error when generating/serializing keys with multilines and colon
 
 ### February
 
-* 2022-02-11: (fri) Met with nice folks of [OSTIF](https://ostif.org/) wrt Google's New OSS security effort ("SOS"?) -- https://security.googleblog.com/2021/10/introducing-secure-open-source-pilot.html
-* 2022-02-12: (sat) https://github.com/FasterXML/jackson-dataformats-text/issues/308 -- CSV, default view, schema
+* 2022-02-11 (fri): Met with nice folks of [OSTIF](https://ostif.org/) wrt Google's New OSS security effort ("SOS"?) -- https://security.googleblog.com/2021/10/introducing-secure-open-source-pilot.html
+* 2022-02-12 (sat): https://github.com/FasterXML/jackson-dataformats-text/issues/308 -- CSV, default view, schema
 * 2022-02-13: (sun)
     * Release note updates wrt "Ion/#302" (fixed in 2.13.1), filed "databind#3397" (JsonNodeDeserializer, fixed in 2.13.0), links to README of `smile-format-specification` ("smile-format-specification#18")
     * Investigation, thinking towards solving Performance/Security issues:
         * [core#637](https://github.com/FasterXML/jackson-core/issues/637) -- Processing Limits for streaming API
         * [core#736](https://github.com/FasterXML/jackson-core/issues/736) -- `JsonPointer`, excessive memory usage
         * [databind#2816](https://github.com/FasterXML/jackson-databind/issues/2816) -- `UntypedObjectDeserializer`, recursion, OOME
-* 2022-02-20: (sun)
-    * Fixed https://github.com/FasterXML/smile-format-specification/issues/17 -- Smile spec expected handling of "unused" bits encoding
-* 2022-02-25: (fri) Added tests for https://github.com/FasterXML/jackson-dataformats-binary/issues/312 -- Names with `null` bytes colliding
-* 2022-02-26: (sat)
+* 2022-02-20 (sun): Fixed https://github.com/FasterXML/smile-format-specification/issues/17 -- Smile spec expected handling of "unused" bits encoding
+* 2022-02-25 (fri): Added tests for https://github.com/FasterXML/jackson-dataformats-binary/issues/312 -- Names with `null` bytes colliding
+* 2022-02-26 (sat):
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/312 -- Names with `null` bytes colliding
     * Evaluated https://github.com/FasterXML/jackson-databind/issues/3404 and added a (passing) unit test (duplicate)
 
@@ -77,8 +76,7 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-04-05 (tue)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3446 -- can't deserialize `java.lang.StringBuffer`
     * Backported https://github.com/FasterXML/jackson-databind/pull/3422 fix in 2.13.3
-* 2022-04-07 (thu)
-    * Merged  https://github.com/FasterXML/jackson-databind/pull/3445 -- Do not strip generic type from `Class<C>` when resolving `JavaType`
+* 2022-04-07 (thu): Merged  https://github.com/FasterXML/jackson-databind/pull/3445 -- Do not strip generic type from `Class<C>` when resolving `JavaType`
 * 2022-04-20 (wed)
     * Merged https://github.com/FasterXML/jackson-core/issues/750 -- Remove workaround for old issue with a particular double
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3450 -- DeserializationProblemHandler is not working with wrapper type when returning null
@@ -87,11 +85,15 @@ This is my (woefully incomplete) public record of Open Source activities.
     * Fixed https://github.com/FasterXML/aalto-xml/issues/78 -- Async parsing turns &quot; inside element content into apostrophe
     * Release Aalto 1.3.2 with above fix
 * 2022-04-25 (mon): Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/322 (to fix matching 317) -- Ion error handling
-* 2022-04-28 (thu)
-    * Added unit test for https://github.com/FasterXML/jackson-modules-java8/issues/234 -- Problem with Enum, `@JsonCreator`, parameter names
+* 2022-04-28 (thu): Added unit test for https://github.com/FasterXML/jackson-modules-java8/issues/234 -- Problem with Enum, `@JsonCreator`, parameter names
 * 2022-04-29 (fri)
     * Merged Woodstox PR for issue 242: `XMLEventReader` always returns the full content in text events, even if coalescing disabled
     * Merged https://github.com/FasterXML/jackson-modules-java8/pull/242 -- Fix InstantSerializer ignoring the JsonFormat shape
+
+### May
+
+* 2022-05-01 (sun)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/3417 -- Allow (de)serializing records using Bean(De)SerializerModifier even when reflection is unavailable
 
 -----
 
