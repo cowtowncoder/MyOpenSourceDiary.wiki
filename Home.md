@@ -97,6 +97,7 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-05-03 (tue)
     * https://github.com/FasterXML/jackson-core/pull/745 -- `jackson-core` Java minimum to Java 8
     * https://github.com/FasterXML/jackson-jr/issues/95 -- Java 8 baseline for `jackson-jr`
+    * https://github.com/FasterXML/jackson-databind/issues/3476 -- Implement `JsonNodeFeature.WRITE_NULL_PROPERTIES`
 
 -----
 
