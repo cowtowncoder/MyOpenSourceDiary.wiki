@@ -94,6 +94,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 
 * 2022-05-01 (sun)
     * Merged https://github.com/FasterXML/jackson-databind/pull/3417 -- Allow (de)serializing records using Bean(De)SerializerModifier even when reflection is unavailable
+* 2022-05-03 (tue)
+   * https://github.com/FasterXML/jackson-core/pull/745 -- `jackson-core` Java minimum to Java 8
 
 -----
 
