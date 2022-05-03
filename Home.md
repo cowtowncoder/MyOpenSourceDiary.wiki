@@ -12,24 +12,22 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-01-09: (sunday) Some more minor work:
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/162 -- Blackbird, fix classloader for Java 17
     * Merged https://github.com/FasterXML/jackson-jr/issues/91 -- jackson-jr, Enum + `@JsonCreator` / `@JsonValue`
-* 2022-01-12: (wed [dataformats-text#303](../../jackson-dataformats-text/issues/303): Update to SnakeYAML 1.30
+* 2022-01-12: (wed) [dataformats-text#303](../../jackson-dataformats-text/issues/303): Update to SnakeYAML 1.30
 * 2022-01-13: (thu) Woodstox 6.2.8 release after module-info fix
 * 2022-01-14: (fri)
     * Aalto 1.3.1 release after merging PR: https://github.com/FasterXML/aalto-xml/pull/75
     * (databind) https://github.com/FasterXML/jackson-databind/issues/3369 -- Enum from Object fail (14-Jan-2022)
-* 2022-01-15: (sat): Add `StreamReadCapability.EXACT_FLOATS` defaults to binary formats (part via PR, part I had to add)
-* 2022-01-16: (sun): Implement https://github.com/FasterXML/jackson-databind/issues/3373 -- writeTypeId with `null` ignored/skipped
-* 2022-01-17: (mon, MLK)
-    * Minor work on https://github.com/FasterXML/jackson-databind/issues/3352 -- Modules, setAccess(), Records
+* 2022-01-15: (sat) Add `StreamReadCapability.EXACT_FLOATS` defaults to binary formats (part via PR, part I had to add)
+* 2022-01-16: (sun) Implement https://github.com/FasterXML/jackson-databind/issues/3373 -- writeTypeId with `null` ignored/skipped
+* 2022-01-17: (mon, MLK) Minor work on https://github.com/FasterXML/jackson-databind/issues/3352 -- Modules, setAccess(), Records
 * 2022-01-18: (tue)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3368 -- SnakeCaseStrategy, mismatch?
 * 2022-01-24: (mon) -- minor work, merged a test improvement (`jackson-core`)
 * 2022-01-25: (tue) -- some more work
     * https://github.com/FasterXML/jackson-databind/pull/3293 -- use `getParameterCount()` since JDK8 can be used
-* 2022-01-26: (wed)
-    * https://github.com/FasterXML/jackson-modules-base/issues/152 -- Jakarta XML Bind annotation dep (2.13.2)
-* 2022-01-28 (fri): https://github.com/FasterXML/jackson-bom/issues/46 -- Module-info, JDK-11 -> JDK-9
-* 2022-01-31 (mon): https://github.com/FasterXML/jackson-dataformats-text/issues/306 -- Error when generating/serializing keys with multilines and colon
+* 2022-01-26: (wed) https://github.com/FasterXML/jackson-modules-base/issues/152 -- Jakarta XML Bind annotation dep (2.13.2)
+* 2022-01-28 (fri) https://github.com/FasterXML/jackson-bom/issues/46 -- Module-info, JDK-11 -> JDK-9
+* 2022-01-31 (mon) https://github.com/FasterXML/jackson-dataformats-text/issues/306 -- Error when generating/serializing keys with multilines and colon
 
 ### February
 
@@ -49,23 +47,21 @@ This is my (woefully incomplete) public record of Open Source activities.
 
 ### March
 
-* 2022-03-02 (wed): https://github.com/FasterXML/jackson-databind/issues/3405 -- preliminary work (create issue, start branch) on `JSTEP-7`  / `DataTypeFeature`
-* 2022-03-04 (fri):
-    * merged https://github.com/FasterXML/jackson-dataformats-binary/issues/311 -- `IonObjectMapper` does not throw JacksonException for some invalid Ion
+* 2022-03-02 (wed) https://github.com/FasterXML/jackson-databind/issues/3405 -- preliminary work (create issue, start branch) on `JSTEP-7`  / `DataTypeFeature`
+* 2022-03-04 (fri) merged https://github.com/FasterXML/jackson-dataformats-binary/issues/311 -- `IonObjectMapper` does not throw JacksonException for some invalid Ion
     * continue work on https://github.com/FasterXML/jackson-databind/issues/3405 -- `DataTypeFeature` scaffolding
-* 2022-03-05 (sat): Bit of work on issue #3405 (see above)
-* 2022-03-06 (sun):
-    * Jackson 2.13.2 release! https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.13.2
-* 2022-03-08 (tue): Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/20 -- JSON-P/jsr-353: missing `JsonValue` to `null`
-* 2022-03-09 (wed): https://github.com/FasterXML/jackson-databind/issues/3412: Revert earlier [databind#3293] for 2.13 to help with Android compatibility
-* 2022-03-17 (thu): Released 2.13.2 of Kotlin module
-* 2022-03-19 (sat): Major work on https://github.com/FasterXML/jackson-databind/issues/3405 -- `DatatypeFeature` -- finally
-* 2022-03-20 (sun): Implemented https://github.com/FasterXML/jackson-databind/issues/3421 -- Add `JsonNodeFeature.READ_NULL_PROPERTIES`
+* 2022-03-05 (sat) Bit of work on issue #3405 (see above)
+* 2022-03-06 (sun) Jackson 2.13.2 release! https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.13.2
+* 2022-03-08 (tue) Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/20 -- JSON-P/jsr-353: missing `JsonValue` to `null`
+* 2022-03-09 (wed) https://github.com/FasterXML/jackson-databind/issues/3412: Revert earlier [databind#3293] for 2.13 to help with Android compatibility
+* 2022-03-17 (thu) Released 2.13.2 of Kotlin module
+* 2022-03-19 (sat) Major work on https://github.com/FasterXML/jackson-databind/issues/3405 -- `DatatypeFeature` -- finally
+* 2022-03-20 (sun) Implemented https://github.com/FasterXML/jackson-databind/issues/3421 -- Add `JsonNodeFeature.READ_NULL_PROPERTIES`
 * 2022-03-21 (mon): 
     * Merge fix for https://github.com/FasterXML/jackson-databind/issues/3419 -- `UnresolvedForwardReference` performance improvements
     * Merged 2.13 fix for https://github.com/FasterXML/jackson-databind/issues/2816 -- Deep UntypedObjectDeserializer -- need to release a micro-patch
-* 2022-03-24 (thu): Released Jackson 2.13.2.1 micro-release for [CVE-2020-36518]
-* 2022-03-26 (sat): Released Jackson 2.12.6.1 micro-release for [CVE-2020-36518]
+* 2022-03-24 (thu) Released Jackson 2.13.2.1 micro-release for [CVE-2020-36518]
+* 2022-03-26 (sat) Released Jackson 2.12.6.1 micro-release for [CVE-2020-36518]
 * 2022-03-28 (mon):
     * Released Jackson 2.13.2.2 micro-release to fix issues wrt GMM in 2.13.2.1
     * Merged for Joda: https://github.com/FasterXML/jackson-datatype-joda/pull/125
@@ -80,20 +76,19 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-04-20 (wed)
     * Merged https://github.com/FasterXML/jackson-core/issues/750 -- Remove workaround for old issue with a particular double
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3450 -- DeserializationProblemHandler is not working with wrapper type when returning null
-* 2022-04-21 (thu): * Merged https://github.com/FasterXML/jackson-modules-java8/pull/240 -- `LocalDateDeserializer` should use CoercionConfig
+* 2022-04-21 (thu) Merged https://github.com/FasterXML/jackson-modules-java8/pull/240 -- `LocalDateDeserializer` should use CoercionConfig
 * 2022-04-24 (sun)
     * Fixed https://github.com/FasterXML/aalto-xml/issues/78 -- Async parsing turns &quot; inside element content into apostrophe
     * Release Aalto 1.3.2 with above fix
-* 2022-04-25 (mon): Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/322 (to fix matching 317) -- Ion error handling
-* 2022-04-28 (thu): Added unit test for https://github.com/FasterXML/jackson-modules-java8/issues/234 -- Problem with Enum, `@JsonCreator`, parameter names
+* 2022-04-25 (mon) Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/322 (to fix matching 317) -- Ion error handling
+* 2022-04-28 (thu) Added unit test for https://github.com/FasterXML/jackson-modules-java8/issues/234 -- Problem with Enum, `@JsonCreator`, parameter names
 * 2022-04-29 (fri)
     * Merged Woodstox PR for issue 242: `XMLEventReader` always returns the full content in text events, even if coalescing disabled
     * Merged https://github.com/FasterXML/jackson-modules-java8/pull/242 -- Fix InstantSerializer ignoring the JsonFormat shape
 
 ### May
 
-* 2022-05-01 (sun)
-    * Merged https://github.com/FasterXML/jackson-databind/pull/3417 -- Allow (de)serializing records using Bean(De)SerializerModifier even when reflection is unavailable
+* 2022-05-01 (sun) Merged https://github.com/FasterXML/jackson-databind/pull/3417 -- Allow (de)serializing records using Bean(De)SerializerModifier even when reflection is unavailable
 * 2022-05-03 (tue)
     * https://github.com/FasterXML/jackson-core/pull/745 -- `jackson-core` Java minimum to Java 8
     * https://github.com/FasterXML/jackson-jr/issues/95 -- Java 8 baseline for `jackson-jr`
