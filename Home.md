@@ -89,10 +89,11 @@ This is my (woefully incomplete) public record of Open Source activities.
 ### May
 
 * 2022-05-01 (sun) Merged https://github.com/FasterXML/jackson-databind/pull/3417 -- Allow (de)serializing records using Bean(De)SerializerModifier even when reflection is unavailable
-* 2022-05-03 (tue)
+* 2022-05-03 (tue, day-off)
     * https://github.com/FasterXML/jackson-core/pull/745 -- `jackson-core` Java minimum to Java 8
     * https://github.com/FasterXML/jackson-jr/issues/95 -- Java 8 baseline for `jackson-jr`
     * https://github.com/FasterXML/jackson-databind/issues/3476 -- Implement `JsonNodeFeature.WRITE_NULL_PROPERTIES`
+    * https://github.com/FasterXML/jackson-databind/issues/3447 -- Deeply nested JsonNode throws StackOverflowError for toString()
 
 -----
 
