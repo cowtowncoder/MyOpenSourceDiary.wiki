@@ -94,6 +94,8 @@ This is my (woefully incomplete) public record of Open Source activities.
     * https://github.com/FasterXML/jackson-jr/issues/95 -- Java 8 baseline for `jackson-jr`
     * https://github.com/FasterXML/jackson-databind/issues/3476 -- Implement `JsonNodeFeature.WRITE_NULL_PROPERTIES`
     * https://github.com/FasterXML/jackson-databind/issues/3447 -- Deeply nested JsonNode throws StackOverflowError for toString()
+* 2022-05-04 (wed)
+    * https://github.com/FasterXML/jackson-modules-base/issues/169 -- Blackbird fail b/w ClassLoaders
 
 -----
 
