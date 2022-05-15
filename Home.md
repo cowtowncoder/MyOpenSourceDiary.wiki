@@ -99,6 +99,7 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-05-14 (sat): Jackson 2.13.3 release
 * 2022-05-15 (sun):
     * Some 2.13.3 performance benchmark runs
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/324 -- `@AvroNamespace` annotation
 
 -----
 
