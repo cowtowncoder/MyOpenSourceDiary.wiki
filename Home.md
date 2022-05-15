@@ -96,6 +96,9 @@ This is my (woefully incomplete) public record of Open Source activities.
     * https://github.com/FasterXML/jackson-databind/issues/3447 -- Deeply nested JsonNode throws StackOverflowError for toString()
 * 2022-05-04 (wed)
     * https://github.com/FasterXML/jackson-modules-base/issues/169 -- Blackbird fail b/w ClassLoaders
+* 2022-05-14 (sat): Jackson 2.13.3 release
+* 2022-05-15 (sun):
+    * Some 2.13.3 performance benchmark runs
 
 -----
 
