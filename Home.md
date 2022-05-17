@@ -100,6 +100,9 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-05-15 (sun):
     * Some 2.13.3 performance benchmark runs
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/324 -- `@AvroNamespace` annotation
+* 2022-05-16 (mon)
+    * Investigated https://github.com/FasterXML/jackson-dataformat-xml/issues/498 -- found an issue with `jackson-databind`
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/3357 -- `@JsonIgnore` vs `@JsonProperty`
 
 -----
 
