@@ -103,6 +103,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-05-16 (mon)
     * Investigated https://github.com/FasterXML/jackson-dataformat-xml/issues/498 -- found an issue with `jackson-databind`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3357 -- `@JsonIgnore` vs `@JsonProperty`
+* 2022-05-20 (fri)
+    * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/95 -- fix to "Pair" etc of `eclipse-collections`
 
 -----
 
