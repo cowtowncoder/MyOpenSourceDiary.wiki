@@ -105,6 +105,8 @@ This is my (woefully incomplete) public record of Open Source activities.
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3357 -- `@JsonIgnore` vs `@JsonProperty`
 * 2022-05-20 (fri)
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/95 -- fix to "Pair" etc of `eclipse-collections`
+* 2022-05-24 (tue)
+    * Merged https://github.com/FasterXML/jackson-modules-base/pull/177 -- Jakarta XML Bind, fix activation dependency
 
 -----
 
