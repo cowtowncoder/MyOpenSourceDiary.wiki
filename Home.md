@@ -107,6 +107,7 @@ This is my (woefully incomplete) public record of Open Source activities.
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/95 -- fix to "Pair" etc of `eclipse-collections`
 * 2022-05-24 (tue)
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/177 -- Jakarta XML Bind, fix activation dependency
+* 2022-05-26 (thu): https://github.com/FasterXML/jackson-bom/issues/53 (explain "micro-patch" in `jackson-bom` README)
 
 -----
 
