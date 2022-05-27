@@ -110,6 +110,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-05-26 (thu):
     * https://github.com/FasterXML/jackson-bom/issues/53 -- explain "micro-patch" in `jackson-bom` README
     * https://github.com/FasterXML/jackson-databind/issues/3275 -- JDK 17, Exception serialization
+* 2022-05-27 (fri)
+    * https://github.com/FasterXML/jackson-databind/issues/3497 -- Deserialization of Throwables with PropertyNamingStrategy does not work
 
 -----
 
