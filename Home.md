@@ -114,6 +114,10 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-05-31 (mon)
     * (finished) https://github.com/FasterXML/jackson-databind/issues/3473 -- re-implementation of \#2816 for 2.14
 
+### June
+
+* 2022-06-07 (tue)
+
 -----
 
 ## 2021
