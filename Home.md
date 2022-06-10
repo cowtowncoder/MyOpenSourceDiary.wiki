@@ -116,7 +116,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 
 ### June
 
-* 2022-06-07 (tue)
+* 2022-06-09 (thu)
+    * * (databind) https://github.com/FasterXML/jackson-databind/pull/2541 -- Polymorphic deser, merge
 
 -----
 
