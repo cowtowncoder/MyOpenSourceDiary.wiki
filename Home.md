@@ -117,7 +117,10 @@ This is my (woefully incomplete) public record of Open Source activities.
 ### June
 
 * 2022-06-09 (thu)
-    * * (databind) https://github.com/FasterXML/jackson-databind/pull/2541 -- Polymorphic deser, merge
+    * (databind) https://github.com/FasterXML/jackson-databind/pull/2541 -- Polymorphic deser, merge
+* 2022-06-10 (fri)
+    * (core) [../../jackson](https://github.com/FasterXML/jackson-core/pull/763): `JsonFactory.createParser()` with `File` may leak `InputStream`s
+
 
 -----
 
