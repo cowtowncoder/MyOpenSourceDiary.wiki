@@ -120,8 +120,10 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-06-10 (fri): (core) https://github.com/FasterXML/jackson-core/pull/763: `JsonFactory.createParser()` with `File` may leak `InputStream`s
 * 2022-06-12 (sun)
     * (core) https://github.com/FasterXML/jackson-core/pull/764: `JsonFactory.createGenerator()` with `File` may leak `OutputStream`s
-
-
+* 2022-06-14 (tue)
+    * (java-uuid-generator) https://github.com/cowtowncoder/java-uuid-generator/issues/41 -- Add support for Variant 6
+* 2022-06-16 (thu)
+    * (core) https://github.com/FasterXML/jackson-core/pull/762 -- Make JsonPointer java.io.Serializable
 -----
 
 ## 2021
