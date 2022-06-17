@@ -124,6 +124,7 @@ This is my (woefully incomplete) public record of Open Source activities.
     * (java-uuid-generator) https://github.com/cowtowncoder/java-uuid-generator/issues/41 -- Add support for Variant 6
 * 2022-06-16 (thu)
     * (core) https://github.com/FasterXML/jackson-core/pull/762 -- Make JsonPointer java.io.Serializable
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/3338 -- `configOverride.setMergeable(false)` not supported by `ArrayNode`
 -----
 
 ## 2021
