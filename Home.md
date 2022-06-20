@@ -130,6 +130,7 @@ This is my (woefully incomplete) public record of Open Source activities.
     * (java-uuid-generator) https://github.com/cowtowncoder/java-uuid-generator/pull/52 -- Add "fromEgressInterface" variants
 * 2022-06-20 (mon, Juneteenth)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/3493 -- serialization of `ByteArrayOutputStream`
+        * Follow-up issue: https://github.com/FasterXML/jackson-databind/issues/3522
 
 -----
 
