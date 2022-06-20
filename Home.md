@@ -127,6 +127,7 @@ This is my (woefully incomplete) public record of Open Source activities.
     * (databind) https://github.com/FasterXML/jackson-databind/issues/3338 -- `configOverride.setMergeable(false)` not supported by `ArrayNode`
 * 2022-06-19 (sun, Father's day :) )
     * (java8 date/time) https://github.com/FasterXML/jackson-modules-java8/pull/245 -- Failing tests for issue 244 (timezone/offset handling)
+    * (java-uuid-generator) https://github.com/cowtowncoder/java-uuid-generator/pull/52 -- Add "fromEgressInterface" variants
 
 -----
 
