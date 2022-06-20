@@ -125,6 +125,9 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-06-16 (thu)
     * (core) https://github.com/FasterXML/jackson-core/pull/762 -- Make JsonPointer java.io.Serializable
     * (databind) https://github.com/FasterXML/jackson-databind/issues/3338 -- `configOverride.setMergeable(false)` not supported by `ArrayNode`
+* 2022-06-19 (sun, Father's day :) )
+    * (java8 date/time) https://github.com/FasterXML/jackson-modules-java8/pull/245 -- Failing tests for issue 244 (timezone/offset handling)
+
 -----
 
 ## 2021
