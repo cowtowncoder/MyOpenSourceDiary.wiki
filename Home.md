@@ -131,6 +131,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-06-20 (mon, Juneteenth)
     * (databind) https://github.com/FasterXML/jackson-databind/issues/3493 -- serialization of `ByteArrayOutputStream`
         * Follow-up issue: https://github.com/FasterXML/jackson-databind/issues/3522
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/3481 -- Filter to check `null`s every time
+        * Merge PR https://github.com/FasterXML/jackson-databind/pull/3486
 
 -----
 
