@@ -133,6 +133,7 @@ This is my (woefully incomplete) public record of Open Source activities.
         * Follow-up issue: https://github.com/FasterXML/jackson-databind/issues/3522
     * (databind) https://github.com/FasterXML/jackson-databind/issues/3481 -- Filter to check `null`s every time
         * Merge PR https://github.com/FasterXML/jackson-databind/pull/3486
+    * (databind) https://github.com/FasterXML/jackson-databind/pull/3475 -- Use "fast double parser" (merged via jackson-core)
 
 -----
 
