@@ -135,7 +135,8 @@ This is my (woefully incomplete) public record of Open Source activities.
         * Merge PR https://github.com/FasterXML/jackson-databind/pull/3486
     * (databind) https://github.com/FasterXML/jackson-databind/pull/3475 -- Use "fast double parser" (merged via jackson-core)
 * 2022-06-21 (tue)
-    * (streaming) https://github.com/FasterXML/jackson-core/pull/773 -- Add option to accept non-standard trailing decimal point
+    * (streaming) Merged https://github.com/FasterXML/jackson-core/pull/773 -- Add option to accept non-standard trailing decimal point
+    * (streaming) Merged https://github.com/FasterXML/jackson-core/pull/749 -- Fast floating-point writes too
 
 -----
 
