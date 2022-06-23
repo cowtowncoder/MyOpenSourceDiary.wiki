@@ -137,6 +137,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-06-21 (tue)
     * (streaming) Merged https://github.com/FasterXML/jackson-core/pull/773 -- Add option to accept non-standard trailing decimal point
     * (streaming) Merged https://github.com/FasterXML/jackson-core/pull/749 -- Fast floating-point writes too
+* 2022-06-23 (thu)
+    * (streaming) Merged https://github.com/FasterXML/jackson-core/pull/774 -- Add option to accept leading plus sign for numbers
 
 -----
 
