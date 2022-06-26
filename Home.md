@@ -139,6 +139,8 @@ This is my (woefully incomplete) public record of Open Source activities.
     * (streaming) Merged https://github.com/FasterXML/jackson-core/pull/749 -- Fast floating-point writes too
 * 2022-06-23 (thu)
     * (streaming) Merged https://github.com/FasterXML/jackson-core/pull/774 -- Add option to accept leading plus sign for numbers
+* 2022-06-26 (sun)
+    * (CSV) Merged https://github.com/FasterXML/jackson-dataformats-text/pull/314 -- Support fast FP reads, writes, for CSV
 
 -----
 
