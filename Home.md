@@ -141,6 +141,10 @@ This is my (woefully incomplete) public record of Open Source activities.
     * (streaming) Merged https://github.com/FasterXML/jackson-core/pull/774 -- Add option to accept leading plus sign for numbers
 * 2022-06-26 (sun)
     * (CSV) Merged https://github.com/FasterXML/jackson-dataformats-text/pull/314 -- Support fast FP reads, writes, for CSV
+    * ... many fixes to testing, handling of `jackson-core` non-standard JSON parsing
+* 2022-06-27 (mon)
+    * (woodstox) https://github.com/FasterXML/woodstox/pull/151 -- OSGi metadata
+    * Woodstox 6.3.0
 
 -----
 
