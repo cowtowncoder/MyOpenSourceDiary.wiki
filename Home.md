@@ -145,6 +145,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-06-27 (mon)
     * (woodstox) https://github.com/FasterXML/woodstox/pull/151 -- OSGi metadata
     * Woodstox 6.3.0
+* 2022-06-30 (thu)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/3531 -- New `LRUMap` impl (issue [databind#3530])
 
 -----
 
