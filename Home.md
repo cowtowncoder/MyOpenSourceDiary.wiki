@@ -147,6 +147,7 @@ This is my (woefully incomplete) public record of Open Source activities.
     * Woodstox 6.3.0
 * 2022-06-30 (thu)
     * Merged https://github.com/FasterXML/jackson-databind/pull/3531 -- New `LRUMap` impl (issue [databind#3530])
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/3311 -- Limit `SerializerCache` size (for 2.x too)
 
 -----
 
