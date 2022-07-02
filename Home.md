@@ -149,6 +149,10 @@ This is my (woefully incomplete) public record of Open Source activities.
     * Merged https://github.com/FasterXML/jackson-databind/pull/3531 -- New `LRUMap` impl (issue [databind#3530])
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3311 -- Limit `SerializerCache` size (for 2.x too)
     * Merged https://github.com/FasterXML/jackson-databind/pull/3509 -- Int-to-Float Coercion Config settings
+* 2022-07-01 (fri)
+    * (uuid) https://github.com/cowtowncoder/java-uuid-generator/issues/46 -- Add Variant v7
+    * (uuid) https://github.com/cowtowncoder/java-uuid-generator/issues/55 -- Add "Main-Class" make executable jar
+* 2022-07-02 (sat)
 
 -----
 
