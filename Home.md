@@ -152,7 +152,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-07-01 (fri)
     * (uuid) https://github.com/cowtowncoder/java-uuid-generator/issues/46 -- Add Variant v7
     * (uuid) https://github.com/cowtowncoder/java-uuid-generator/issues/55 -- Add "Main-Class" make executable jar
-* 2022-07-02 (sat)
+* 2022-07-03 (sun)
+    * (core) https://github.com/FasterXML/jackson-core/issues/788 -- Fix `JsonPointer.empty()` behavior
 
 -----
 
