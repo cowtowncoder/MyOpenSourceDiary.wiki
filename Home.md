@@ -158,6 +158,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-07-03 (sun): (core) https://github.com/FasterXML/jackson-core/issues/788 -- Fix `JsonPointer.empty()` behavior
 * 2022-07-05 (tue):
     * (ion) Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/325 -- auto-close
+* 2022-07-10 (sun):
+    * (core) https://github.com/FasterXML/jackson-core/issues/793 -- Start "com.fasterxml.jackson" -> "tools.jackson" rename (for JSTEP-1)
 
 -----
 
