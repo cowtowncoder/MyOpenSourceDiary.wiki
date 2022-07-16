@@ -160,6 +160,13 @@ This is my (woefully incomplete) public record of Open Source activities.
     * (ion) Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/325 -- auto-close
 * 2022-07-10 (sun):
     * (core) https://github.com/FasterXML/jackson-core/issues/793 -- Start "com.fasterxml.jackson" -> "tools.jackson" rename (for JSTEP-1)
+* 2022-07-13 (wed): (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/96 -- "com.fasterxml.jackson" -> "tools.jackson" rename (for JSTEP-1)
+* 2022-07-14 (thu):
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/3542 -- com.fasterxml.jackson" -> "tools.jackson" rename (for JSTEP-1)
+    * (dataformats-binary) https://github.com/FasterXML/jackson-dataformats-binary/issues/332 -- com.fasterxml.jackson" -> "tools.jackson" rename (for JSTEP-1)
+* 2022-07-16 (sat):
+    * (dataformat-xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/539 -- com.fasterxml.jackson" -> "tools.jackson" rename (for JSTEP-1)
+    * (modules-base) https://github.com/FasterXML/jackson-modules-base/issues/182 -- com.fasterxml.jackson" -> "tools.jackson" rename (for JSTEP-1)
 
 -----
 
