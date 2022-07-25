@@ -169,6 +169,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-07-22 (fri): (dataformats-text) https://github.com/FasterXML/jackson-dataformats-text/issues/320 -- com.fasterxml.jackson" -> "tools.jackson" rename (for JSTEP-1)
 * 2022-07-25 (mon):
     * (core): https://github.com/FasterXML/jackson-core/pull/798 -- Avoid copy when parsing `BigDecimal`
+    * (core): https://github.com/FasterXML/jackson-core/issues/478 -- Provide implementation of async JSON parser fed by `ByteBufferFeeder`
+        * via PR https://github.com/FasterXML/jackson-core/pull/795
 
 -----
 
