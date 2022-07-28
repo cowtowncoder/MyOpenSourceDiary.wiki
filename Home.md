@@ -171,6 +171,9 @@ This is my (woefully incomplete) public record of Open Source activities.
     * (core): https://github.com/FasterXML/jackson-core/pull/798 -- Avoid copy when parsing `BigDecimal`
     * (core): https://github.com/FasterXML/jackson-core/issues/478 -- Provide implementation of async JSON parser fed by `ByteBufferFeeder`
         * via PR https://github.com/FasterXML/jackson-core/pull/795
+* 2022-07-26 (tue): Convert `jackson-modules-java8` to "tools.jackson"
+* 2022-07-28 (thu):
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/1980 -- Add `JsonNode.withObject(JsonPointer)`/`withArray(JsonPointer)`
 
 -----
 
