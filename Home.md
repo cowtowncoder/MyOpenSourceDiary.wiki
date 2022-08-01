@@ -176,6 +176,11 @@ This is my (woefully incomplete) public record of Open Source activities.
     * (databind) https://github.com/FasterXML/jackson-databind/issues/1980 -- Add JsonNode.withObject(JsonPointer)` / `withArray(JsonPointer)`
     * (core) https://github.com/FasterXML/jackson-core/issues/785 -- Make JsonGenerator.writeXxx() methods chainable
 
+### August
+
+* 2022-08-01 (mon):
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/3559: Support `null`-valued `Map` fields with "any setter"
+
 -----
 
 ## 2021
