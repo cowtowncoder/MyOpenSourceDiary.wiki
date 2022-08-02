@@ -178,8 +178,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 
 ### August
 
-* 2022-08-01 (mon):
-    * (databind) https://github.com/FasterXML/jackson-databind/issues/3559: Support `null`-valued `Map` fields with "any setter"
+* 2022-08-01 (mon): (databind) https://github.com/FasterXML/jackson-databind/issues/3559: Support `null`-valued `Map` fields with "any setter"
+* 2022-07-02 (tue): (databind) https://github.com/FasterXML/jackson-databind/issues/3394:  Allow use of `JsonNode` field for `@JsonAnySetter`
 
 -----
 
