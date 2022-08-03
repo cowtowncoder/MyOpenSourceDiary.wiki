@@ -185,6 +185,7 @@ This is my (woefully incomplete) public record of Open Source activities.
     * (databind) https://github.com/FasterXML/jackson-databind/issues/3500: Add optional explicit `JsonSubTypes` repeated names check
 * 2022-08-03 (wed):
     * (date/time) https://github.com/FasterXML/jackson-modules-java8/issues/224: DurationSerializer ignores format pattern if nano-second serialization enabled
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/3551: Kotlin, Creator -- [NOT VALID BUG]
 
 -----
 
