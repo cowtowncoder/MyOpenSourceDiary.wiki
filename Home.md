@@ -182,6 +182,7 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-07-02 (tue):
     * (databind) https://github.com/FasterXML/jackson-databind/issues/3394:  Allow use of `JsonNode` field for `@JsonAnySetter`
     * (core) https://github.com/FasterXML/jackson-core/issues/768: Jackson bundles are missing OSGi's osgi.serviceloader metadata
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/3500: Add optional explicit `JsonSubTypes` repeated names check
 
 -----
 
