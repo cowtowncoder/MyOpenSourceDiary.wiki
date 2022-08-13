@@ -187,6 +187,8 @@ This is my (woefully incomplete) public record of Open Source activities.
     * (date/time) https://github.com/FasterXML/jackson-modules-java8/issues/224: DurationSerializer ignores format pattern if nano-second serialization enabled
     * (databind) https://github.com/FasterXML/jackson-databind/issues/3551: Kotlin, Creator -- [NOT VALID BUG]
     * (databind) https://github.com/FasterXML/jackson-databind/issues/3530: Deserialize missing value of `EXTERNAL_PROPERTY` type using custom `NullValueProvider`
+* 2022-08-13 (sat):
+    * (core) https://github.com/FasterXML/jackson-core/issues/811 -- Add Bounds checks to fix OSS-Fuzzer found problems
 
 -----
 
