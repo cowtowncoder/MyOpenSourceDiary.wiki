@@ -189,6 +189,8 @@ This is my (woefully incomplete) public record of Open Source activities.
     * (databind) https://github.com/FasterXML/jackson-databind/issues/3530: Deserialize missing value of `EXTERNAL_PROPERTY` type using custom `NullValueProvider`
 * 2022-08-13 (sat):
     * (core) https://github.com/FasterXML/jackson-core/issues/811 -- Add Bounds checks to fix OSS-Fuzzer found problems
+    * (woodstox) Release version 6.3.1
+    * (jaxrs-providers) https://github.com/FasterXML/jackson-jaxrs-providers/issues/158 -- rename as "tools.jackson"
 
 -----
 
