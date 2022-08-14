@@ -192,6 +192,7 @@ This is my (woefully incomplete) public record of Open Source activities.
     * (woodstox) Release version 6.3.1
     * (jaxrs-providers) https://github.com/FasterXML/jackson-jaxrs-providers/issues/158 -- rename as "tools.jackson"
     * (jakarta-providers) https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/6 -- rename as "tools.jackson"
+    * (datatypes-collections) https://github.com/FasterXML/jackson-datatypes-collections/issues/98 -- rename as "tools.jackson"
 
 -----
 
