@@ -193,6 +193,8 @@ This is my (woefully incomplete) public record of Open Source activities.
     * (jaxrs-providers) https://github.com/FasterXML/jackson-jaxrs-providers/issues/158 -- rename as "tools.jackson"
     * (jakarta-providers) https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/6 -- rename as "tools.jackson"
     * (datatypes-collections) https://github.com/FasterXML/jackson-datatypes-collections/issues/98 -- rename as "tools.jackson"
+* 2022-08-21 (sun):
+    * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- Missing columns from header line
 
 -----
 
