@@ -195,6 +195,7 @@ This is my (woefully incomplete) public record of Open Source activities.
     * (datatypes-collections) https://github.com/FasterXML/jackson-datatypes-collections/issues/98 -- rename as "tools.jackson"
 * 2022-08-21 (sun):
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- Missing columns from header line
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/3565 -- `Arrays.asList()` value deserialization has changed from mutable to immutable in 2.13
 
 -----
 
