@@ -197,6 +197,7 @@ This is my (woefully incomplete) public record of Open Source activities.
     * (csv) https://github.com/FasterXML/jackson-dataformats-text/issues/285 -- Missing columns from header line
     * (databind) https://github.com/FasterXML/jackson-databind/issues/3565 -- `Arrays.asList()` value deserialization has changed from mutable to immutable in 2.13
 * 2022-08-23 (tue): (databind) https://github.com/FasterXML/jackson-databind/issues/3582 -- Prevent deeply-nested wrapper Arrays
+* 2022-08-30 (tue): (yaml) https://github.com/FasterXML/jackson-dataformats-text/issues/329 -- upgrade to SnakeYAML 1.31
 
 -----
 
