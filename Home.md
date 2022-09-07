@@ -201,6 +201,12 @@ This is my (woefully incomplete) public record of Open Source activities.
     * (yaml) Merged https://github.com/FasterXML/jackson-dataformats-text/issues/329 -- upgrade to SnakeYAML 1.31
     * (xml) Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/544 -- `@XmlText`, `@JsonRawValue` not playing nice together
 
+### September
+
+* 2022-09-06 (tue)
+    * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/98 -- Bad module-info
+    * (databind) https://github.com/FasterXML/jackson-databind/issues/3590 -- Too deep nesting for unwrap-array, primitives
+
 -----
 
 ## 2021
