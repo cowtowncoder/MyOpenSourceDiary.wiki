@@ -206,6 +206,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-09-06 (tue)
     * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/98 -- Bad module-info
     * (databind) https://github.com/FasterXML/jackson-databind/issues/3590 -- Too deep nesting for unwrap-array, primitives
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/491 -- XmlMapper 2.12 regression: no default no-arg ctor found
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/538 -- Required attribute of @JsonProperty is ignored when deserializing from XML
 
 -----
 
