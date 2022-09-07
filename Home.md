@@ -208,6 +208,8 @@ This is my (woefully incomplete) public record of Open Source activities.
     * (databind) https://github.com/FasterXML/jackson-databind/issues/3590 -- Too deep nesting for unwrap-array, primitives
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/491 -- XmlMapper 2.12 regression: no default no-arg ctor found
     * (xml) https://github.com/FasterXML/jackson-dataformat-xml/issues/538 -- Required attribute of @JsonProperty is ignored when deserializing from XML
+* 2022-09-07 (wed):
+    * (cbor) Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/338 -- pass "current value" with `writeStartObject()` overload
 
 -----
 
