@@ -210,6 +210,7 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-09-07 (wed): (cbor) Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/338 -- pass "current value" with `writeStartObject()` overload
 * 2022-09-10 (sat):
     * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/98 -- Bad module-info
+    * (properties) https://github.com/FasterXML/jackson-dataformats-text/issues/169 -- (merged PR) Add path separator configuration
 
 -----
 
