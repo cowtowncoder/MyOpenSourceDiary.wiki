@@ -211,6 +211,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-09-10 (sat):
     * (jackson-jr) https://github.com/FasterXML/jackson-jr/issues/98 -- Bad module-info
     * (properties) https://github.com/FasterXML/jackson-dataformats-text/issues/169 -- (merged PR) Add path separator configuration
+* 2022-09-11 (sun):
+    * (xml) https://github.com/FasterXML/jackson-dataformat-xml/pull/531 -- Add processors to allow transforming invalid XML names into valid
 
 -----
 
