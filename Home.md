@@ -214,6 +214,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-09-11 (sun): (xml) https://github.com/FasterXML/jackson-dataformat-xml/pull/531 -- (merged PR) Add processors to allow transforming invalid XML names into valid
 * 2022-09-13 (tue): (yaml) https://github.com/FasterXML/jackson-dataformats-text/pull/334 -- (merged PR) Add  `YAMLParser.Feature.USE_LONG_KEYS` for keys above 128 character
 * 2022-09-23 (fri): (date/time) https://github.com/FasterXML)/jackson-modules-java8/issues/249: `YearMonthDeserializer` fails for year > 9999
+* 2022-09-24 (sat):
+    * Merge PR for https://github.com/FasterXML/jackson-dataformats-text/issues/337 -- Allow override of SnakeYAML parse size limit
 
 -----
 
