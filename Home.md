@@ -216,6 +216,7 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-09-23 (fri): (date/time) https://github.com/FasterXML)/jackson-modules-java8/issues/249: `YearMonthDeserializer` fails for year > 9999
 * 2022-09-24 (sat): Merge PR for https://github.com/FasterXML/jackson-dataformats-text/issues/337 -- Allow override of SnakeYAML parse size limit
 * 2022-09-25 (sun): Release 2.14.0-rc1
+* 2022-09-30 (fri): Merge PR https://github.com/FasterXML/jackson-dataformats-binary/pull/341 -- Ion library dependency upgrade
 
 -----
 
