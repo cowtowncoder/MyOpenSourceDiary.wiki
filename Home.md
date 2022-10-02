@@ -220,6 +220,11 @@ This is my (woefully incomplete) public record of Open Source activities.
     * Merge PR https://github.com/FasterXML/jackson-dataformats-binary/pull/341 -- Ion library dependency upgrade
     * Merge PR https://github.com/FasterXML/jackson-databind/pull/3505 -- Fix deduction deserializer with DefaultTypeResolverBuilder
 
+### October
+
+* 2022-10-02 (Sun)
+    * Merge PR https://github.com/FasterXML/jackson-databind/pull/3608 -- CoercionConfig check for "Int to String" coercion
+
 -----
 
 ## 2021
