@@ -227,6 +227,7 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-10-04 (Tue)
     * Merge PR https://github.com/FasterXML/jackson-core/issues/717 -- Allow configuring of upper-/lower-case of Hex escapes
     * Merge PR https://github.com/FasterXML/jackson-databind/pull/3609 -- Allow non-boolean return type for "is-getters" with `MapperFeature.ALLOW_IS_GETTERS_FOR_NON_BOOLEAN`
+    * Update YAML format module to use "max document size" setting for "snakeyaml-engine" in 3.0
 
 -----
 
