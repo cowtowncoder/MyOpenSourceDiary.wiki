@@ -224,6 +224,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 
 * 2022-10-02 (Sun)
     * Merge PR https://github.com/FasterXML/jackson-databind/pull/3608 -- CoercionConfig check for "Int to String" coercion
+* 2022-10-04 (Tue)
+    * Merge PR https://github.com/FasterXML/jackson-core/issues/717 -- Allow configuring of upper-/lower-case of Hex escapes
 
 -----
 
