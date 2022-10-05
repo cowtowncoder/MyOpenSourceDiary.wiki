@@ -229,6 +229,8 @@ This is my (woefully incomplete) public record of Open Source activities.
     * Merge PR https://github.com/FasterXML/jackson-databind/pull/3609 -- Allow non-boolean return type for "is-getters" with `MapperFeature.ALLOW_IS_GETTERS_FOR_NON_BOOLEAN`
     * Update YAML format module to use "max document size" setting for "snakeyaml-engine" in 3.0
     * Fix https://github.com/FasterXML/jackson-core/issues/818 -- `JsonPointer` parsing, recursion
+* 2022-10-05 (Wed)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/3613 -- float/boolean to String coercion checks
 
 -----
 
