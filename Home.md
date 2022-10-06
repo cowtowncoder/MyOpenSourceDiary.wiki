@@ -231,6 +231,7 @@ This is my (woefully incomplete) public record of Open Source activities.
     * Fix https://github.com/FasterXML/jackson-core/issues/818 -- `JsonPointer` parsing, recursion
 * 2022-10-05 (Wed)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/3613 -- float/boolean to String coercion checks
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/3484 -- Update `MapDeserializer` to support `StreamReadCapability.DUPLICATE_PROPERTIES`
 
 -----
 
