@@ -232,6 +232,10 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-10-05 (Wed)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/3613 -- float/boolean to String coercion checks
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3484 -- Update `MapDeserializer` to support `StreamReadCapability.DUPLICATE_PROPERTIES`
+* 2022-10-10 (Mon): Jackson 2.14.0-rc2 release
+* 2022-10-11 (Tue):
+    * Fixed https://github.com/FasterXML/jackson-core/issues/736 -- `JsonPointer`, nesting, OOME
+
 
 -----
 
