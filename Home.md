@@ -235,6 +235,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-10-10 (Mon): Jackson 2.14.0-rc2 release
 * 2022-10-11 (Tue):
     * Fixed https://github.com/FasterXML/jackson-core/issues/736 -- `JsonPointer`, nesting, OOME
+* 2022-10-22: (Sat)
+    * Merged https://github.com/FasterXML/jackson-core/pull/826 -- Use BigDecimalParser for long BigIntegers
 
 
 -----
