@@ -237,6 +237,7 @@ This is my (woefully incomplete) public record of Open Source activities.
     * Fixed https://github.com/FasterXML/jackson-core/issues/736 -- `JsonPointer`, nesting, OOME
 * 2022-10-22: (Sat)
     * Merged https://github.com/FasterXML/jackson-core/pull/826 -- Use BigDecimalParser for long BigIntegers
+    * Merged https://github.com/FasterXML/jackson-module-kotlin/pull/590 -- Kotlin 1.5 test workaround
 
 
 -----
