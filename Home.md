@@ -238,7 +238,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-10-22: (Sat)
     * Merged https://github.com/FasterXML/jackson-core/pull/826 -- Use BigDecimalParser for long BigIntegers
     * Merged https://github.com/FasterXML/jackson-module-kotlin/pull/590 -- Kotlin 1.5 test workaround
-
+* 2022-10-23: (Sun)
+    * https://github.com/FasterXML/jackson-databind/issues/3633 -- expose `PropertyNamingStrategy.translate()`
 
 -----
 
