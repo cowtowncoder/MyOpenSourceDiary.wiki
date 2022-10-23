@@ -240,7 +240,8 @@ This is my (woefully incomplete) public record of Open Source activities.
     * Merged https://github.com/FasterXML/jackson-module-kotlin/pull/590 -- Kotlin 1.5 test workaround
 * 2022-10-23: (Sun)
     * https://github.com/FasterXML/jackson-databind/issues/3633 -- expose `PropertyNamingStrategy.translate()`
-    * https://github.com/FasterXML/jackson-core/pull/828 -- Lazy parsing for `BigInteger`
+    * Merged https://github.com/FasterXML/jackson-core/pull/828 -- Lazy parsing for `BigInteger`
+    * Merged https://github.com/FasterXML/jackson-module-kotlin/pull/583 -- Ignore open-ended property (to fix Kotlin 1.7.20 support)
 
 -----
 
