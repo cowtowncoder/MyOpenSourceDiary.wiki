@@ -242,6 +242,14 @@ This is my (woefully incomplete) public record of Open Source activities.
     * https://github.com/FasterXML/jackson-databind/issues/3633 -- expose `PropertyNamingStrategy.translate()`
     * Merged https://github.com/FasterXML/jackson-core/pull/828 -- Lazy parsing for `BigInteger`
     * Merged https://github.com/FasterXML/jackson-module-kotlin/pull/583 -- Ignore open-ended property (to fix Kotlin 1.7.20 support)
+* 2022-10-28: (Fri) Released Jackson 2.14.0-rc3
+* 2022-10-29: (Sat) https://github.com/FasterXML/jackson-core/issues/834 -- ReaderBaseJsonParser._verifyRootSpace() can cause buffer boundary failure
+
+### November
+
+* 2022-11-02 (Wed):
+    * Publish Jackson Security Audit doc by AdaLogics/OSTIF
+    * https://github.com/FasterXML/jackson-modules-base/issues/187 -- Remove stack trace from Blackbirds warnings wrt missing MethodHandles.lookup() (on Java 8)
 
 -----
 
