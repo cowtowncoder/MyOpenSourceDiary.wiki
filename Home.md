@@ -250,6 +250,10 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-11-02 (Wed):
     * Publish Jackson Security Audit doc by AdaLogics/OSTIF
     * https://github.com/FasterXML/jackson-modules-base/issues/187 -- Remove stack trace from Blackbirds warnings wrt missing MethodHandles.lookup() (on Java 8)
+* 2022-11-05 (Sat):
+    * Jackson 2.14.0 release !!!
+* 2022-11-11 (Fri):
+    * Investigated: https://github.com/FasterXML/jackson-dataformat-xml/issues/553 -- SUE
 
 -----
 
