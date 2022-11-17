@@ -252,10 +252,9 @@ This is my (woefully incomplete) public record of Open Source activities.
     * https://github.com/FasterXML/jackson-modules-base/issues/187 -- Remove stack trace from Blackbirds warnings wrt missing MethodHandles.lookup() (on Java 8)
 * 2022-11-05 (Sat):
     * Jackson 2.14.0 release !!!
-* 2022-11-11 (Fri):
-    * Investigated: https://github.com/FasterXML/jackson-dataformat-xml/issues/553 -- SUE
-* 2022-11-15 (Tue):
-    * Merged PR for: https://github.com/FasterXML/jackson-databind/issues/3655 -- Array unwrapping, Enums
+* 2022-11-11 (Fri): Investigated: https://github.com/FasterXML/jackson-dataformat-xml/issues/553 -- SUE
+* 2022-11-15 (Tue): Merged PR for: https://github.com/FasterXML/jackson-databind/issues/3655 -- Array unwrapping, Enums
+* 2022-11-15 (Wed): Merged PR to fix: https://github.com/FasterXML/jackson-dataformats-text/issues/352 -- Disabling `CsvParser.Feature.FAIL_ON_MISSING_HEADER_COLUMNS` has no effect
 
 -----
 
