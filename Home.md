@@ -255,6 +255,9 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-11-11 (Fri): Investigated: https://github.com/FasterXML/jackson-dataformat-xml/issues/553 -- SUE
 * 2022-11-15 (Tue): Merged PR for: https://github.com/FasterXML/jackson-databind/issues/3655 -- Array unwrapping, Enums
 * 2022-11-15 (Wed): Merged PR to fix: https://github.com/FasterXML/jackson-dataformats-text/issues/352 -- Disabling `CsvParser.Feature.FAIL_ON_MISSING_HEADER_COLUMNS` has no effect
+* 2022-11-18 (Fri) -- No OSS work; the Annual Beaujolais Nouveau Party instead!!!
+* 2022-11-20 (Sun):
+    * Merged PR https://github.com/FasterXML/jackson-datatypes-misc/pull/26 -- Json Patch fix
 
 -----
 
