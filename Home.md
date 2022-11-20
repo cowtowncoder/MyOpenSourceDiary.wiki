@@ -258,6 +258,7 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-11-18 (Fri) -- No OSS work; the Annual Beaujolais Nouveau Party instead!!!
 * 2022-11-20 (Sun):
     * Merged PR https://github.com/FasterXML/jackson-datatypes-misc/pull/26 -- Json Patch fix
+    * Merged PR https://github.com/FasterXML/jackson-databind/pull/3675 -- Increased heap usage in 2.14.0
 
 -----
 
