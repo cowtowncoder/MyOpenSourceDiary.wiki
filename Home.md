@@ -260,6 +260,8 @@ This is my (woefully incomplete) public record of Open Source activities.
     * Merged PR https://github.com/FasterXML/jackson-datatypes-misc/pull/26 -- Json Patch fix
     * Merged PR https://github.com/FasterXML/jackson-databind/pull/3675 -- Increased heap usage in 2.14.0
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/547 -- actually via https://github.com/FasterXML/jackson-databind/issues/3676 -- Allow "JsonCreator.Mode.PROPERTIES" creators' use for "empty" coercion
+* 2022-11-21 (Mon):
+    * Merged PR https://github.com/FasterXML/jackson-dataformats-binary/pull/344 -- Smile decoding improvement
 
 -----
 
