@@ -262,6 +262,9 @@ This is my (woefully incomplete) public record of Open Source activities.
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/547 -- actually via https://github.com/FasterXML/jackson-databind/issues/3676 -- Allow "JsonCreator.Mode.PROPERTIES" creators' use for "empty" coercion
 * 2022-11-21 (Mon):
     * Merged PR https://github.com/FasterXML/jackson-dataformats-binary/pull/344 -- Smile decoding improvement
+    * Jackson 2.14.1 release!
+* 2022-11-22 (Tue):
+    * Merged PR https://github.com/FasterXML/jackson-dataformats-text/pull/356 -- TOML parsing fix
 
 -----
 
