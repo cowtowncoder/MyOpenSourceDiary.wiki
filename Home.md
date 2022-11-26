@@ -263,9 +263,9 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-11-21 (Mon):
     * Merged PR https://github.com/FasterXML/jackson-dataformats-binary/pull/344 -- Smile decoding improvement
     * Jackson 2.14.1 release!
-* 2022-11-22 (Tue):
-    * Merged PR https://github.com/FasterXML/jackson-dataformats-text/pull/356 -- TOML parsing fix
+* 2022-11-22 (Tue): Merged PR https://github.com/FasterXML/jackson-dataformats-text/pull/356 -- TOML parsing fix
 * 2022-11-25 (Fri):
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/3682: Transient `Field`s are not ignored as Mutators if there is visible Getter
     * Merged PRs for "limit number length" like https://github.com/FasterXML/jackson-core/pull/845
     * Fixed https://github.com/FasterXML/jackson-databind/issues/1751 -- Allow "int" as Type Id
 
