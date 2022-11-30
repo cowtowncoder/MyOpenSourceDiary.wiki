@@ -268,6 +268,8 @@ This is my (woefully incomplete) public record of Open Source activities.
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3682: Transient `Field`s are not ignored as Mutators if there is visible Getter
     * Merged PRs for "limit number length" like https://github.com/FasterXML/jackson-core/pull/845
     * Fixed https://github.com/FasterXML/jackson-databind/issues/1751 -- Allow "int" as Type Id
+* 2022-11-29: (Tue)
+    * Fixed https://github.com/FasterXML/jackson-datatypes-misc/issues/28 -- Serializers for JsonPatch/JsonMergePatch
 
 -----
 
