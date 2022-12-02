@@ -271,6 +271,10 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-11-29: (Tue)
     * Fixed https://github.com/FasterXML/jackson-datatypes-misc/issues/28 -- Serializers for JsonPatch/JsonMergePatch
 
+### December
+
+* 2022-12-01: (Thu) https://github.com/FasterXML/jackson-databind/issues/3654 -- Infer "DELEGATING" from `@JsonValue`
+
 -----
 
 ## 2021
