@@ -275,6 +275,9 @@ This is my (woefully incomplete) public record of Open Source activities.
 
 * 2022-12-01: (Thu) https://github.com/FasterXML/jackson-databind/issues/3654 -- Infer "DELEGATING" from `@JsonValue`
 * 2022-12-02: (Fri) Merged -- https://github.com/FasterXML/jackson-core/pull/851 -- Add `StreamReadFeature.USE_FAST_BIG_DECIMAL_PARSER` to enable faster `BigDecimal`, `BigInteger` parsing
+* 2022-12-xx: (missing entries wrt merging various max-num-len PRs)
+* 2022-12-14: (Wed)
+    * Fixed merge issue with YAML/3.0 -- https://github.com/FasterXML/jackson-dataformats-text/pull/362
 
 -----
 
