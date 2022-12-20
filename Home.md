@@ -279,6 +279,7 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-12-14: (Wed) Fixed merge issue with YAML/3.0 -- https://github.com/FasterXML/jackson-dataformats-text/pull/362
 * 2022-12-16: (Fri) Merged https://github.com/FasterXML/jackson-modules-java8/pull/255 -- Date/Time, schema generation
 * 2022-12-17: (Sat) Merged fix for https://github.com/FasterXML/jackson-datatype-hibernate/issues/158 -- Hibernate 6 module
+* 2022-12-20: (Tue) Merged fix for https://github.com/FasterXML/jackson-databind/issues/3699 -- Allow custom ObjectNode
 
 -----
 
