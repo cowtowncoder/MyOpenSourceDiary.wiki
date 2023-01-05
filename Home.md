@@ -2,6 +2,12 @@
 
 This is my (woefully incomplete) public record of Open Source activities.
 
+## 2023
+
+### January
+
+* 2022-01-04 (wed): fixed https://github.com/FasterXML/jackson-databind/issues/3711 -- DEDUCTION, enums
+
 ## 2022
 
 ### January
