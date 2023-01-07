@@ -7,6 +7,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 ### January
 
 * 2022-01-04 (wed): fixed https://github.com/FasterXML/jackson-databind/issues/3711 -- DEDUCTION, enums
+* 2022-01-07 (sat):
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/363 -- CSV max number length checks
 
 ## 2022
 
