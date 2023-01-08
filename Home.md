@@ -10,6 +10,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2022-01-07 (sat):
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/363 -- CSV max number length checks
     * Merged https://github.com/FasterXML/jackson-core/pull/883 -- Delegate parser, end markers
+    * Released JUG 4.1.0 (and fixed a few issues)
+    * Fixed https://github.com/FasterXML/jackson-modules-java8/issues/259 -- Wrong module auto-registered
 
 ## 2022
 
