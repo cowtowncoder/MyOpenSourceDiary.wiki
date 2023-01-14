@@ -14,6 +14,7 @@ This is my (woefully incomplete) public record of Open Source activities.
     * Fixed https://github.com/FasterXML/jackson-modules-java8/issues/259 -- Wrong module auto-registered
 * 2023-01-14 (sat):
     * Woodstox 6.5.0 release (reverted OSGi metadata)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/3724 -- PR for fixing multiple Record bugs by unifying Creator handling
 
 ## 2022
 
