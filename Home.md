@@ -6,12 +6,14 @@ This is my (woefully incomplete) public record of Open Source activities.
 
 ### January
 
-* 2022-01-04 (wed): fixed https://github.com/FasterXML/jackson-databind/issues/3711 -- DEDUCTION, enums
-* 2022-01-07 (sat):
+* 2023-01-04 (wed): fixed https://github.com/FasterXML/jackson-databind/issues/3711 -- DEDUCTION, enums
+* 2023-01-07 (sat):
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/363 -- CSV max number length checks
     * Merged https://github.com/FasterXML/jackson-core/pull/883 -- Delegate parser, end markers
     * Released JUG 4.1.0 (and fixed a few issues)
     * Fixed https://github.com/FasterXML/jackson-modules-java8/issues/259 -- Wrong module auto-registered
+* 2023-01-14 (sat):
+    * Woodstox 6.5.0 release (reverted OSGi metadata)
 
 ## 2022
 
