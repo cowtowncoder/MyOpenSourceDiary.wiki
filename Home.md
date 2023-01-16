@@ -17,6 +17,7 @@ This is my (woefully incomplete) public record of Open Source activities.
     * Merged https://github.com/FasterXML/jackson-databind/pull/3724 -- PR for fixing multiple Record bugs by unifying Creator handling
 * 2023-01-15 (sun)
     * Follow-up work to resolve issues with DB#3724
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/3063: `@JsonValue` with records
 
 ## 2022
 
