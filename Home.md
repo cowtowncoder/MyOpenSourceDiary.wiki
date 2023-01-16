@@ -19,6 +19,7 @@ This is my (woefully incomplete) public record of Open Source activities.
     * Follow-up work to resolve issues with DB#3724
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3063: `@JsonValue` with records
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3736: Avoid auto-detecting Fields
+    * Fixed test issue wrt https://github.com/FasterXML/jackson-module-kotlin/issues/396 -- Kotlin test that now passes due fix in XML format module
 
 ## 2022
 
