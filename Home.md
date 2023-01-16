@@ -18,6 +18,7 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2023-01-15 (sun)
     * Follow-up work to resolve issues with DB#3724
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3063: `@JsonValue` with records
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/3736: Avoid auto-detecting Fields
 
 ## 2022
 
