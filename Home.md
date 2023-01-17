@@ -22,6 +22,7 @@ This is my (woefully incomplete) public record of Open Source activities.
     * Fixed test issue wrt https://github.com/FasterXML/jackson-module-kotlin/issues/396 -- Kotlin test that now passes due fix in XML format module
 * 2023-01-16 (mon, MLK day)
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/890 -- `FilteringGeneratorDelegate` not setting context
+    * Merged https://github.com/FasterXML/jackson-annotations/pull/211 -- new `JsonFormat.Feature` settings for Enums
 
 ## 2022
 
