@@ -23,6 +23,7 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2023-01-16 (mon, MLK day)
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/890 -- `FilteringGeneratorDelegate` not setting context
     * Merged https://github.com/FasterXML/jackson-annotations/pull/211 -- new `JsonFormat.Feature` settings for Enums
+    * Fixed https://github.com/FasterXML/jackson-modules-base/issues/190 -- Afterburner not working with custom filter changes
 
 ## 2022
 
