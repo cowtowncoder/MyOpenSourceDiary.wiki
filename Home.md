@@ -27,6 +27,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2023-01-17 (tue)
     * Merged https://github.com/FasterXML/jackson-jaxrs-providers/pull/167 -- unnecessary caching
     * Merged https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/12 -- unnecessary caching
+* 2023-01-18 (wed)
+    * Fixed: https://github.com/FasterXML/jackson-databind/issues/3742 -- wrong schemaType for `LongSerializer`
 
 ## 2022
 
