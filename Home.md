@@ -28,8 +28,9 @@ This is my (woefully incomplete) public record of Open Source activities.
     * Merged https://github.com/FasterXML/jackson-jaxrs-providers/pull/167 -- unnecessary caching
     * Merged https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/12 -- unnecessary caching
 * 2023-01-18 (wed): Fixed https://github.com/FasterXML/jackson-databind/issues/3742 -- wrong schemaType for `LongSerializer`
-* 2023-01-19 (thu):
-    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/3637 -- Add Enum features to `@JsonFormat`
+* 2023-01-19 (thu): Merged fix for https://github.com/FasterXML/jackson-databind/issues/3637 -- Add Enum features to `@JsonFormat`
+* 2023-01-21 (sat):
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/3748 -- missing delegation
 
 ## 2022
 
