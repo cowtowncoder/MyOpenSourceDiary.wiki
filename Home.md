@@ -30,7 +30,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2023-01-18 (wed): Fixed https://github.com/FasterXML/jackson-databind/issues/3742 -- wrong schemaType for `LongSerializer`
 * 2023-01-19 (thu): Merged fix for https://github.com/FasterXML/jackson-databind/issues/3637 -- Add Enum features to `@JsonFormat`
 * 2023-01-21 (sat):
-    * Fixed https://github.com/FasterXML/jackson-databind/issues/3748 -- missing delegation
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/3741 -- missing delegation in StdDelegatingDeserializer
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/3748 -- missing delegation in DelegatingDeserializer
 
 ## 2022
 
