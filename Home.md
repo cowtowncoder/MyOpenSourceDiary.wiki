@@ -32,8 +32,8 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2023-01-21 (sat):
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3741 -- missing delegation in StdDelegatingDeserializer
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3748 -- missing delegation in DelegatingDeserializer
-* 2023-02-22 (sun):
-    * Jackson 2.13.5 patch release! https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.13.5
+* 2023-02-22 (sun): Jackson 2.13.5 patch release! https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.13.5
+* 2023-02-23 (mon): https://github.com/FasterXML/jackson-databind/issues/3651 -- `BigDecimal` normalization via `JsonNodeFactory`
 
 ## 2022
 
