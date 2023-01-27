@@ -35,6 +35,10 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2023-01-22 (sun): Jackson 2.13.5 patch release! https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.13.5
 * 2023-01-23 (mon): https://github.com/FasterXML/jackson-databind/issues/3651 -- `BigDecimal` normalization via `JsonNodeFactory`
 * 2023-01-25 (wed): Merged fix for https://github.com/FasterXML/jackson-module-kotlin/issues/580 -- Lazy load UNIT_TYPE (Kotlin)
+* 2023-01-27 (fri):
+    * Merged https://github.com/FasterXML/jackson-core/pull/899 -- Make `float`/`double` parsing deferred (lazy)
+
+------
 
 ## 2022
 
