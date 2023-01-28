@@ -38,6 +38,7 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2023-01-26 (thu): Changes related to https://github.com/FasterXML/jackson-databind/issues/3440 -- remove in-repo Javadocs for core components
 * 2023-01-27 (fri):
     * Merged https://github.com/FasterXML/jackson-core/pull/899 -- Make `float`/`double` parsing deferred (lazy)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/3751 -- improvements to `TokenBuffer`, number parsing
 
 ------
 
