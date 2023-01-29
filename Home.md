@@ -45,6 +45,8 @@ This is my (woefully incomplete) public record of Open Source activities.
     * Fixed https://github.com/FasterXML/jackson-core/issues/902 -- Add `JsonParser.getNumberValueDeferred()`
 * 2023-01-29 (sun):
     * Merged https://github.com/FasterXML/jackson-databind/pull/3745 -- Mark rest of 2.x JsonSchema classes,methods deprecated
+    * Merged https://github.com/ning/compress/pull/53 -- optional `sun.misc.unsafe` dep
+         * Release 1.1.2 for `compress-lzf` ^^^
 
 ------
 
