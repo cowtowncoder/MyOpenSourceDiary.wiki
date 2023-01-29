@@ -40,6 +40,11 @@ This is my (woefully incomplete) public record of Open Source activities.
     * Merged https://github.com/FasterXML/jackson-core/pull/899 -- Make `float`/`double` parsing deferred (lazy)
     * Merged https://github.com/FasterXML/jackson-databind/pull/3751 -- improvements to `TokenBuffer`, number parsing
     * Fixed: https://github.com/FasterXML/jackson-core/issues/898 -- minor flaw in `TokenFilterContext`
+* 2023-01-28 (sat)
+    * Jackson 2.14.2 release
+    * Fixed https://github.com/FasterXML/jackson-core/issues/902 -- Add `JsonParser.getNumberValueDeferred()`
+* 2023-01-29 (sun):
+    * Merged https://github.com/FasterXML/jackson-databind/pull/3745 -- Mark rest of 2.x JsonSchema classes,methods deprecated
 
 ------
 
