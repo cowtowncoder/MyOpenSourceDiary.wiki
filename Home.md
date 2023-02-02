@@ -48,6 +48,11 @@ This is my (woefully incomplete) public record of Open Source activities.
     * Merged https://github.com/ning/compress/pull/53 -- optional `sun.misc.unsafe` dep
          * Release 1.1.2 for `compress-lzf` ^^^
 
+### February
+
+* 2023-02-01 (wed):
+    * Merged https://github.com/FasterXML/jackson-core/pull/909 -- reverting 2.14.2 parsing code changes (Wrt licensing)
+
 ------
 
 ## 2022
