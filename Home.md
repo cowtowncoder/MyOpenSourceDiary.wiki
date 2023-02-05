@@ -56,6 +56,8 @@ This is my (woefully incomplete) public record of Open Source activities.
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/198 -- Gradle Module Metadata fixes
     * Fixed https://github.com/FasterXML/jackson-jr/issues/102 -- missing `module-info` dep from `annotationsupport`
     * Fixed https://github.com/FasterXML/jackson-jr/issues/103 -- missing LICENSE/NOTICE from jackson-jr
+* 2023-02-05 (sun):
+    * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/378 -- missing LICENSE/NOTICE
 
 ------
 
