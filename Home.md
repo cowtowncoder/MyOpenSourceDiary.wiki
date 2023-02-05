@@ -54,6 +54,7 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2023-02-03 (fri): Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/347 -- Add support for CBOR stringref extension
 * 2023-02-04 (sat):
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/198 -- Gradle Module Metadata fixes
+    * Fixed https://github.com/FasterXML/jackson-jr/issues/102 -- missing `module-info` dep from `annotationsupport`
 
 ------
 
