@@ -47,6 +47,7 @@ This is my (woefully incomplete) public record of Open Source activities.
     * Merged https://github.com/FasterXML/jackson-databind/pull/3745 -- Mark rest of 2.x JsonSchema classes,methods deprecated
     * Merged https://github.com/ning/compress/pull/53 -- optional `sun.misc.unsafe` dep
          * Release 1.1.2 for `compress-lzf` ^^^
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/2536: Add `EnumFeature.READ_ENUM_KEYS_USING_INDEX` to work with existing "WRITE_ENUM_KEYS_USING_INDEX"
 
 ### February
 
