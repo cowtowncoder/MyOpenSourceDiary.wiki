@@ -60,8 +60,10 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2023-02-05 (sun):
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/378 -- missing LICENSE/NOTICE
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/354 -- missing LICENSE/NOTICE
-* 2023-02-06 (mon):
-    * Merged https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/15 -- typo in LICENSE -- for many projects
+* 2023-02-06 (mon): Merged https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/15 -- typo in LICENSE -- for many projects
+* 2023-02-07 (tue):
+    * Merged https://github.com/FasterXML/jackson-core/pull/917 -- Add method to replace `CsvTextBuffer`
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/3262: `InvalidDefinitionException` when calling `mapper.createObjectNode().putPOJO`
 
 ------
 
