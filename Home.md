@@ -64,6 +64,7 @@ This is my (woefully incomplete) public record of Open Source activities.
 * 2023-02-07 (tue):
     * Merged https://github.com/FasterXML/jackson-core/pull/917 -- Add method to replace `CsvTextBuffer`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3262: `InvalidDefinitionException` when calling `mapper.createObjectNode().putPOJO`
+    * Merged https://github.com/FasterXML/jackson-module-jsonSchema/pull/151 -- Split JSON Schema module into JAXB, Jakarta
 
 ------
 
