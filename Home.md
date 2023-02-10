@@ -69,6 +69,7 @@ This is my (incomplete) public record of Open Source activities.
 * 2023-02-09 (thu):
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/356 -- CBOR, minimal doubles feature
     * Merged https://github.com/FasterXML/jackson-databind/pull/3776 -- Enum, write as lower-case
+    * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/373 -- YAML, quote positive numbers
 
 ------
 
