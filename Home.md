@@ -72,6 +72,8 @@ This is my (incomplete) public record of Open Source activities.
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/373 -- YAML, quote positive numbers
 * 2023-02-13 (mon):
     * Merged https://github.com/FasterXML/jackson-core/pull/864 -- fix [core#863] Max String value length limits
+    * Merged https://github.com/FasterXML/jackson-databind/pull/3783 -- some databind tests
+    * Merged PR for https://github.com/FasterXML/jackson-core/issues/844 -- SLSA release process
 
 ------
 
