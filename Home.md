@@ -76,6 +76,7 @@ This is my (incomplete) public record of Open Source activities.
     * Merged PR for https://github.com/FasterXML/jackson-core/issues/844 -- SLSA release process
 * 2023-02-15 (wed):
     * Merged PR https://github.com/FasterXML/jackson-modules-java8/pull/266 -- Optimization for Date/Time
+    * Added `@k163377` as Kotlin module maintainer
 
 ------
 
