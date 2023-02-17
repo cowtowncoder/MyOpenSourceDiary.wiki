@@ -77,6 +77,8 @@ This is my (incomplete) public record of Open Source activities.
 * 2023-02-15 (wed):
     * Merged PR https://github.com/FasterXML/jackson-modules-java8/pull/266 -- Optimization for Date/Time
     * Added `@k163377` as Kotlin module maintainer
+* 2023-02-16 (thu):
+    * Fixed https://github.com/FasterXML/jackson-core/issues/912 -- Base64 padding failure
 
 ------
 
