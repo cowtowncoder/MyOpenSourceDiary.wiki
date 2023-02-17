@@ -79,6 +79,7 @@ This is my (incomplete) public record of Open Source activities.
     * Added `@k163377` as Kotlin module maintainer
 * 2023-02-16 (thu):
     * Fixed https://github.com/FasterXML/jackson-core/issues/912 -- Base64 padding failure
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/568 -- Configurable linefeed for XML pretty-printing
 
 ------
 
