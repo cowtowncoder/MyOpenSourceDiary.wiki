@@ -80,6 +80,9 @@ This is my (incomplete) public record of Open Source activities.
 * 2023-02-16 (thu):
     * Fixed https://github.com/FasterXML/jackson-core/issues/912 -- Base64 padding failure
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/568 -- Configurable linefeed for XML pretty-printing
+* 2023-02-20 (mon):
+    * Merged https://github.com/FasterXML/jackson-modules-java8/pull/267: Normalize ZoneId on deserialization
+    * Merged https://github.com/FasterXML/jackson-core/pull/921: Add `JsonFactory.Feature` to disable charset detection
 
 ------
 
