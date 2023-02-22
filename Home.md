@@ -84,7 +84,8 @@ This is my (incomplete) public record of Open Source activities.
     * Merged https://github.com/FasterXML/jackson-modules-java8/pull/267: Normalize ZoneId on deserialization
     * Merged https://github.com/FasterXML/jackson-core/pull/921: Add `JsonFactory.Feature` to disable charset detection
 * 2023-02-21 (tue):
-    * Fixed `PrimitiveArrayDeserializers$ByteDeser.deserialize` ignores `DeserializationProblemHandler` for invalid Base64 content
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/3784: `PrimitiveArrayDeserializers$ByteDeser.deserialize` ignores `DeserializationProblemHandler` for invalid Base64 content
+    * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/374: validate escape char settings
 
 ------
 
