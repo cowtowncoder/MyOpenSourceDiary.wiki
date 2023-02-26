@@ -86,8 +86,9 @@ This is my (incomplete) public record of Open Source activities.
 * 2023-02-21 (tue):
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3784: `PrimitiveArrayDeserializers$ByteDeser.deserialize` ignores `DeserializationProblemHandler` for invalid Base64 content
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/374: validate escape char settings
-* 2023-02-26 (syn):
+* 2023-02-26 (sun):
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/390 -- SnakeYAML version upgrade
+    * Merged https://github.com/FasterXML/jackson-core/pull/927 -- FastDoubleParser (0.6 -> 0.7)
 
 ------
 
