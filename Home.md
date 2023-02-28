@@ -90,6 +90,7 @@ This is my (incomplete) public record of Open Source activities.
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/390 -- SnakeYAML version upgrade
     * Merged https://github.com/FasterXML/jackson-core/pull/927 -- FastDoubleParser (0.6 -> 0.7)
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/389 -- YAML "boolean-like" parsing feature flag
+* 2023-02-27 (mon): Fixed https://github.com/FasterXML/jackson-databind/issues/3796 -- Enum, polymorphic
 
 ------
 
