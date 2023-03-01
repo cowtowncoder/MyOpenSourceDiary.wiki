@@ -91,6 +91,7 @@ This is my (incomplete) public record of Open Source activities.
     * Merged https://github.com/FasterXML/jackson-core/pull/927 -- FastDoubleParser (0.6 -> 0.7)
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/389 -- YAML "boolean-like" parsing feature flag
 * 2023-02-27 (mon): Fixed https://github.com/FasterXML/jackson-databind/issues/3796 -- Enum, polymorphic
+* 2023-02-28 (tue): Fixed https://github.com/FasterXML/jackson-datatypes-collections/issues/105 -- Guava dep to 23.6.1-jre
 
 ------
 
