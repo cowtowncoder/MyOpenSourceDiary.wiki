@@ -93,6 +93,10 @@ This is my (incomplete) public record of Open Source activities.
 * 2023-02-27 (mon): Fixed https://github.com/FasterXML/jackson-databind/issues/3796 -- Enum, polymorphic
 * 2023-02-28 (tue): Fixed https://github.com/FasterXML/jackson-datatypes-collections/issues/105 -- Guava dep to 23.6.1-jre
 
+### March
+
+* 2023-03-01 (wed): Fixed https://github.com/FasterXML/jackson-datatypes-collections/issues/104 -- Guava Multimap polymorphic ser
+
 ------
 
 ## 2022
