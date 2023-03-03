@@ -96,6 +96,7 @@ This is my (incomplete) public record of Open Source activities.
 ### March
 
 * 2023-03-01 (wed): Fixed https://github.com/FasterXML/jackson-datatypes-collections/issues/104 -- Guava Multimap polymorphic ser
+* 2023-03-02 (thu): Merged fix for https://github.com/FasterXML/jackson-databind/issues/3638 -- Enums case-insesitive, numbers
 
 ------
 
