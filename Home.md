@@ -104,6 +104,7 @@ This is my (incomplete) public record of Open Source activities.
 * 2023-03-06 (mon):
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/576 -- Nesting tests for XML
     * Merged https://github.com/FasterXML/jackson-databind/pull/3810 -- databind/tree read constraints tests
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/396 -- Readme for YAML config aspects
 
 ------
 
