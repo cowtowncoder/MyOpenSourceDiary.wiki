@@ -103,6 +103,7 @@ This is my (incomplete) public record of Open Source activities.
     * Merged https://github.com/FasterXML/jackson-core/pull/942 -- FastDoubleParser 0.8.0
 * 2023-03-06 (mon):
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/576 -- Nesting tests for XML
+    * Merged https://github.com/FasterXML/jackson-databind/pull/3810 -- databind/tree read constraints tests
 
 ------
 
