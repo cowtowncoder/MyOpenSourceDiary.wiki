@@ -106,6 +106,8 @@ This is my (incomplete) public record of Open Source activities.
     * Merged https://github.com/FasterXML/jackson-databind/pull/3810 -- databind/tree read constraints tests
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/396 -- Readme for YAML config aspects
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/102 -- Guava, case-insensitive Range
+* 2023-03-09 (thu):
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/366 -- CBOR, writeRawUTF8String() not using offset
 
 ------
 
