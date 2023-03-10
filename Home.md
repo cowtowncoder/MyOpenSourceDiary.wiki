@@ -108,6 +108,7 @@ This is my (incomplete) public record of Open Source activities.
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/102 -- Guava, case-insensitive Range
 * 2023-03-09 (thu):
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/366 -- CBOR, writeRawUTF8String() not using offset
+    * Merged https://github.com/FasterXML/jackson-jaxrs-providers/pull/170 -- new JaxRsFeature to read all content
 
 ------
 
