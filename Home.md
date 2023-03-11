@@ -110,6 +110,8 @@ This is my (incomplete) public record of Open Source activities.
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/366 -- CBOR, writeRawUTF8String() not using offset
     * Merged https://github.com/FasterXML/jackson-jaxrs-providers/pull/170 -- new JaxRsFeature to read all content
     * Merged https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/16 -- new JakartaRsFeature to read all content
+* 2023-03-10 (fri):
+    * Merged https://github.com/FasterXML/jackson-databind/pull/3819: Add convenience method `SimpleBeanPropertyFilter.filterOutAll()` as symmetric counterpart of `serializeAll()`
 
 ------
 
