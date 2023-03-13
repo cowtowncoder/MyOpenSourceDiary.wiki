@@ -115,6 +115,7 @@ This is my (incomplete) public record of Open Source activities.
 * 2023-03-12 (sun): Merged fix for https://github.com/FasterXML/jackson-databind/issues/2968 -- `@JsonTypeInfo` read as target type
 * 2023-03-13 (mon):
     * Merged fix for https://github.com/FasterXML/jackson-dataformat-xml/issues/533 -- (Android) java.lang.NoClassDefFoundError: Failed resolution of: Ljavax/xml/stream/XMLInputFactory
+    * Merged https://github.com/FasterXML/jackson-databind/pull/3826 -- Throwable->Exception catching improvement
 
 ------
 
