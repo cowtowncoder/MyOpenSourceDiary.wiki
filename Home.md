@@ -116,6 +116,8 @@ This is my (incomplete) public record of Open Source activities.
 * 2023-03-13 (mon):
     * Merged fix for https://github.com/FasterXML/jackson-dataformat-xml/issues/533 -- (Android) java.lang.NoClassDefFoundError: Failed resolution of: Ljavax/xml/stream/XMLInputFactory
     * Merged https://github.com/FasterXML/jackson-databind/pull/3826 -- Throwable->Exception catching improvement
+* 2023-03-14 (tue):
+    * Merged https://github.com/FasterXML/jackson-core/pull/948 -- Symbol tables to use `StreamConstraintsException`
 
 ------
 
