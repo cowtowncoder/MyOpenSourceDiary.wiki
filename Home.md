@@ -118,6 +118,8 @@ This is my (incomplete) public record of Open Source activities.
     * Merged https://github.com/FasterXML/jackson-databind/pull/3826 -- Throwable->Exception catching improvement
 * 2023-03-14 (tue):
     * Merged https://github.com/FasterXML/jackson-core/pull/948 -- Symbol tables to use `StreamConstraintsException`
+    * Merged Kotlin 2.15 branch to master (finally)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/2667 -- Naming strategy for Enums
 
 ------
 
