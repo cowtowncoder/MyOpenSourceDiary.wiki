@@ -120,6 +120,8 @@ This is my (incomplete) public record of Open Source activities.
     * Merged https://github.com/FasterXML/jackson-core/pull/948 -- Symbol tables to use `StreamConstraintsException`
     * Merged Kotlin 2.15 branch to master (finally)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/2667 -- Naming strategy for Enums
+* 2023-03-17 (fri):
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/3809 -- Add Stream-friendly alternative to `ObjectNode.fields()`: `Set<Map.Entry<String, JsonNode>> properties()`
 
 ------
 
