@@ -124,6 +124,7 @@ This is my (incomplete) public record of Open Source activities.
 * 2023-03-18 (sat): Jackson 2.15.0-rc1 release!!!
 * 2023-03-20 (mon)
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/7 -- Guava Multimap, sorting
+    * Marked https://github.com/FasterXML/jackson-dataformat-xml/issues/286 as fixed: Conflict between `@JsonIdentityInfo` and Unwrapped Lists
 
 ------
 
