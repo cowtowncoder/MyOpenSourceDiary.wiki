@@ -122,9 +122,11 @@ This is my (incomplete) public record of Open Source activities.
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/2667 -- Naming strategy for Enums
 * 2023-03-17 (fri): Fixed https://github.com/FasterXML/jackson-databind/issues/3809 -- Add Stream-friendly alternative to `ObjectNode.fields()`: `Set<Map.Entry<String, JsonNode>> properties()`
 * 2023-03-18 (sat): Jackson 2.15.0-rc1 release!!!
-* 2023-03-20 (mon)
+* 2023-03-20 (mon):
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/7 -- Guava Multimap, sorting
     * Marked https://github.com/FasterXML/jackson-dataformat-xml/issues/286 as fixed: Conflict between `@JsonIdentityInfo` and Unwrapped Lists
+* 2023-03-22 (wed):
+    * Merged https://github.com/FasterXML/jackson-databind/pull/3837 -- TransformerFactory settings (safety)
 
 ------
 
