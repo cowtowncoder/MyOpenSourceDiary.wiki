@@ -126,7 +126,8 @@ This is my (incomplete) public record of Open Source activities.
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/7 -- Guava Multimap, sorting
     * Marked https://github.com/FasterXML/jackson-dataformat-xml/issues/286 as fixed: Conflict between `@JsonIdentityInfo` and Unwrapped Lists
 * 2023-03-22 (wed):
-    * Merged https://github.com/FasterXML/jackson-databind/pull/3837 -- TransformerFactory settings (safety)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/3837 -- TransformerFactory settings (safety)  
+    * Implemented https://github.com/FasterXML/jackson-core/issues/962 -- Add `JsonFactory.setStreamReadConstraints()`
 
 ------
 
