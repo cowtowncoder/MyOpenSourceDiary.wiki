@@ -128,8 +128,9 @@ This is my (incomplete) public record of Open Source activities.
 * 2023-03-22 (wed):
     * Merged https://github.com/FasterXML/jackson-databind/pull/3837 -- TransformerFactory settings (safety)  
     * Implemented https://github.com/FasterXML/jackson-core/issues/962 -- Add `JsonFactory.setStreamReadConstraints()`
-* 2023-03-23 (thu):
-    * Fixed https://github.com/FasterXML/jackson-core/issues/965 -- Gradle Module Metadata removed by shade plugin
+* 2023-03-23 (thu): Fixed https://github.com/FasterXML/jackson-core/issues/965 -- Gradle Module Metadata removed by shade plugin
+* 2023-03-26 (sun):
+    * Filed https://github.com/FasterXML/jackson-dataformats-text/issues/406 -- SnakeYAML OSS-Fuzz -- also added failing unit test
 
 ------
 
