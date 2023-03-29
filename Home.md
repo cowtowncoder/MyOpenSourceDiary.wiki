@@ -129,8 +129,10 @@ This is my (incomplete) public record of Open Source activities.
     * Merged https://github.com/FasterXML/jackson-databind/pull/3837 -- TransformerFactory settings (safety)  
     * Implemented https://github.com/FasterXML/jackson-core/issues/962 -- Add `JsonFactory.setStreamReadConstraints()`
 * 2023-03-23 (thu): Fixed https://github.com/FasterXML/jackson-core/issues/965 -- Gradle Module Metadata removed by shade plugin
-* 2023-03-26 (sun):
-    * Filed https://github.com/FasterXML/jackson-dataformats-text/issues/406 -- SnakeYAML OSS-Fuzz -- also added failing unit test
+* 2023-03-26 (sun): Filed https://github.com/FasterXML/jackson-dataformats-text/issues/406 -- SnakeYAML OSS-Fuzz -- also added failing unit test
+* 2023-03-28 (tue)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/3836 -- `Optional<Boolean>` is not recognized as boolean field
+    * Jackson 2.15.0-rc2 release
 
 ------
 
