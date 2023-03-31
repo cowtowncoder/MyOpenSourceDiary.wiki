@@ -133,6 +133,8 @@ This is my (incomplete) public record of Open Source activities.
 * 2023-03-28 (tue)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3836 -- `Optional<Boolean>` is not recognized as boolean field
     * Jackson 2.15.0-rc2 release
+* 2023-03-30 (thu)
+    * Merge https://github.com/FasterXML/jackson-databind/pull/3848 -- More testing for null-handling for `Record`s
 
 ------
 
