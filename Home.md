@@ -135,6 +135,7 @@ This is my (incomplete) public record of Open Source activities.
     * Jackson 2.15.0-rc2 release
 * 2023-03-30 (thu)
     * Merge https://github.com/FasterXML/jackson-databind/pull/3848 -- More testing for null-handling for `Record`s
+    * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/578 -- XmlMapper duplicates `@JsonAppend` virtual properties
 
 ------
 
