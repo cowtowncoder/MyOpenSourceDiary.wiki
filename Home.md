@@ -139,6 +139,10 @@ This is my (incomplete) public record of Open Source activities.
 * 2023-03-31 (fri)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3566 -- Enum factory problems 
 
+### April:
+
+* 2023-04-02 (sun): Merged https://github.com/FasterXML/jackson-benchmarks/issues/3 -- Currency/floating-point perf tests
+
 ------
 
 ## 2022
