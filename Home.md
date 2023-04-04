@@ -142,6 +142,7 @@ This is my (incomplete) public record of Open Source activities.
 ### April:
 
 * 2023-04-02 (sun): Merged https://github.com/FasterXML/jackson-benchmarks/issues/3 -- Currency/floating-point perf tests
+* 2023-04-04 (tue): Fix https://github.com/FasterXML/jackson-core/issues/967 -- `BigDecimalParser` performance
 
 ------
 
