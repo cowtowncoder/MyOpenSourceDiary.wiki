@@ -148,6 +148,8 @@ This is my (incomplete) public record of Open Source activities.
     * PR for issue core/968: https://github.com/FasterXML/jackson-core/pull/980
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/3814 -- StdJsonNodeDeserializer
     * Merged PR https://github.com/FasterXML/jackson-databind/pull/3791 -- Flush needs to flush read-only map too
+* 2023-04-06 (thu):
+    * https://github.com/FasterXML/jackson-core/pull/981 -- SLSA debug for CI
 
 ------
 
