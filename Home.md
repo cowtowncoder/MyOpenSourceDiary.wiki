@@ -136,8 +136,7 @@ This is my (incomplete) public record of Open Source activities.
 * 2023-03-30 (thu)
     * Merge https://github.com/FasterXML/jackson-databind/pull/3848 -- More testing for null-handling for `Record`s
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/578 -- XmlMapper duplicates `@JsonAppend` virtual properties
-* 2023-03-31 (fri)
-    * Fixed https://github.com/FasterXML/jackson-databind/issues/3566 -- Enum factory problems 
+* 2023-03-31 (fri): Fixed https://github.com/FasterXML/jackson-databind/issues/3566 -- Enum factory problems 
 
 ### April:
 
@@ -149,6 +148,7 @@ This is my (incomplete) public record of Open Source activities.
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/3814 -- StdJsonNodeDeserializer
     * Merged PR https://github.com/FasterXML/jackson-databind/pull/3791 -- Flush needs to flush read-only map too
 * 2023-04-06 (thu):
+    * https://github.com/FasterXML/jackson-core/pull/980 -- Fix [core#968] (BigInteger coercion, perf)
     * https://github.com/FasterXML/jackson-core/pull/981 -- SLSA debug for CI
 
 ------
