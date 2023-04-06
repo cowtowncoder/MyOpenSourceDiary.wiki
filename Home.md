@@ -146,6 +146,7 @@ This is my (incomplete) public record of Open Source activities.
 * 2023-04-05 (wed):
     * Merged https://github.com/FasterXML/jackson-core/pull/979 -- BigInteger tests
     * PR for issue core/968: https://github.com/FasterXML/jackson-core/pull/980
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/3814 -- StdJsonNodeDeserializer
 
 ------
 
