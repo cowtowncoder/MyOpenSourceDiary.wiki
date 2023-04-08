@@ -151,6 +151,8 @@ This is my (incomplete) public record of Open Source activities.
     * https://github.com/FasterXML/jackson-core/pull/980 -- Fix [core#968] (BigInteger coercion, perf)
     * https://github.com/FasterXML/jackson-core/pull/981 -- SLSA debug for CI
     * Fix for https://github.com/FasterXML/jackson-core/issues/730 -- Number accuracy
+* 2023-04-07 (fri):
+    * Fix https://github.com/FasterXML/jackson-core/issues/984 -- JsonGenerator.copyCurrentEventExact()
 
 ------
 
