@@ -152,7 +152,9 @@ This is my (incomplete) public record of Open Source activities.
     * https://github.com/FasterXML/jackson-core/pull/981 -- SLSA debug for CI
     * Fix for https://github.com/FasterXML/jackson-core/issues/730 -- Number accuracy
 * 2023-04-07 (fri): Fix https://github.com/FasterXML/jackson-core/issues/984 -- JsonGenerator.copyCurrentEventExact()
-* 2023-04-08 (sat): Merge test https://github.com/FasterXML/jackson-databind/pull/3867 -- JsonTypeId conflict
+* 2023-04-08 (sat):
+    * Merge test https://github.com/FasterXML/jackson-databind/pull/3867 -- JsonTypeId conflict
+    * Merge https://github.com/FasterXML/jackson-datatypes-misc/pull/31 -- JSONP, BigInteger handling
 
 ------
 
