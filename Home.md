@@ -158,6 +158,7 @@ This is my (incomplete) public record of Open Source activities.
 * 2023-04-09 (sun):
     * Merge test https://github.com/FasterXML/jackson-dataformat-xml/pull/591 -- E-notation for XML root values
     * Merge PR https://github.com/FasterXML/jackson-datatypes-misc/pull/32 -- JSONP equivalent of JSR-353 BigDecimal/BigInteger fix
+    * Merge https://github.com/FasterXML/jackson-datatypes-misc/pull/33 -- Same/similar to 32 ^^^
 
 ------
 
