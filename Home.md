@@ -153,12 +153,13 @@ This is my (incomplete) public record of Open Source activities.
     * Fix for https://github.com/FasterXML/jackson-core/issues/730 -- Number accuracy
 * 2023-04-07 (fri): Fix https://github.com/FasterXML/jackson-core/issues/984 -- JsonGenerator.copyCurrentEventExact()
 * 2023-04-08 (sat):
-    * Merge test https://github.com/FasterXML/jackson-databind/pull/3867 -- JsonTypeId conflict
-    * Merge https://github.com/FasterXML/jackson-datatypes-misc/pull/31 -- JSONP, BigInteger handling
+    * Merged test https://github.com/FasterXML/jackson-databind/pull/3867 -- JsonTypeId conflict
+    * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/31 -- JSONP, BigInteger handling
 * 2023-04-09 (sun):
-    * Merge test https://github.com/FasterXML/jackson-dataformat-xml/pull/591 -- E-notation for XML root values
-    * Merge PR https://github.com/FasterXML/jackson-datatypes-misc/pull/32 -- JSONP equivalent of JSR-353 BigDecimal/BigInteger fix
-    * Merge https://github.com/FasterXML/jackson-datatypes-misc/pull/33 -- Same/similar to 32 ^^^
+    * Merged test https://github.com/FasterXML/jackson-dataformat-xml/pull/591 -- E-notation for XML root values
+    * Merged PR https://github.com/FasterXML/jackson-datatypes-misc/pull/32 -- JSONP equivalent of JSR-353 BigDecimal/BigInteger fix
+    * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/33 -- Same/similar to 32 ^^^
+    * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/34 -- Jakarta-json-api version upgrade
 
 ------
 
