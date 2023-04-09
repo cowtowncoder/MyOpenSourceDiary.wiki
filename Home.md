@@ -155,6 +155,8 @@ This is my (incomplete) public record of Open Source activities.
 * 2023-04-08 (sat):
     * Merge test https://github.com/FasterXML/jackson-databind/pull/3867 -- JsonTypeId conflict
     * Merge https://github.com/FasterXML/jackson-datatypes-misc/pull/31 -- JSONP, BigInteger handling
+* 2023-04-09 (sun):
+    * Merge test https://github.com/FasterXML/jackson-dataformat-xml/pull/591 -- E-notation for XML root values
 
 ------
 
