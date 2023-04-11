@@ -160,6 +160,8 @@ This is my (incomplete) public record of Open Source activities.
     * Merged PR https://github.com/FasterXML/jackson-datatypes-misc/pull/32 -- JSONP equivalent of JSR-353 BigDecimal/BigInteger fix
     * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/33 -- Same/similar to 32 ^^^
     * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/34 -- Jakarta-json-api version upgrade
+* 2023-04-11 (tue):
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/411 -- TOML/fuzz + boundary condition
 
 ------
 
