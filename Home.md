@@ -162,6 +162,7 @@ This is my (incomplete) public record of Open Source activities.
     * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/34 -- Jakarta-json-api version upgrade
 * 2023-04-11 (tue):
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/411 -- TOML/fuzz + boundary condition
+    * Merged fix for https://github.com/FasterXML/jackson-databind/pull/3854 -- Strict type ids
 
 ------
 
