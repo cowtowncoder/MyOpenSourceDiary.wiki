@@ -163,6 +163,8 @@ This is my (incomplete) public record of Open Source activities.
 * 2023-04-11 (tue):
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/411 -- TOML/fuzz + boundary condition
     * Merged fix for https://github.com/FasterXML/jackson-databind/pull/3854 -- Strict type ids
+* 2023-04-12 (wed):
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/3876 -- TypeFactory, specializedType, caching
 
 ------
 
