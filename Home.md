@@ -164,7 +164,9 @@ This is my (incomplete) public record of Open Source activities.
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/411 -- TOML/fuzz + boundary condition
     * Merged fix for https://github.com/FasterXML/jackson-databind/pull/3854 -- Strict type ids
 * 2023-04-12 (wed): Merged fix for https://github.com/FasterXML/jackson-databind/issues/3876 -- TypeFactory, specializedType, caching
-* 2023-04-14 (fri): Merged https://github.com/FasterXML/jackson-dataformats-text/pull/415 -- Use LoaderOptions for enforce-unique-keys
+* 2023-04-14 (fri):
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/415 -- Use LoaderOptions for enforce-unique-keys
+    * Fixed https://github.com/FasterXML/jackson-datatypes-misc/issues/35 -- Update `org.json` dependency
 
 ------
 
