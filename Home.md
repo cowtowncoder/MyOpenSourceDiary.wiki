@@ -167,8 +167,10 @@ This is my (incomplete) public record of Open Source activities.
 * 2023-04-14 (fri):
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/415 -- Use LoaderOptions for enforce-unique-keys
     * Fixed https://github.com/FasterXML/jackson-datatypes-misc/issues/35 -- Update `org.json` dependency
-* 2023-04-17 (mon):
-    * Fixed https://github.com/FasterXML/jackson-annotations/issues/221: Add `JsonFormat.Feature.READ_DATE_TIMESTAMPS_AS_NANOSECONDS`
+* 2023-04-17 (mon): Fixed https://github.com/FasterXML/jackson-annotations/issues/221: Add `JsonFormat.Feature.READ_DATE_TIMESTAMPS_AS_NANOSECONDS`
+* 2023-04-18 (tue): Lots.
+    * Woodstox 6.5.1 release (after merging PR 172 for issue 170)
+    * `jackson-dataformat-xml`, JAX-RS/Jakarta-RS providers: Woodstox 6.5.1 dep upgrade
 
 ------
 
