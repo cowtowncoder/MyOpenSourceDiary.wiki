@@ -173,6 +173,7 @@ This is my (incomplete) public record of Open Source activities.
     * `jackson-dataformat-xml`, JAX-RS/Jakarta-RS providers: Woodstox 6.5.1 dep upgrade
 * 2023-04-22 (sat):
     * Merged https://github.com/FasterXML/jackson-databind/pull/3880 -- Additional ObjectId tests, Javadoc improvements
+    * Jakarta-RS upgrade of RESTeasy client dep
 
 ------
 
