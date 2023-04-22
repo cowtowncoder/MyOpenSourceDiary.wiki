@@ -174,6 +174,7 @@ This is my (incomplete) public record of Open Source activities.
 * 2023-04-22 (sat):
     * Merged https://github.com/FasterXML/jackson-databind/pull/3880 -- Additional ObjectId tests, Javadoc improvements
     * Jakarta-RS upgrade of RESTeasy client dep
+    * Merged https://github.com/FasterXML/jackson-jaxrs-providers/pull/173 --same for JAX-RS provider
 
 ------
 
