@@ -175,6 +175,9 @@ This is my (incomplete) public record of Open Source activities.
     * Merged https://github.com/FasterXML/jackson-databind/pull/3880 -- Additional ObjectId tests, Javadoc improvements
     * Jakarta-RS upgrade of RESTeasy client dep
     * Merged https://github.com/FasterXML/jackson-jaxrs-providers/pull/173 --same for JAX-RS provider
+* 2023-04-24 (sun): JACKSON 2.15.0 RELEASE !!!
+* 2023-04-27 (thu):
+    * Fix https://github.com/FasterXML/jackson-bom/issues/63 -- Gradle Module Metadata plugin 0.3.0 -> 0.4.0
 
 ------
 
