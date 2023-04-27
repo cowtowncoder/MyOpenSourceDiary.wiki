@@ -178,6 +178,7 @@ This is my (incomplete) public record of Open Source activities.
 * 2023-04-24 (sun): JACKSON 2.15.0 RELEASE !!!
 * 2023-04-27 (thu):
     * Fix https://github.com/FasterXML/jackson-bom/issues/63 -- Gradle Module Metadata plugin 0.3.0 -> 0.4.0
+    * Fix https://github.com/FasterXML/jackson-core/issues/999 -- GMM includes shaded dependency, shouldn't
 
 ------
 
