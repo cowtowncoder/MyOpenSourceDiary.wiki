@@ -180,6 +180,8 @@ This is my (incomplete) public record of Open Source activities.
     * Fix https://github.com/FasterXML/jackson-bom/issues/63 -- Gradle Module Metadata plugin 0.3.0 -> 0.4.0
     * Fix https://github.com/FasterXML/jackson-core/issues/999 -- GMM includes shaded dependency, shouldn't
     * Fix https://github.com/FasterXML/jackson-modules-base/issues/204 -- GMM shaded Asm for Afterburner, MrBean
+* 2023-04-28 (fri):
+    * Merge https://github.com/FasterXML/jackson-integration-tests/pull/19 -- Gradle Module Metadata test improvements
 
 ------
 
