@@ -181,8 +181,9 @@ This is my (incomplete) public record of Open Source activities.
     * Fix https://github.com/FasterXML/jackson-core/issues/999 -- GMM includes shaded dependency, shouldn't
     * Fix https://github.com/FasterXML/jackson-modules-base/issues/204 -- GMM shaded Asm for Afterburner, MrBean
 * 2023-04-28 (fri):
-    * Merge https://github.com/FasterXML/jackson-integration-tests/pull/19 -- Gradle Module Metadata test improvements
-    * Merge https://github.com/FasterXML/jackson-datatypes-collections/pull/111 -- backport of Guava fix to 2.14
+    * Merged https://github.com/FasterXML/jackson-integration-tests/pull/19 -- Gradle Module Metadata test improvements
+    * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/111 -- backport of Guava fix to 2.14
+    * Merged https://github.com/FasterXML/jackson-core/pull/1003 -- jackson-core, FDP license/NOTICE
 
 ------
 
