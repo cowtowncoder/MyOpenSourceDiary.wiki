@@ -138,7 +138,7 @@ This is my (incomplete) public record of Open Source activities.
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/578 -- XmlMapper duplicates `@JsonAppend` virtual properties
 * 2023-03-31 (fri): Fixed https://github.com/FasterXML/jackson-databind/issues/3566 -- Enum factory problems 
 
-### April:
+### April 2023
 
 * 2023-04-02 (sun): Merged https://github.com/FasterXML/jackson-benchmarks/issues/3 -- Currency/floating-point perf tests
 * 2023-04-04 (tue): Fix https://github.com/FasterXML/jackson-core/issues/967 -- `BigDecimalParser` performance
@@ -184,8 +184,12 @@ This is my (incomplete) public record of Open Source activities.
     * Merged https://github.com/FasterXML/jackson-integration-tests/pull/19 -- Gradle Module Metadata test improvements
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/111 -- backport of Guava fix to 2.14
     * Merged https://github.com/FasterXML/jackson-core/pull/1003 -- jackson-core, FDP license/NOTICE
-* 2023-04-30 (sun):
-    * Fix https://github.com/FasterXML/jackson-core/issues/1007 -- Improve `StreamReadConstraints` failure message
+* 2023-04-30 (sun): Fix https://github.com/FasterXML/jackson-core/issues/1007 -- Improve `StreamReadConstraints` failure message
+
+### May 2023
+
+* 2023-05-01 (mon):
+    * Merged https://github.com/FasterXML/jackson-databind/pull/3902 -- tests for SimpleModule
 
 ------
 
