@@ -190,6 +190,7 @@ This is my (incomplete) public record of Open Source activities.
 
 * 2023-05-01 (mon):
     * Merged https://github.com/FasterXML/jackson-databind/pull/3902 -- tests for SimpleModule
+    * Merged fix for https://github.com/cowtowncoder/java-uuid-generator/issues/69 -- UUID Version 7
 
 ------
 
