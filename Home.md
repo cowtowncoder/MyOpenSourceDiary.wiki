@@ -192,6 +192,8 @@ This is my (incomplete) public record of Open Source activities.
     * Merged https://github.com/FasterXML/jackson-databind/pull/3902 -- tests for SimpleModule
     * Merged fix for https://github.com/cowtowncoder/java-uuid-generator/issues/69 -- UUID Version 7
          * Release JUG 4.1.1 with fix ^^^
+    * Merge fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/90 -- Guava Cache serializer
+    * Fix https://github.com/FasterXML/jackson-datatypes-collections/issues/113 -- Guava dep 23.x->25.x
 
 ------
 
