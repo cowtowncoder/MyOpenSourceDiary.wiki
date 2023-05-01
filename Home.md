@@ -184,6 +184,8 @@ This is my (incomplete) public record of Open Source activities.
     * Merged https://github.com/FasterXML/jackson-integration-tests/pull/19 -- Gradle Module Metadata test improvements
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/111 -- backport of Guava fix to 2.14
     * Merged https://github.com/FasterXML/jackson-core/pull/1003 -- jackson-core, FDP license/NOTICE
+* 2023-04-30 (sun):
+    * Fix https://github.com/FasterXML/jackson-core/issues/1007 -- Improve `StreamReadConstraints` failure message
 
 ------
 
