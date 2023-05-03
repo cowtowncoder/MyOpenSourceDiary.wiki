@@ -93,7 +93,7 @@ This is my (incomplete) public record of Open Source activities.
 * 2023-02-27 (mon): Fixed https://github.com/FasterXML/jackson-databind/issues/3796 -- Enum, polymorphic
 * 2023-02-28 (tue): Fixed https://github.com/FasterXML/jackson-datatypes-collections/issues/105 -- Guava dep to 23.6.1-jre
 
-### March
+### March 2023
 
 * 2023-03-01 (wed): Fixed https://github.com/FasterXML/jackson-datatypes-collections/issues/104 -- Guava Multimap polymorphic ser
 * 2023-03-02 (thu): Merged fix for https://github.com/FasterXML/jackson-databind/issues/3638 -- Enums case-insesitive, numbers
@@ -194,6 +194,8 @@ This is my (incomplete) public record of Open Source activities.
          * Release JUG 4.1.1 with fix ^^^
     * Merge fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/90 -- Guava Cache serializer
     * Fix https://github.com/FasterXML/jackson-datatypes-collections/issues/113 -- Guava dep 23.x->25.x
+* 2023-05-03 (wed):
+    * Merged https://github.com/FasterXML/jackson-databind/pull/3894 -- Only ignore Record Fields for Deserialization
 
 ------
 
