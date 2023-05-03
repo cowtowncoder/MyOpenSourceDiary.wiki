@@ -196,6 +196,7 @@ This is my (incomplete) public record of Open Source activities.
     * Fix https://github.com/FasterXML/jackson-datatypes-collections/issues/113 -- Guava dep 23.x->25.x
 * 2023-05-03 (wed):
     * Merged https://github.com/FasterXML/jackson-databind/pull/3894 -- Only ignore Record Fields for Deserialization
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/3913 -- NPE for StreamReadConstraints
 
 ------
 
