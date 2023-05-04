@@ -199,6 +199,7 @@ This is my (incomplete) public record of Open Source activities.
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/3913 -- NPE for StreamReadConstraints
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1012 -- `TextBuffer` overrun (negative array index)
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/116 -- Guava Cache deserialization
+    * Fix https://github.com/FasterXML/jackson-databind/issues/3914, https://github.com/FasterXML/jackson-dataformats-text/issues/404: YAML type id for `DEDUCTION` type
 
 ------
 
