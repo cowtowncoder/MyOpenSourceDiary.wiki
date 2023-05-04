@@ -197,6 +197,7 @@ This is my (incomplete) public record of Open Source activities.
 * 2023-05-03 (wed):
     * Merged https://github.com/FasterXML/jackson-databind/pull/3894 -- Only ignore Record Fields for Deserialization
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/3913 -- NPE for StreamReadConstraints
+    * Merged fix for https://github.com/FasterXML/jackson-core/issues/1012 -- `TextBuffer` overrun (negative array index)
 
 ------
 
