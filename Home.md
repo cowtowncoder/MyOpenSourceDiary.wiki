@@ -202,6 +202,7 @@ This is my (incomplete) public record of Open Source activities.
     * Fix https://github.com/FasterXML/jackson-databind/issues/3914, https://github.com/FasterXML/jackson-dataformats-text/issues/404: YAML type id for `DEDUCTION` type
 * 2023-05-04 (thu):
     * Marked https://github.com/FasterXML/jackson-databind/issues/3895 as fixed (via different issue/PR)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/3897 -- Record/POJO, 1-arg
 
 ------
 
