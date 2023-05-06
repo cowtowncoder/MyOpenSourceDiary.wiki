@@ -205,6 +205,7 @@ This is my (incomplete) public record of Open Source activities.
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/3897 -- Record/POJO, 1-arg
 * 2023-05-05 (fri):
     * Jackson 2.14.3 release!
+    * Merged https://github.com/FasterXML/jackson-core/pull/1016 -- always follow CANONICALIZE
 
 ------
 
