@@ -206,8 +206,9 @@ This is my (incomplete) public record of Open Source activities.
 * 2023-05-05 (fri):
     * Jackson 2.14.3 release!
     * Merged https://github.com/FasterXML/jackson-core/pull/1016 -- always follow CANONICALIZE
-* 2023-05-06 (sat):
-    * Completed Jackson 2.15 Overview Blog Post: https://cowtowncoder.medium.com/jackson-2-15-release-overview-ecd10926aa83
+* 2023-05-06 (sat): Completed Jackson 2.15 Overview Blog Post: https://cowtowncoder.medium.com/jackson-2-15-release-overview-ecd10926aa83
+* 2023-05-13 (sat):
+    * Fixed https://github.com/FasterXML/jackson-core/issues/1014 -- Max string value length too low (5 M)
 
 ------
 
