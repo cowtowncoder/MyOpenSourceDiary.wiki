@@ -208,10 +208,11 @@ This is my (incomplete) public record of Open Source activities.
     * Merged https://github.com/FasterXML/jackson-core/pull/1016 -- always follow CANONICALIZE
 * 2023-05-06 (sat): Completed Jackson 2.15 Overview Blog Post: https://cowtowncoder.medium.com/jackson-2-15-release-overview-ecd10926aa83
 * 2023-05-13 (sat): Fixed https://github.com/FasterXML/jackson-core/issues/1014 -- Max string value length too low (5 M)
-* 2023-05-14 sun)
+* 2023-05-14 (sun)
     * Mother's day
     * Merged https://github.com/cowtowncoder/java-uuid-generator/pull/72 for UUID generator, new method; publish 4.2.0
-
+* 2023-05-16 (mon)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/3882 -- JsonNode.withArray()
 
 ------
 
