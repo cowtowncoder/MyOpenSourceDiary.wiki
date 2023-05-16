@@ -213,6 +213,7 @@ This is my (incomplete) public record of Open Source activities.
     * Merged https://github.com/cowtowncoder/java-uuid-generator/pull/72 for UUID generator, new method; publish 4.2.0
 * 2023-05-16 (mon)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3882 -- JsonNode.withArray()
+    * Fixed https://github.com/FasterXML/jackson-core/issues/1023 -- FilterGeneratorDelegate, writeStartArray() delegation
 
 ------
 
