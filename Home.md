@@ -218,6 +218,7 @@ This is my (incomplete) public record of Open Source activities.
 * 2023-05-18 (thu):
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/379 -- Avro logback-test.xml in wrong place
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1027 -- multiple module-info.class files
+    * Merged fix for https://github.com/FasterXML/jackson-core/issues/1028 -- Wrong checksum for `jackson-core`
 
 ------
 
