@@ -217,6 +217,7 @@ This is my (incomplete) public record of Open Source activities.
     * Jackson 2.15.1 release!
 * 2023-05-18 (thu):
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/379 -- Avro logback-test.xml in wrong place
+    * Merged fix for https://github.com/FasterXML/jackson-core/issues/1027 -- multiple module-info.class files
 
 ------
 
