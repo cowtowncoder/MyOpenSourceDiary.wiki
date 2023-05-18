@@ -220,6 +220,8 @@ This is my (incomplete) public record of Open Source activities.
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1027 -- multiple module-info.class files
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1028 -- Wrong checksum for `jackson-core`
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1032 -- missing LICENSE in 2.15.1
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/3938: Record setter not included from interface (2.15 regression)
+
 
 ------
 
