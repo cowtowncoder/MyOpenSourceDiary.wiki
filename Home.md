@@ -222,6 +222,8 @@ This is my (incomplete) public record of Open Source activities.
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1032 -- missing LICENSE in 2.15.1
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3938: Record setter not included from interface (2.15 regression)
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/208 -- fixes Mr Bean Asm Maven dependency inclusion
+* 2023-05-20 (sat):
+    * Released version `52` of https://github.com/FasterXML/oss-parent (after merging Dependabot-provided plug-in dep updates)
 
 
 ------
