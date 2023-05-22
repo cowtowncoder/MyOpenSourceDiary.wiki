@@ -225,6 +225,7 @@ This is my (incomplete) public record of Open Source activities.
 * 2023-05-20 (sat): Released version `52` of https://github.com/FasterXML/oss-parent (after merging Dependabot-provided plug-in dep updates)
 * 2023-05-21 (sun)
     * Merged https://github.com/FasterXML/jackson-core/pull/1019 -- Allow override of `StreamReadContraints` default with `overrideDefaultStreamReadConstraints()`
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/597 -- Serializing `Iterator` etc (fixes 3 issues)
 
 ------
 
