@@ -227,6 +227,8 @@ This is my (incomplete) public record of Open Source activities.
     * Merged https://github.com/FasterXML/jackson-core/pull/1019 -- Allow override of `StreamReadContraints` default with `overrideDefaultStreamReadConstraints()`
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/597 -- Serializing `Iterator` etc (fixes 3 issues)
     * Fix https://github.com/FasterXML/jackson-core/issues/1035 -- `DataInput`-backed parser, root value separator fix
+* 2023-05-22 (mon)
+    * Merged https://github.com/FasterXML/jackson-modules-base/pull/209 -- Add Guice7 module
 
 ------
 
@@ -339,8 +341,7 @@ This is my (incomplete) public record of Open Source activities.
     * https://github.com/FasterXML/jackson-bom/issues/53 -- explain "micro-patch" in `jackson-bom` README
     * https://github.com/FasterXML/jackson-databind/issues/3275 -- JDK 17, Exception serialization
 * 2022-05-27 (fri): https://github.com/FasterXML/jackson-databind/issues/3497 -- Deserialization of Throwables with PropertyNamingStrategy does not work
-* 2022-05-31 (mon)
-    * (finished) https://github.com/FasterXML/jackson-databind/issues/3473 -- re-implementation of \#2816 for 2.14
+* 2022-05-31 (mon): (finished) https://github.com/FasterXML/jackson-databind/issues/3473 -- re-implementation of \#2816 for 2.14
 
 ### June
 
