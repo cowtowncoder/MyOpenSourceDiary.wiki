@@ -229,7 +229,7 @@ This is my (incomplete) public record of Open Source activities.
     * Fix https://github.com/FasterXML/jackson-core/issues/1035 -- `DataInput`-backed parser, root value separator fix
 * 2023-05-22 (mon)
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/209 -- Add Guice7 module
-    * Merged https://github.com/FasterXML/jackson-core/pull/1026/ -- after re-creating as new PR -- add "Include Arrays" filter
+    * Merged https://github.com/FasterXML/jackson-core/pull/1036/ -- after re-creating as new PR -- add "Include Arrays" filter
 
 ------
 
