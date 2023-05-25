@@ -230,6 +230,8 @@ This is my (incomplete) public record of Open Source activities.
 * 2023-05-22 (mon)
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/209 -- Add Guice7 module
     * Merged https://github.com/FasterXML/jackson-core/pull/1036/ -- after re-creating as new PR -- add "Include Arrays" filter
+* 2023-04-24 (wed)
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/599 -- Use `IterationType` for XML module
 
 ------
 
