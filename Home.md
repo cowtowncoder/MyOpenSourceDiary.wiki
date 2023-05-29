@@ -235,6 +235,7 @@ This is my (incomplete) public record of Open Source activities.
 * 2023-05-26 (fri) Merged https://github.com/FasterXML/jackson-databind/pull/3953 -- Use `JsonTypeInfo.Value`
 * 2023-05-29 (mon)
     * Added test for https://github.com/FasterXML/jackson-dataformat-xml/issues/579 -- and closed as "working as intended"
+    * Fixed https://github.com/FasterXML/jackson-core/issues/991 -- Change `StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` default to `false`
 
 ------
 
