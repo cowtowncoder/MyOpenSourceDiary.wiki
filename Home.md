@@ -237,6 +237,12 @@ This is my (incomplete) public record of Open Source activities.
     * Added test for https://github.com/FasterXML/jackson-dataformat-xml/issues/579 -- and closed as "working as intended"
     * Fixed https://github.com/FasterXML/jackson-core/issues/991 -- Change `StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` default to `false`
 
+### June 2023
+
+* 2023-06-03 (sat):
+    * https://github.com/FasterXML/jackson-core/issues/1039 -- Indicate "Redacted" (over "unknown") for non-included source
+    * https://github.com/FasterXML/jackson-core/issues/1041 -- start using AssertJ for `jackson-core`
+
 ------
 
 ## 2022
