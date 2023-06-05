@@ -2,6 +2,10 @@
 
 This is my (incomplete) public record of Open Source activities.
 
+Previous years:
+
+* [2021 and before](2021-and-before)
+
 ## 2023
 
 ### January
