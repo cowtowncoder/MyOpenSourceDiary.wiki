@@ -4,6 +4,7 @@ This is my (incomplete) public record of Open Source activities.
 
 Previous years:
 
+* [2020]
 * [2021 and before](2021-and-before)
 
 ## 2023
@@ -526,85 +527,4 @@ Previous years:
 * 2022-12-16: (Fri) Merged https://github.com/FasterXML/jackson-modules-java8/pull/255 -- Date/Time, schema generation
 * 2022-12-17: (Sat) Merged fix for https://github.com/FasterXML/jackson-datatype-hibernate/issues/158 -- Hibernate 6 module
 * 2022-12-20: (Tue) Merged fix for https://github.com/FasterXML/jackson-databind/issues/3699 -- Allow custom ObjectNode
-
------
-
-## 2021
-
-(way too incomplete, partly due to starting my new job at DataStax in July)
-
-### December
-
-* 2021-12-15: Jackson 2.12.6 patch (last 2.12)
-    * 1 CVE
-* 2021-12-18: Jackson 2.13.1 patch
-    * Same CVE as 2.12.6
-* 2021-12-19: Blogged about "Jackson & log4j/Logback"; sent an email about CVE/sec-issue DB#3328
-* 2021-12-26: Fixed a few issues from TODO list, thanks to being snowed in
-* 2021-12-27: more of the same
-* 2021-12-31:
-    * https://github.com/FasterXML/jackson-core/pull/732: Maven wrapper for `jackson-core`
-    * Blog:https://cowtowncoder.medium.com/converting-between-java-util-uuid-and-byte-d53042789620
-
-### November
-
-* 2021-11-20: Woodstox 6.2.7 release
-
-### September
-
-* 2021-09-30: Jackson 2.13.0 release -- right at the end of Q3 (time crunch)
-
-## 2020
-
-### March
-
-* Jackson 2.11.0.rc1 (first and only release candidate)
-
-### April
-
-* Week of 21.4 2020: [Jackson 2.11](https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.11) released!
-
------
-
-## 2019
-
-### September
-
-* Week of 9. 9. 2019
-    * Joined Tidelift as Lifter, subscribed the first packages
-    * Furious work towards Jackson 2.10 release
-    * BufferRecycler fixes for Aalto, Woodstox
-
------
-
-## 2018
-
-### August
-
-* Week of 22. 8. 2016:
-    * Released Jackson 2.7.7 patch
-* Week of 29. 8. 2016:
-    * Released Jackson 2.8.2
-
------
-
-## 2012
-
-### April
-
-* [Week of 16. 4. 2012](wiki/WeekOf2012_04_16): starting Diary, minor Woodstox fixes
-* [Week of 23. 4. 2012](wiki/WeekOf2012-04-23): Jackson fixes, 2.0.1 release; ClassMate progress
-* [Week of 30. 4. 2012](wiki/WeekOf2012-04-30): Jackson fixes, 1.9.7 release; YAML plug-in 2.0.0
-
-### May
-
-* [Week of 7. 5. 2012](wiki/WeekOf2012-05-07): Minor Async HTTP Client cleanup
-* [Week of 14. 5. 2012](wiki/WeekOf2012-05-14): Jackson 2.0.2 releases, Ning/compress work
-* [Week of 21. 5. 2012](wiki/WeekOf2012-05-21): Work on Ning/compress, AHC, Jackson/Smile, Jackson/XML
-
-### June
-
-* [Week of 11. 6. 2012](wiki/WeekOf2012-06-11): Streaming binary handling for Jackson, modules
-* Week of Vacation -- no activities beyond some email exchanges
-* [Week of 25. 6. 2012](wiki/WeekOf2012-06-25): Jackson 2.0.4 updates, completing binary handling, initial draft of Jackson 2.1 scope
 
