@@ -249,3 +249,4 @@ For earlier years you can find entries here:
     * https://github.com/FasterXML/jackson-core/issues/1041 -- start using AssertJ for `jackson-core`
 * 2023-06-04 (sun): (Leia's Graduation party from UW Foster School of Business)
     * Merge https://github.com/FasterXML/jackson-databind/pull/3962 (for #3924) -- Fix for incorrect coercion fail type wrt to-String from Array/Object
+    * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/119 (fix for #117) -- `ImmutableRangeSet` deserialization
