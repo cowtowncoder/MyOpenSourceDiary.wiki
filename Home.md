@@ -251,3 +251,5 @@ For earlier years you can find entries here:
     * Merge https://github.com/FasterXML/jackson-databind/pull/3962 (for #3924) -- Fix for incorrect coercion fail type wrt to-String from Array/Object
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/119 (fix for #117) -- `ImmutableRangeSet` deserialization
 * 2023-06-05 (mon): Merged https://github.com/FasterXML/jackson-datatype-hibernate/pull/173 -- Hibernate, PersistentSet/Collection serialization
+* 2023-06-06 (tue):
+    * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/120 -- Guava, RangeSetDeserializer backport from 3.0.
