@@ -253,3 +253,4 @@ For earlier years you can find entries here:
 * 2023-06-05 (mon): Merged https://github.com/FasterXML/jackson-datatype-hibernate/pull/173 -- Hibernate, PersistentSet/Collection serialization
 * 2023-06-06 (tue):
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/120 -- Guava, RangeSetDeserializer backport from 3.0.
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/3877 -- Add new `OptBoolean` valued property in `@JsonTypeInfo`, handling, to allow per-polymorphic type loose Type Id handling
