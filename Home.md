@@ -258,3 +258,5 @@ For earlier years you can find entries here:
 * 2023-06-12 (mon):
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/3838 -- ObjectId failure not happening in some cases
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/3968 -- Record alt. constructor detection problems
+* 2023-06-13 (tue): -- Lila's HS Grad party!
+    * Merged https://github.com/FasterXML/jackson-core/pull/1042 -- configurable Spacing for indentation
