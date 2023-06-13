@@ -254,5 +254,6 @@ For earlier years you can find entries here:
 * 2023-06-06 (tue):
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/120 -- Guava, RangeSetDeserializer backport from 3.0.
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/3877 -- Add new `OptBoolean` valued property in `@JsonTypeInfo`, handling, to allow per-polymorphic type loose Type Id handling
-* 2023-06-07 (wed):
-    * Merged https://github.com/FasterXML/jackson-databind/pull/3970 -- follow-up to #3877 (see above)
+* 2023-06-07 (wed): Merged https://github.com/FasterXML/jackson-databind/pull/3970 -- follow-up to #3877 (see above)
+* 2023-06-12 (mon):
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/3838 -- ObjectId failure not happening in some cases
