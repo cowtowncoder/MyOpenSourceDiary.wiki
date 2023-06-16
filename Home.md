@@ -260,3 +260,5 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/3968 -- Record alt. constructor detection problems
 * 2023-06-13 (tue): -- Lila's HS Grad party!
     * Merged https://github.com/FasterXML/jackson-core/pull/1042 -- configurable Spacing for indentation
+* 2023-06-15 (thu)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/2787: Mix-ins do not work for `Enum`s
