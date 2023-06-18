@@ -261,5 +261,6 @@ For earlier years you can find entries here:
 * 2023-06-13 (tue): -- Lila's HS Grad party!
     * Merged https://github.com/FasterXML/jackson-core/pull/1042 -- configurable Spacing for indentation
 * 2023-06-15 (thu): Merged fix for https://github.com/FasterXML/jackson-databind/issues/2787: Mix-ins do not work for `Enum`s
-* 2023-06-17 (sat):
-    * Merged https://github.com/FasterXML/jackson-databind/pull/3991 -- further improvements to Enum handling wrt annotations
+* 2023-06-17 (sat): Merged https://github.com/FasterXML/jackson-databind/pull/3991 -- further improvements to Enum handling wrt annotations
+* 2023-06-18 (sun): -- Fathers' day!
+    * Merged PR to fix https://github.com/FasterXML/jackson-core/issues/1050 -- `Version` & snapshot-info
