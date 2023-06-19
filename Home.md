@@ -268,3 +268,4 @@ For earlier years you can find entries here:
     * Merged PR to fix https://github.com/FasterXML/jackson-modules-java8/issues/272 -- `Instant` deserialization, nano-second override
     * Merged PR https://github.com/FasterXML/jackson-databind/pull/3996 -- helper method `JsonTypeResolverBuilder.withSettings()`
     * Implemented https://github.com/FasterXML/jackson-databind/issues/3965 -- `ObjectNode` + JsonNodeFeature.WRITE_SORTED_PROPERTIES
+    * Merged https://github.com/FasterXML/jackson-databind/pull/3994 -- test refactoring wrt Records
