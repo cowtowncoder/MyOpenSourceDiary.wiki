@@ -270,3 +270,4 @@ For earlier years you can find entries here:
     * Implemented https://github.com/FasterXML/jackson-databind/issues/3965 -- `ObjectNode` + JsonNodeFeature.WRITE_SORTED_PROPERTIES
     * Merged https://github.com/FasterXML/jackson-databind/pull/3994 -- test refactoring wrt Records
     * Fix to Smile format backend, buffer recycling with https://github.com/FasterXML/jackson-dataformats-binary/pull/385
+    * Merge https://github.com/FasterXML/jackson-core/pull/1051 -- adding `JsonGeneratorDelegate`
