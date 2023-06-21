@@ -271,5 +271,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/3994 -- test refactoring wrt Records
     * Fix to Smile format backend, buffer recycling with https://github.com/FasterXML/jackson-dataformats-binary/pull/385
     * Merge https://github.com/FasterXML/jackson-core/pull/1051 -- adding `JsonGeneratorDelegate`
-* 2023-06-20 (tue):
-    * Merged PR https://github.com/FasterXML/jackson-modules-java8/pull/278 -- clean up for base-class constructors
+* 2023-06-20 (tue): Merged PR https://github.com/FasterXML/jackson-modules-java8/pull/278 -- clean up for base-class constructors
+* 2023-06-21 (wed): Merged PR https://github.com/FasterXML/jackson-modules-base/issues/181 -- Blackbird Proxy, JDK 17
