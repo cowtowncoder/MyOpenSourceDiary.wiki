@@ -273,3 +273,10 @@ For earlier years you can find entries here:
     * Merge https://github.com/FasterXML/jackson-core/pull/1051 -- adding `JsonGeneratorDelegate`
 * 2023-06-20 (tue): Merged PR https://github.com/FasterXML/jackson-modules-java8/pull/278 -- clean up for base-class constructors
 * 2023-06-21 (wed): Merged PR https://github.com/FasterXML/jackson-modules-base/issues/181 -- Blackbird Proxy, JDK 17
+
+(Vacation in Istanbul from 21st to 2023-07-02)
+
+### July 2023
+
+* 2023-07-04: (US Independence Day)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4008 -- Optimize `ObjectNode.findValue(s)` etc
