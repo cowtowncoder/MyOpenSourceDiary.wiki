@@ -278,6 +278,8 @@ For earlier years you can find entries here:
 
 ### July 2023
 
-* 2023-07-04: (US Independence Day)
+* 2023-07-04 (tue): (US Independence Day)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4008 -- Optimize `ObjectNode.findValue(s)` etc
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4011 -- `TypeParser`, nesting
+* 2023-07-06 (thu):
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/4009 -- `Locale` from "" 
