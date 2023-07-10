@@ -282,5 +282,7 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4008 -- Optimize `ObjectNode.findValue(s)` etc
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4011 -- `TypeParser`, nesting
 * 2023-07-06 (thu): Fixed https://github.com/FasterXML/jackson-databind/issues/4009 -- `Locale` from "" 
-* 2023-07-07 (fri):
-    * Merged fix for https://github.com/FasterXML/jackson-core/issues/1048 -- StreamWriteConstraints, max nesting depth
+* 2023-07-07 (fri): Merged fix for https://github.com/FasterXML/jackson-core/issues/1048 -- StreamWriteConstraints, max nesting depth
+* 2023-07-10 (mon):
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/4021 -- TooDeepNesting for JsonNode serialization
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4024/ -- EnumNaming test improvements
