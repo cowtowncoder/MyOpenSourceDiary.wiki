@@ -286,3 +286,5 @@ For earlier years you can find entries here:
 * 2023-07-10 (mon):
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4021 -- TooDeepNesting for JsonNode serialization
     * Merged https://github.com/FasterXML/jackson-databind/pull/4024/ -- EnumNaming test improvements
+* 2023-07-11 (tue):
+    * Merged https://github.com/FasterXML/jackson-core/pull/1059 -- `ByteArrayBuilder` fix (harmless)
