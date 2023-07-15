@@ -290,3 +290,10 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-core/pull/1059 -- `ByteArrayBuilder` fix (harmless)
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/602 -- StreamWriteConstraints for XML backend
     * Merged https://github.com/FasterXML/jackson-databind/pull/4025 -- further Enum handling improvements
+* 2023-07-13 (thu):
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4032 -- Enum handling clean-up
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4033 -- Enum handling clean-up
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4034 -- Enum handling clean-up
+* 2023-07-15 (sat):
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4038 -- Enum handling clean-up
+
