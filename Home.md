@@ -296,6 +296,6 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4034 -- Enum handling clean-up
 * 2023-07-15 (sat):
     * Merged https://github.com/FasterXML/jackson-databind/pull/4036 -- Support `@JsonProperty` for Enums even when using `toString()`
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4037 -- Fix `Enum` deserialization to use `@JsonProperty`, `@JsonAlias` even if `EnumNamingStrategy` used
     * Merged https://github.com/FasterXML/jackson-databind/pull/4038 -- Enum handling clean-up
     * Merged https://github.com/FasterXML/jackson-databind/pull/4041 -- EnumValues caching bug fix
-
