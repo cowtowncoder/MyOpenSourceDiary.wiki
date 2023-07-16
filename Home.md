@@ -299,4 +299,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4037 -- Fix `Enum` deserialization to use `@JsonProperty`, `@JsonAlias` even if `EnumNamingStrategy` used
     * Merged https://github.com/FasterXML/jackson-databind/pull/4038 -- Enum deser clean-up
     * Merged https://github.com/FasterXML/jackson-databind/pull/4039 -- Enum serialization improvements
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4040 -- Enum serialization improvements
     * Merged https://github.com/FasterXML/jackson-databind/pull/4041 -- EnumValues caching bug fix
