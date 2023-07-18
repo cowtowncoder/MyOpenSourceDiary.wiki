@@ -301,3 +301,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4039 -- Enum serialization improvements
     * Merged https://github.com/FasterXML/jackson-databind/pull/4040 -- Enum serialization improvements
     * Merged https://github.com/FasterXML/jackson-databind/pull/4041 -- EnumValues caching bug fix
+* 2023-07-17 (mon):
+    * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/37 -- JSON-P, classpath scanning optimization (use Provider)
