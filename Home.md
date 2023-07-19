@@ -304,4 +304,5 @@ For earlier years you can find entries here:
 * 2023-07-17 (mon):
     * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/37 -- JSON-P, classpath scanning optimization (use Provider)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4043 -- Enum serialization fix (minor) wrt lower-casing
-
+* 2023-07-18 (tue):
+    * Fixed https://github.com/FasterXML/jackson-jr/issues/106 -- Double-closing of `JsonGenerator` in `JSON` (3.0.0)
