@@ -309,3 +309,4 @@ For earlier years you can find entries here:
 * 2023-07-24 (mon): Fixed https://github.com/FasterXML/jackson-databind/issues/3992 -- Record, `@JsonIgnore`, deserialization
 * 2023-07-25 (tue):
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3906 -- Record, Constructor auto-detection
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4047 -- `ObjectMapper.valueToTree()` will ignore the configuration `SerializationFeature.WRAP_ROOT_VALUE`
