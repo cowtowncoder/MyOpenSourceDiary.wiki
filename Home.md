@@ -310,5 +310,5 @@ For earlier years you can find entries here:
 * 2023-07-25 (tue):
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3906 -- Record, Constructor auto-detection
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4047 -- `ObjectMapper.valueToTree()` will ignore the configuration `SerializationFeature.WRAP_ROOT_VALUE`
-* 2023-07-26 (wed):
-    * Merged https://github.com/FasterXML/jackson-databind/pull/4056 -- add `ObjectMapper.treeToValue(JsonNode, TypeReference)`
+* 2023-07-26 (wed): Merged https://github.com/FasterXML/jackson-databind/pull/4056 -- add `ObjectMapper.treeToValue(JsonNode, TypeReference)`
+* 2023-07-27 (thu): Merged https://github.com/FasterXML/jackson-databind/pull/4060 -- expose method to know if running on GraalVM
