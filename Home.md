@@ -312,4 +312,6 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4047 -- `ObjectMapper.valueToTree()` will ignore the configuration `SerializationFeature.WRAP_ROOT_VALUE`
 * 2023-07-26 (wed): Merged https://github.com/FasterXML/jackson-databind/pull/4056 -- add `ObjectMapper.treeToValue(JsonNode, TypeReference)`
 * 2023-07-27 (thu): Merged https://github.com/FasterXML/jackson-databind/pull/4060 -- expose method to know if running on GraalVM
-* 2023-07-28 (fri): Merged https://github.com/FasterXML/jackson-core/pull/1067 -- Add `ErrorReportConstraints`
+* 2023-07-28 (fri):
+    * Merged https://github.com/FasterXML/jackson-core/pull/1067 -- Add `ErrorReportConstraints`
+    * Merged https://github.com/FasterXML/jackson-modules-base/pull/216 -- Disable Afterburner, Blackbird, when running under GraalVM
