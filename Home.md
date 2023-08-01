@@ -315,3 +315,5 @@ For earlier years you can find entries here:
 * 2023-07-28 (fri):
     * Merged https://github.com/FasterXML/jackson-core/pull/1067 -- Add `ErrorReportConstraints`
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/216 -- Disable Afterburner, Blackbird, when running under GraalVM
+* 2023-07-31 (mon):
+    * Merged https://github.com/FasterXML/jackson-core/pull/1068 -- more work on `ErrorReportConstraints`
