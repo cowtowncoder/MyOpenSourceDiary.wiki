@@ -317,3 +317,8 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/216 -- Disable Afterburner, Blackbird, when running under GraalVM
 * 2023-07-31 (mon):
     * Merged https://github.com/FasterXML/jackson-core/pull/1068 -- more work on `ErrorReportConstraints`
+
+### August 2023
+
+* 2023-08-02 (wed):
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4063 -- `NativeImageUtil` changes
