@@ -322,3 +322,4 @@ For earlier years you can find entries here:
 
 * 2023-08-02 (wed):
     * Merged https://github.com/FasterXML/jackson-databind/pull/4063 -- `NativeImageUtil` changes
+    * Merged https://github.com/FasterXML/jackson-core/pull/1075 -- ParserBase.growArrayBy() changes
