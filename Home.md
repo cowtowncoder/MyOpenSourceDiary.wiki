@@ -328,3 +328,4 @@ For earlier years you can find entries here:
 * On vacation -- August 03 - 16
 * 2023-08-18 (fri):
     * Merged https://github.com/FasterXML/jackson-core/pull/1081 -- Perf optimization for non-UTF-8 input sources
+    * Merged https://github.com/FasterXML/jackson-annotations/pull/234 -- Add new `JsonTypeInfo.Id.SIMPLE_NAME`
