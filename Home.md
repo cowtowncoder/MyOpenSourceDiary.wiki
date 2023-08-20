@@ -331,3 +331,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-annotations/pull/234 -- Add new `JsonTypeInfo.Id.SIMPLE_NAME`
 * 2023-08-19 (sat):
     * Merged https://github.com/FasterXML/jackson-databind/pull/4080 -- `java.desktop` module no longer optional
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4086 -- make order of `NamedType` resolution stable
