@@ -333,3 +333,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4080 -- `java.desktop` module no longer optional
     * Merged https://github.com/FasterXML/jackson-databind/pull/4086 -- make order of `NamedType` resolution stable
     * Merged https://github.com/FasterXML/jackson-databind/pull/4072 -- custom `Throwable` sub-class deserialization
+    * Fix https://github.com/FasterXML/jackson-databind/issues/4082 -- Block Java 8 Optional ser/deser if no module registered
