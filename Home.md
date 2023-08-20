@@ -329,3 +329,5 @@ For earlier years you can find entries here:
 * 2023-08-18 (fri):
     * Merged https://github.com/FasterXML/jackson-core/pull/1081 -- Perf optimization for non-UTF-8 input sources
     * Merged https://github.com/FasterXML/jackson-annotations/pull/234 -- Add new `JsonTypeInfo.Id.SIMPLE_NAME`
+* 2023-08-19 (sat):
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4080 -- `java.desktop` module no longer optional
