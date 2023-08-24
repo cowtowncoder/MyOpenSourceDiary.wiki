@@ -336,6 +336,6 @@ For earlier years you can find entries here:
     * Fix https://github.com/FasterXML/jackson-databind/issues/4082 -- Block Java 8 Optional ser/deser if no module registered
 * 2023-08-20 (sun):
     * Work on BufferRecycler (add PR 4082)
-    * Merged https://github.com/FasterXML/jackson-databind/pull/4090 -- 
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4090 -- Support sequenced collections
 * 2023-08-23 (mon):
     * Fixed https://github.com/cowtowncoder/java-uuid-generator/pull/80 -- UUIDClock for epoch-generator
