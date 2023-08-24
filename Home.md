@@ -339,3 +339,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4090 -- Support sequenced collections
 * 2023-08-23 (mon):
     * Fixed https://github.com/cowtowncoder/java-uuid-generator/pull/80 -- UUIDClock for epoch-generator
+    * Merged https://github.com/FasterXML/jackson-core/pull/1088 -- Refacory `CharsToNameCanonicalizer`
