@@ -337,6 +337,8 @@ For earlier years you can find entries here:
 * 2023-08-20 (sun):
     * Work on BufferRecycler (add PR 4082)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4090 -- Support sequenced collections
-* 2023-08-23 (mon):
+* 2023-08-23 (wed):
     * Fixed https://github.com/cowtowncoder/java-uuid-generator/pull/80 -- UUIDClock for epoch-generator
-    * Merged https://github.com/FasterXML/jackson-core/pull/1088 -- Refacory `CharsToNameCanonicalizer`
+    * Merged https://github.com/FasterXML/jackson-core/pull/1088 -- Refactor `CharsToNameCanonicalizer`
+* 2023-08-24 (thu):
+    * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/426 -- update to SnakeYAML 2.1
