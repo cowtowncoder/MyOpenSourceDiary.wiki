@@ -342,3 +342,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-core/pull/1088 -- Refactor `CharsToNameCanonicalizer`
 * 2023-08-24 (thu):
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/426 -- update to SnakeYAML 2.1
+        * Fixes 2 YAML issues (400, 420)
