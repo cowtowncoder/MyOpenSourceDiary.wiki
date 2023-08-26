@@ -343,3 +343,5 @@ For earlier years you can find entries here:
 * 2023-08-24 (thu):
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/426 -- update to SnakeYAML 2.1
         * Fixes 2 YAML issues (400, 420)
+* 2023-08-25 (fri):
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4065 -- Add `JsonTypeInfo.Id.SIMPLE_NAME` support
