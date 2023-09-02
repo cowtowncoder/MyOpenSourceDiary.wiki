@@ -345,5 +345,8 @@ For earlier years you can find entries here:
         * Fixes 2 YAML issues (400, 420)
 * 2023-08-25 (fri): Merged https://github.com/FasterXML/jackson-databind/pull/4065 -- Add `JsonTypeInfo.Id.SIMPLE_NAME` support
 * 2023-08-28 (mon): Merged fix for https://github.com/FasterXML/jackson-core/issues/1047 -- StreamingReadConstraints + maxNameLength validation
-* 2023-08-30 (wed):
-    * Merged https://github.com/FasterXML/jackson-core/pull/1064 -- BufferRecyclerPool implementations
+* 2023-08-30 (wed): Merged https://github.com/FasterXML/jackson-core/pull/1064 -- BufferRecyclerPool implementations
+
+### August 2023
+
+* 2023-09-02 (sat): Work on https://github.com/FasterXML/jackson-databind/pull/4066 -- Kotlin support
