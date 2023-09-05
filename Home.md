@@ -347,6 +347,8 @@ For earlier years you can find entries here:
 * 2023-08-28 (mon): Merged fix for https://github.com/FasterXML/jackson-core/issues/1047 -- StreamingReadConstraints + maxNameLength validation
 * 2023-08-30 (wed): Merged https://github.com/FasterXML/jackson-core/pull/1064 -- BufferRecyclerPool implementations
 
-### August 2023
+### September 2023
 
 * 2023-09-02 (sat): Work on https://github.com/FasterXML/jackson-databind/pull/4066 -- Kotlin support
+* 2023-09-04 (mon, labor day):
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4101 -- Configurable cache, initial part of [databind#2502]
