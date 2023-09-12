@@ -351,4 +351,5 @@ For earlier years you can find entries here:
 
 * 2023-09-02 (sat): Work on https://github.com/FasterXML/jackson-databind/pull/4066 -- Kotlin support
 * 2023-09-04 (mon, labor day): Merged https://github.com/FasterXML/jackson-databind/pull/4101 -- Configurable cache, initial part of [databind#2502]
-* 2023-09-05 (thu): Implemented https://github.com/FasterXML/jackson-core/issues/1046 -- Add max-doc-len limit
+* 2023-09-08 (thu): Implemented https://github.com/FasterXML/jackson-core/issues/1046 -- Add max-doc-len limit
+* 2023-09-11 (mon): Merged https://github.com/cowtowncoder/java-uuid-generator/pull/84 -- Add `construct()` methods
