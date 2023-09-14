@@ -353,5 +353,5 @@ For earlier years you can find entries here:
 * 2023-09-04 (mon, labor day): Merged https://github.com/FasterXML/jackson-databind/pull/4101 -- Configurable cache, initial part of [databind#2502]
 * 2023-09-08 (thu): Implemented https://github.com/FasterXML/jackson-core/issues/1046 -- Add max-doc-len limit
 * 2023-09-11 (mon): Merged https://github.com/cowtowncoder/java-uuid-generator/pull/84 -- Add `construct()` methods
-* 2023-09-12 (tue):
-    * Merged https://github.com/FasterXML/jackson-databind/pull/4114 -- Add `contents()` to `LookupCache`
+* 2023-09-12 (tue): Merged https://github.com/FasterXML/jackson-databind/pull/4114 -- Add `contents()` to `LookupCache`
+* 2023-09-13 (wed): Merged https://github.com/FasterXML/jackson-core/pull/1106 -- fixes to `BufferRecyclerPool` handling
