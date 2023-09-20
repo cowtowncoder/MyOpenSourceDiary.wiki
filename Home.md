@@ -355,3 +355,5 @@ For earlier years you can find entries here:
 * 2023-09-11 (mon): Merged https://github.com/cowtowncoder/java-uuid-generator/pull/84 -- Add `construct()` methods
 * 2023-09-12 (tue): Merged https://github.com/FasterXML/jackson-databind/pull/4114 -- Add `contents()` to `LookupCache`
 * 2023-09-13 (wed): Merged https://github.com/FasterXML/jackson-core/pull/1106 -- fixes to `BufferRecyclerPool` handling
+* ... week with relative(s) visiting; work trip ...
+* 2023-09-20 (wed): Merged https://github.com/FasterXML/jackson-databind/pull/4121 -- preserve Array type on Merge
