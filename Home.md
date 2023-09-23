@@ -358,3 +358,5 @@ For earlier years you can find entries here:
 * ... week with relative(s) visiting; work trip ...
 * 2023-09-20 (wed): Merged https://github.com/FasterXML/jackson-databind/pull/4121 -- preserve Array type on Merge
 * 2023-09-22 (fri): Merged https://github.com/FasterXML/jackson-databind/pull/4111 -- SerializerCache configuration
+* 2023-09-23 (sat): Merged https://github.com/FasterXML/jackson-core/pull/1111 -- fix for FilteringParserDelegate
+
