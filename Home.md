@@ -359,4 +359,4 @@ For earlier years you can find entries here:
 * 2023-09-20 (wed): Merged https://github.com/FasterXML/jackson-databind/pull/4121 -- preserve Array type on Merge
 * 2023-09-22 (fri): Merged https://github.com/FasterXML/jackson-databind/pull/4111 -- SerializerCache configuration
 * 2023-09-23 (sat): Merged https://github.com/FasterXML/jackson-core/pull/1111 -- fix for FilteringParserDelegate
-
+* 2023-09-25 (mon): Merged https://github.com/FasterXML/jackson-databind/pull/4115 -- TypeFactory cache size overrides
