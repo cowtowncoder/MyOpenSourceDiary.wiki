@@ -362,3 +362,5 @@ For earlier years you can find entries here:
 * 2023-09-25 (mon): Merged https://github.com/FasterXML/jackson-databind/pull/4115 -- TypeFactory cache size overrides
 * 2023-09-26 (tue):
     * Merged https://github.com/FasterXML/jackson-databind/pull/4122 -- `TypeFactory`, recursive types
+    * Merged tests for JSR-353/org.json Number handling
+    * Continue work on https://github.com/FasterXML/jackson-core/pull/1115 -- generic `BufferRecyclerPool`
