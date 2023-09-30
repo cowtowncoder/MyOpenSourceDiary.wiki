@@ -366,3 +366,4 @@ For earlier years you can find entries here:
     * Continue work on https://github.com/FasterXML/jackson-core/pull/1115 -- generic `BufferRecyclerPool`
 * 2023-09-29 (fri):
     * Implemented https://github.com/FasterXML/jackson-databind/issues/4095 -- `JsonNode.withObjectProperty()`
+    * Implemented https://github.com/FasterXML/jackson-databind/issues/4096 -- `JsonNode.withObject(exprOrProperty)`
