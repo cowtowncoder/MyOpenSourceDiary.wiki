@@ -364,3 +364,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4122 -- `TypeFactory`, recursive types
     * Merged tests for JSR-353/org.json Number handling
     * Continue work on https://github.com/FasterXML/jackson-core/pull/1115 -- generic `BufferRecyclerPool`
+* 2023-09-29 (fri):
+    * Implemented https://github.com/FasterXML/jackson-databind/issues/4095 -- `JsonNode.withObjectProperty()`
