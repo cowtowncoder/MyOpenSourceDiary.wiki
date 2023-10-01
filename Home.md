@@ -367,3 +367,5 @@ For earlier years you can find entries here:
 * 2023-09-29 (fri):
     * Implemented https://github.com/FasterXML/jackson-databind/issues/4095 -- `JsonNode.withObjectProperty()`
     * Implemented https://github.com/FasterXML/jackson-databind/issues/4096 -- `JsonNode.withObject(exprOrProperty)`
+* 2023-09-30 (sat):
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4070 -- fix for `@JsonValue` + `@JsonIgnoreProperties`
