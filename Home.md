@@ -374,3 +374,4 @@ For earlier years you can find entries here:
 * 2023-10-02 (mon):
     * Merged fix for https://github.com/FasterXML/jackson-modules-base/issues/219 -- Jakarta XML Bind annotations, OSGi
     * Implemented https://github.com/FasterXML/jackson-databind/issues/4138 -- test for Double vs BigDecimal
+    * Added test for https://github.com/FasterXML/jackson-databind/issues/3251 to verify it has been fixed by 2.16.0
