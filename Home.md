@@ -375,5 +375,5 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-modules-base/issues/219 -- Jakarta XML Bind annotations, OSGi
     * Implemented https://github.com/FasterXML/jackson-databind/issues/4138 -- test for Double vs BigDecimal
     * Added test for https://github.com/FasterXML/jackson-databind/issues/3251 to verify it has been fixed by 2.16.0
-* 2023-10-3 (tue)
-    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/404 -- Remove Smile-specific buffer recycling
+* 2023-10-03 (tue) Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/404 -- Remove Smile-specific buffer recycling
+* 2023-10-06 (fri) Fixed https://github.com/FasterXML/jackson-databind/pull/4146 -- null checks for `ArrayNode` ctor
