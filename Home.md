@@ -378,3 +378,5 @@ For earlier years you can find entries here:
 * 2023-10-03 (tue) Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/404 -- Remove Smile-specific buffer recycling
 * 2023-10-06 (fri) Fixed https://github.com/FasterXML/jackson-databind/pull/4146 -- null checks for `ArrayNode` ctor
 * 2023-10-09 (mon) Reverted https://github.com/FasterXML/jackson-databind/issues/4118 -- fix for Wildcard type parameters (but with nasty side effects)
+* 2023-10-10 (tue)
+    * Release `stax2-api` 4.2.2 (minor LICENSE file inclusion)
