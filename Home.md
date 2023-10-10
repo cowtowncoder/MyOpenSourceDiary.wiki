@@ -380,3 +380,4 @@ For earlier years you can find entries here:
 * 2023-10-09 (mon) Reverted https://github.com/FasterXML/jackson-databind/issues/4118 -- fix for Wildcard type parameters (but with nasty side effects)
 * 2023-10-10 (tue)
     * Release `stax2-api` 4.2.2 (minor LICENSE file inclusion)
+    * Release `StaxMate` 2.4.1 (dependency upgrades only, wrt Woodstox)
