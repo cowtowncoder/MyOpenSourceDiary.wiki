@@ -381,3 +381,4 @@ For earlier years you can find entries here:
 * 2023-10-10 (tue)
     * Release `stax2-api` 4.2.2 (minor LICENSE file inclusion)
     * Release `StaxMate` 2.4.1 (dependency upgrades only, wrt Woodstox)
+    * Fixed https://github.com/FasterXML/jackson-jr/issues/107 -- `null` for `byte[]` should work
