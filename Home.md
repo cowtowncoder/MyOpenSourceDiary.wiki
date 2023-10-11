@@ -384,3 +384,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-jr/issues/107 -- `null` for `byte[]` should work
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4153 -- missing `ObjectReader.forType(java.lang.reflect.Type)`
     * Fixed https://github.com/FasterXML/java-classmate/pull/77 -- Make `GenericType` not implement `java.io.Serializable`
+    * Release `ClassMate` 1.6.0 (to move to 1.7 with Java 8)
