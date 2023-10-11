@@ -383,3 +383,4 @@ For earlier years you can find entries here:
     * Release `StaxMate` 2.4.1 (dependency upgrades only, wrt Woodstox)
     * Fixed https://github.com/FasterXML/jackson-jr/issues/107 -- `null` for `byte[]` should work
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4153 -- missing `ObjectReader.forType(java.lang.reflect.Type)`
+    * Fixed https://github.com/FasterXML/java-classmate/pull/77 -- Make `GenericType` not implement `java.io.Serializable`
