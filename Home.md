@@ -388,3 +388,5 @@ For earlier years you can find entries here:
 * 2023-10-11 (wed)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4152 -- minor improvements to `AnnotatedMethod.hashCode()`
     * Merged https://github.com/FasterXML/jackson-databind/pull/4144 -- warn on deprecated `PropertyNamingStrategy`
+* 2023-10-12 (thu)
+    * https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.15.3
