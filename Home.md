@@ -387,3 +387,4 @@ For earlier years you can find entries here:
     * Release `ClassMate` 1.6.0 (to move to 1.7 with Java 8)
 * 2023-10-11 (wed)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4152 -- minor improvements to `AnnotatedMethod.hashCode()`
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4144 -- warn on deprecated `PropertyNamingStrategy`
