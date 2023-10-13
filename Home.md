@@ -390,3 +390,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4144 -- warn on deprecated `PropertyNamingStrategy`
 * 2023-10-12 (thu)
     * https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.15.3
+    * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/435 -- YAML number, OSS-Fuzz found decoding issue
