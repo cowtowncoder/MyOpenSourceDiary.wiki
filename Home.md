@@ -391,5 +391,5 @@ For earlier years you can find entries here:
 * 2023-10-12 (thu)
     * https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.15.3
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/435 -- YAML number, OSS-Fuzz found decoding issue
-* 2023-10-16 (mon)
-    * Fixed https://github.com/FasterXML/jackson-datatypes-collections/issues/122 -- PCollections has wrong Module Name in `module-info.class`
+* 2023-10-16 (mon) Fixed https://github.com/FasterXML/jackson-datatypes-collections/issues/122 -- PCollections has wrong Module Name in `module-info.class`
+* 2023-10-17 (tue) Merged -- https://github.com/FasterXML/jackson-databind/pull/4164 -- Do not rewind `position` when serializing direct `ByteBuffer`
