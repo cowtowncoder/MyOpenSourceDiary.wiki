@@ -397,3 +397,5 @@ For earlier years you can find entries here:
     * https://github.com/FasterXML/jackson-databind/pull/4130 -- JDK 21 for CI -- after fixing JDK 21 test fails for `jackson-databind`
     * Merged Dependabot suggested Maven plugin version update in `oss-parent`
     * Merged https://github.com/FasterXML/jackson-databind/pull/4159 -- DefaultTyping for Enums
+* 2023-10-18 (wed)
+    * Follow-up work on https://github.com/FasterXML/jackson-datatypes-collections/issues/122 -- PCollections module-info
