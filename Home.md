@@ -396,3 +396,4 @@ For earlier years you can find entries here:
     * Merged -- https://github.com/FasterXML/jackson-databind/pull/4164 -- Do not rewind `position` when serializing direct `ByteBuffer`
     * https://github.com/FasterXML/jackson-databind/pull/4130 -- JDK 21 for CI -- after fixing JDK 21 test fails for `jackson-databind`
     * Merged Dependabot suggested Maven plugin version update in `oss-parent`
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4159 -- DefaultTyping for Enums
