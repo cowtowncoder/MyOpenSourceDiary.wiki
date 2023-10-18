@@ -394,5 +394,5 @@ For earlier years you can find entries here:
 * 2023-10-16 (mon) Fixed https://github.com/FasterXML/jackson-datatypes-collections/issues/122 -- PCollections has wrong Module Name in `module-info.class`
 * 2023-10-17 (tue)
     * Merged -- https://github.com/FasterXML/jackson-databind/pull/4164 -- Do not rewind `position` when serializing direct `ByteBuffer`
-    * Fix JDK 21 test fails for `jackson-databind`
+    * https://github.com/FasterXML/jackson-databind/pull/4130 -- JDK 21 for CI -- after fixing JDK 21 test fails for `jackson-databind`
     * Merged Dependabot suggested Maven plugin version update in `oss-parent`
