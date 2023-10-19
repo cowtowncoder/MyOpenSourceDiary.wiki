@@ -399,3 +399,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4159 -- DefaultTyping for Enums
 * 2023-10-18 (wed)
     * Follow-up work on https://github.com/FasterXML/jackson-datatypes-collections/issues/122 -- PCollections module-info
+    * Merge https://github.com/FasterXML/jackson-dataformats-text/pull/437 -- SnakeYAML 2.2
