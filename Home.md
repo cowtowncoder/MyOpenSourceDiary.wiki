@@ -400,3 +400,4 @@ For earlier years you can find entries here:
 * 2023-10-18 (wed)
     * Follow-up work on https://github.com/FasterXML/jackson-datatypes-collections/issues/122 -- PCollections module-info
     * Merge https://github.com/FasterXML/jackson-dataformats-text/pull/437 -- SnakeYAML 2.2
+    * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/438 -- CSV, quoting, BigDecimal/BigInteger
