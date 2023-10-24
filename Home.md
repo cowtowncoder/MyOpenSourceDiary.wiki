@@ -405,3 +405,4 @@ For earlier years you can find entries here:
 * 2023-10-20 (fri): Jackson 2.16.0-rc1
 * 2023-10-23 (mon):
     * Fixed https://github.com/FasterXML/jackson-modules-base/issues/223 -- problem with default methods from interface
+    * Merged fix/verification for https://github.com/FasterXML/jackson-databind/issues/1172 -- JsonView with JsonCreator
