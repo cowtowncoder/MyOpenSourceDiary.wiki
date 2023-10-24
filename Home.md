@@ -402,3 +402,6 @@ For earlier years you can find entries here:
     * Merge https://github.com/FasterXML/jackson-dataformats-text/pull/437 -- SnakeYAML 2.2
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/438 -- CSV, quoting, BigDecimal/BigInteger
     * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/198 -- CSV, force quoting of Numbers
+* 2023-10-20 (fri): Jackson 2.16.0-rc1
+* 2023-10-23 (mon):
+    * Fixed https://github.com/FasterXML/jackson-modules-base/issues/223 -- problem with default methods from interface
