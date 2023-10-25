@@ -406,5 +406,7 @@ For earlier years you can find entries here:
 * 2023-10-23 (mon):
     * Fixed https://github.com/FasterXML/jackson-modules-base/issues/223 -- problem with default methods from interface
     * Merged fix/verification for https://github.com/FasterXML/jackson-databind/issues/1172 -- JsonView with JsonCreator
-* 2023-10-24 (tue):
-    * Merged dependabot PRs for `oss-parent`
+* 2023-10-24 (tue): Merged dependabot PRs for `oss-parent`
+* 2023-10-25 (Wed):
+    * Merged test(s) for https://github.com/FasterXML/jackson-databind/issues/4175 -- `private` record deser failing
+    * Merged ion-java upgrade PR -- https://github.com/FasterXML/jackson-dataformats-binary/pull/411
