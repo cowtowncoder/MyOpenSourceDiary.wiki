@@ -412,3 +412,8 @@ For earlier years you can find entries here:
     * Merged ion-java upgrade PR -- https://github.com/FasterXML/jackson-dataformats-binary/pull/411
 * 2023-10-26 (thu): Merged fix for https://github.com/FasterXML/jackson-databind/issues/4175 -- `private` record deser failing
 * 2023-10-27 (fri): Merged PR https://github.com/FasterXML/jackson-databind/pull/4179 -- allow `null` for `InvalidNullException` constructor
+
+### November 2023
+
+* 2023-11-02 (thu): Merged clean-up to `jackson-dataformats-binary` (hand-picked from PR)
+* 2023-11-03 (fri):
