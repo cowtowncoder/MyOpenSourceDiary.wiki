@@ -417,3 +417,4 @@ For earlier years you can find entries here:
 
 * 2023-11-02 (thu): Merged clean-up to `jackson-dataformats-binary` (hand-picked from PR)
 * 2023-11-03 (fri):
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/4184 -- currentValue updated wrong for Empty Objects
