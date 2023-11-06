@@ -416,5 +416,5 @@ For earlier years you can find entries here:
 ### November 2023
 
 * 2023-11-02 (thu): Merged clean-up to `jackson-dataformats-binary` (hand-picked from PR)
-* 2023-11-03 (fri):
-    * Fixed https://github.com/FasterXML/jackson-databind/issues/4184 -- currentValue updated wrong for Empty Objects
+* 2023-11-03 (fri): Fixed https://github.com/FasterXML/jackson-databind/issues/4184 -- currentValue updated wrong for Empty Objects
+* 2023-11-05 (sun): Merged https://github.com/FasterXML/jackson-databind/pull/4189 -- fix for External Type Id handling problem
