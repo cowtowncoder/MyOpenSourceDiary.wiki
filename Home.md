@@ -419,3 +419,5 @@ For earlier years you can find entries here:
 * 2023-11-03 (fri): Fixed https://github.com/FasterXML/jackson-databind/issues/4184 -- currentValue updated wrong for Empty Objects
 * 2023-11-05 (sun): Merged https://github.com/FasterXML/jackson-databind/pull/4189 -- fix for External Type Id handling problem
 * 2023-11-06 (mon): Merged https://github.com/FasterXML/jackson-modules-base/pull/228 -- remove Moditect plugin version override
+* 2023-11-07 (tue):
+    * Merged `oss-parent` dependency update PRs by Dependabot
