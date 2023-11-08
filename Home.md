@@ -421,3 +421,4 @@ For earlier years you can find entries here:
 * 2023-11-06 (mon): Merged https://github.com/FasterXML/jackson-modules-base/pull/228 -- remove Moditect plugin version override
 * 2023-11-07 (tue):
     * Merged `oss-parent` dependency update PRs by Dependabot
+    * Merged https://github.com/FasterXML/jackson-core/pull/1136 -- improved parsing error message
