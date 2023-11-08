@@ -422,3 +422,4 @@ For earlier years you can find entries here:
 * 2023-11-07 (tue):
     * Merged `oss-parent` dependency update PRs by Dependabot
     * Merged https://github.com/FasterXML/jackson-core/pull/1136 -- improved parsing error message
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/1770 -- `BigDecimal`, NaN
