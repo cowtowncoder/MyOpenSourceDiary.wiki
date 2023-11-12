@@ -423,3 +423,4 @@ For earlier years you can find entries here:
     * Merged `oss-parent` dependency update PRs by Dependabot
     * Merged https://github.com/FasterXML/jackson-core/pull/1136 -- improved parsing error message
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/1770 -- `BigDecimal`, NaN
+* 2023-11-11 (sat): Fix https://github.com/FasterXML/jackson-modules-java8/issues/281 -- Allow disabling ZoneId normalization
