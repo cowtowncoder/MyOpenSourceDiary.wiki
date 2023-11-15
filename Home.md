@@ -425,3 +425,5 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/1770 -- `BigDecimal`, NaN
 * 2023-11-11 (sat): Fix https://github.com/FasterXML/jackson-modules-java8/issues/281 -- Allow disabling ZoneId normalization
 * 2023-11-14 (tue): Merge https://github.com/FasterXML/jackson-modules-java8/pull/269 -- JavaTimeFeature for accepting "Stringified" timestamps
+* 2023-11-15 (wed):
+    * Merged https://github.com/FasterXML/jackson-annotations/pull/239 -- Javadoc improvement for `@JsonProperty.required`
