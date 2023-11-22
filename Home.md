@@ -428,6 +428,7 @@ For earlier years you can find entries here:
 * 2023-11-15 (wed):
     * Merged https://github.com/FasterXML/jackson-annotations/pull/239 -- Javadoc improvement for `@JsonProperty.required`
     * Jackson 2.16.0 release!
+* 2023-11-19 (sun): Blog post: https://medium.com/@cowtowncoder/jackson-2-16-0-released-815198562b5b
 * 2023-11-20 (mon):
     * Fixed https://github.com/FasterXML/jackson-modules-java8/issues/288 -- Java 8 Date/Time `LocalDateTimeSerializer` failure
     * Fixed https://github.com/FasterXML/jackson-modules-java8/issues/286 -- Add back deprecated `InstantDeserializer` constructor
