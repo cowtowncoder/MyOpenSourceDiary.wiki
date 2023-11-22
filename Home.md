@@ -431,3 +431,5 @@ For earlier years you can find entries here:
 * 2023-11-20 (mon):
     * Fixed https://github.com/FasterXML/jackson-modules-java8/issues/288 -- Java 8 Date/Time `LocalDateTimeSerializer` failure
     * Fixed https://github.com/FasterXML/jackson-modules-java8/issues/286 -- Add back deprecated `InstantDeserializer` constructor
+* 2023-11-21 (tue):
+    * Merge fix https://github.com/FasterXML/jackson-core/pull/1142 -- Version.equals() NPE
