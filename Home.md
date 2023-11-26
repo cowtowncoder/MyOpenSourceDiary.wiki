@@ -436,3 +436,4 @@ For earlier years you can find entries here:
 * 2023-11-22 (wed):
     * Merged https://github.com/FasterXML/jackson-databind/pull/4212 -- Make `BeanDeserializerModifier` implement `java.io.Serializable`
     * Blog post: https://cowtowncoder.medium.com/jackson-2-16-faster-bigdecimal-reads-b65eb127b899 (written earlier)
+* 2023-11-25 (sat): Merged fix for https://github.com/FasterXML/jackson-databind/issues/4216 -- `BeanDeserializerModifier` with primitive arrays.
