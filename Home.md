@@ -439,3 +439,6 @@ For earlier years you can find entries here:
 * 2023-11-25 (sat):
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4216 -- `BeanDeserializerModifier` with primitive arrays.
     * Fixed https://github.com/FasterXML/jackson-core/issues/1146: `JsonParserDelegate` missing overrides for `canParseAsyn()`, `getNonBlockingInputFeeder()`
+* 2023-11-27 (mon):
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4217 -- Test conversion to JUnit 5
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/4214 -- Polymorphic Deserialization of `EnumSet`
