@@ -443,4 +443,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4217 -- Test conversion to JUnit 5
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4214 -- Polymorphic Deserialization of `EnumSet`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4205 -- Add "sun.*" as JDK package wrt handling
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/4200 -- Content nulls for Delegating `@JsonCreator`
 
