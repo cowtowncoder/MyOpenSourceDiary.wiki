@@ -447,4 +447,5 @@ For earlier years you can find entries here:
 * 2023-11-28 (tue):
     * Merged https://github.com/FasterXML/jackson-databind/pull/4231 -- Tests to verify fix for older issue (3133)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4229 -- regression of `JsonNode.findValues()`
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4195 -- Add `JsonNodeFeature.FAIL_ON_NAN_TO_BIG_DECIMAL_COERCION` to determine what happens on `JsonNode` coercion to `BigDecimal` with NaN
 
