@@ -451,3 +451,7 @@ For earlier years you can find entries here:
 * 2023-11-29 (wed):
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/414 -- simplify NaN detection with `Double.isFinite(double)`
     * Merged https://github.com/FasterXML/jackson-core/pull/1135 -- Show `JsonParser.isNaN()` instability
+
+### December 2023
+
+* 2023-12-02 (sat): Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/616 -- Missing `setNextIsWrapped()` for filtered case
