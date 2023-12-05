@@ -456,3 +456,7 @@ For earlier years you can find entries here:
 
 * 2023-12-02 (sat): Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/616 -- Missing `setNextIsWrapped()` for filtered case
 * 2023-12-03 (sun): Fix https://github.com/FasterXML/jackson-databind/issues/4160 -- deprecate `DefaultTyping.EVERYTHING`
+* 2023-12-04 (mon):
+    * Merged tons of Dependabot-submitted dep updates
+    * https://github.com/FasterXML/jackson-dataformat-xml/pull/621 -- Woodstox-specific test refactoring
+    * Worked on https://github.com/FasterXML/jackson-dataformat-xml/pull/619 -- OSS-Fuzz found problems with SJSXP
