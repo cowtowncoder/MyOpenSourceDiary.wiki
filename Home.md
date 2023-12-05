@@ -460,3 +460,5 @@ For earlier years you can find entries here:
     * Merged tons of Dependabot-submitted dep updates
     * https://github.com/FasterXML/jackson-dataformat-xml/pull/621 -- Woodstox-specific test refactoring
     * Worked on https://github.com/FasterXML/jackson-dataformat-xml/pull/619 -- OSS-Fuzz found problems with SJSXP
+* 2023-12-05 (tue):
+    * Merged https://github.com/FasterXML/oss-parent/pull/114 (and other) -- Dependabot plug-in update PRs
