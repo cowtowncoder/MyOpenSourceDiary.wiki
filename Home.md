@@ -462,4 +462,5 @@ For earlier years you can find entries here:
     * Worked on https://github.com/FasterXML/jackson-dataformat-xml/pull/619 -- OSS-Fuzz found problems with SJSXP
 * 2023-12-05 (tue):
     * Merged https://github.com/FasterXML/oss-parent/pull/114 (and other) -- Dependabot plug-in update PRs
-    * Merge fix for https://github.com/FasterXML/jackson-dataformat-xml/issues/618 -- XML OSS-Fuzz, wrt SJSXP
+    * Merged fix for https://github.com/FasterXML/jackson-dataformat-xml/issues/618 -- XML OSS-Fuzz, wrt SJSXP
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/418 -- Ion, OSS-Fuzz Assert
