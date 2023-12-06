@@ -464,3 +464,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/oss-parent/pull/114 (and other) -- Dependabot plug-in update PRs
     * Merged fix for https://github.com/FasterXML/jackson-dataformat-xml/issues/618 -- XML OSS-Fuzz, wrt SJSXP
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/418 -- Ion, OSS-Fuzz Assert
+    * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/125 -- NPE check for Guava, Eclipse-collection deserializers
