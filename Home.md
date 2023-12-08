@@ -468,3 +468,4 @@ For earlier years you can find entries here:
 * 2023-12-06 (wed): Created https://github.com/FasterXML/jackson-databind/pull/4245 -- `JsonNodeDeserializer` wrt `isNaN()`
 * 2023-12-07 (thu):
     * Merged https://github.com/FasterXML/jackson-core/pull/1157 -- remove custom `BigDecimalParser` logic, use FDP
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/4248 -- ThrowableDeserializer with `null` for "cause"
