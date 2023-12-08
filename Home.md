@@ -465,3 +465,5 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-dataformat-xml/issues/618 -- XML OSS-Fuzz, wrt SJSXP
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/418 -- Ion, OSS-Fuzz Assert
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/125 -- NPE check for Guava, Eclipse-collection deserializers
+* 2023-12-07 (thu):
+    * Merged https://github.com/FasterXML/jackson-core/pull/1157 -- remove custom `BigDecimalParser` logic, use FDP
