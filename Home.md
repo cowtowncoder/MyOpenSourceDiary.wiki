@@ -469,3 +469,5 @@ For earlier years you can find entries here:
 * 2023-12-07 (thu):
     * Merged https://github.com/FasterXML/jackson-core/pull/1157 -- remove custom `BigDecimalParser` logic, use FDP
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4248 -- ThrowableDeserializer with `null` for "cause"
+* 2023-12-09 (sat)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/4250 -- Pre-validate `NumberDeserializers` FP deserializers, "stringified"
