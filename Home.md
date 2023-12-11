@@ -472,3 +472,4 @@ For earlier years you can find entries here:
 * 2023-12-09 (sat) Fixed https://github.com/FasterXML/jackson-databind/issues/4250 -- Pre-validate `NumberDeserializers` FP deserializers, "stringified"
 * 2023-12-10 (sun)
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1161 -- NPE from FastDoubleParser (multiple PRs)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4251 -- Databind /contextual test conversion to JUnit 5
