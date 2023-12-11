@@ -473,3 +473,5 @@ For earlier years you can find entries here:
 * 2023-12-10 (sun)
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1161 -- NPE from FastDoubleParser (multiple PRs)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4251 -- Databind /contextual test conversion to JUnit 5
+* 2023-12-11 (mon)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1165, backport of https://github.com/FasterXML/jackson-core/issues/1161 fix for 2.16.1
