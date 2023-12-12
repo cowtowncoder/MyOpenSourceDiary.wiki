@@ -476,4 +476,5 @@ For earlier years you can find entries here:
 * 2023-12-11 (mon)
     * Merged https://github.com/FasterXML/jackson-core/pull/1165, backport of https://github.com/FasterXML/jackson-core/issues/1161 fix for 2.16.1
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/446 -- YAML, Fuzz problem with `_cleanedTextValue`
+    * Fix https://github.com/FasterXML/jackson-datatypes-collections/pull/129 -- `HostAndPort` deserialization, NPE
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/128 -- Fix for `Range` deserialization `@JsonFormat` overrides
