@@ -478,3 +478,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/446 -- YAML, Fuzz problem with `_cleanedTextValue`
     * Fix https://github.com/FasterXML/jackson-datatypes-collections/pull/129 -- `HostAndPort` deserialization, NPE
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/128 -- Fix for `Range` deserialization `@JsonFormat` overrides
+* 2023-12-13 (wed)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4259 -- Test to verify fix of [databind#3277]
