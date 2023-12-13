@@ -481,3 +481,4 @@ For earlier years you can find entries here:
 * 2023-12-13 (wed)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4259 -- Test to verify fix of [databind#3277]
     * Merged https://github.com/FasterXML/oss-parent/pull/115 -- oss-parent upgrade of Surefire (unit tests) plugin
+    * Fixed https://github.com/FasterXML/jackson-databind/pull/4260 -- OSS-Fuzz problem wrt `TokenBuffer`
