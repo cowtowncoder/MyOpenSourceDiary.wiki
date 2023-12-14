@@ -485,3 +485,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/pull/4261 -- OSS-Fuzz found problem wrt `ThrowableDeserializer`
     * Fixed https://github.com/FasterXML/jackson-datatypes-collections/pull/132 -- Guava, `MultisetDeserializer`, `null` values
     * Fixed https://github.com/FasterXML/jackson-core/issues/1169 -- OSS-Fuzz found problem wrt Number parsing, leading '+'
+    * https://github.com/FasterXML/jackson-databind/pull/4264 -- `ObjectArrayDeserializer` parameterization removal
