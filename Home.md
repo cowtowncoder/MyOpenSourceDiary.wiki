@@ -483,3 +483,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/oss-parent/pull/115 -- oss-parent upgrade of Surefire (unit tests) plugin
     * Fixed https://github.com/FasterXML/jackson-databind/pull/4260 -- OSS-Fuzz found problem wrt `TokenBuffer`
     * Fixed https://github.com/FasterXML/jackson-databind/pull/4261 -- OSS-Fuzz found problem wrt `ThrowableDeserializer`
+    * Fixed https://github.com/FasterXML/jackson-datatypes-collections/pull/132 -- Guava, `MultisetDeserializer`, `null` values
