@@ -491,3 +491,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4262 -- NPE for `TreeSet` null add
     * Fixed https://github.com/FasterXML/jackson-core/issues/1145 -- Escape 'property' for `JsonPointer.append(String)`
     * Fixed https://github.com/FasterXML/jackson-core/issues/1168 -- `JsonPointer.append()` with `JsonPointer.tail()`
+* 2023-12-15 (fri)
+    * Fix https://github.com/FasterXML/jackson-dataformats-binary/pull/423 -- `SmileParser.getTextLength()`, NPE
