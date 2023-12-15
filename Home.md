@@ -488,3 +488,4 @@ For earlier years you can find entries here:
     * https://github.com/FasterXML/jackson-databind/pull/4264 -- `ObjectArrayDeserializer` parameterization removal
 * 2023-12-14 (thu)
     * Merged PR for https://github.com/FasterXML/jackson-databind/issues/736 -- `MapperFeature.REQUIRE_GETTERS_FOR_SETTERS`
+    * Fix https://github.com/FasterXML/jackson-databind/issues/4262 -- NPE for `TreeSet` null add
