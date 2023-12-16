@@ -493,3 +493,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-core/issues/1168 -- `JsonPointer.append()` with `JsonPointer.tail()`
 * 2023-12-15 (fri)
     * Fix https://github.com/FasterXML/jackson-dataformats-binary/pull/423 -- `SmileParser.getTextLength()`, NPE
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/420 -- Ion IndexArrayOutOfBoundsException (OSS-Fuzz)
