@@ -494,3 +494,4 @@ For earlier years you can find entries here:
 * 2023-12-15 (fri)
     * Fix https://github.com/FasterXML/jackson-dataformats-binary/pull/423 -- `SmileParser.getTextLength()`, NPE
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/420 -- Ion IndexArrayOutOfBoundsException (OSS-Fuzz)
+    * https://github.com/FasterXML/jackson-jaxrs-providers/issues/178 -- LRUMap, `jackson-jaxrs-providers`
