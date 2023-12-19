@@ -500,3 +500,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4267 -- JUnit 5 conversion
     * Merged https://github.com/FasterXML/jackson/pull/201 -- Jackson Coding Style
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/136 -- Guava Optional+Unwrapped fix
+* 2023-12-18 (mon)
+    * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/139 -- `GuavaCollectionDeserializer` still throws NPE in some circumstances
