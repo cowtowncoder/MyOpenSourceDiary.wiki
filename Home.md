@@ -502,3 +502,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/136 -- Guava Optional+Unwrapped fix
 * 2023-12-18 (mon)
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/139 -- `GuavaCollectionDeserializer` still throws NPE in some circumstances
+    * Merge fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/424 -- Another NPE for `IonParser`
