@@ -504,3 +504,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/139 -- `GuavaCollectionDeserializer` still throws NPE in some circumstances
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/424 -- Another NPE for `IonParser`
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/426 -- `SmileParser`, invalid 7-bit binary encoding, `nextTextValue()`
+* 2023-12-19 (tue)
+    * Merged https://github.com/FasterXML/oss-parent/pull/117 -- oss-parent update of `maven-plugin-compiler` plugin
