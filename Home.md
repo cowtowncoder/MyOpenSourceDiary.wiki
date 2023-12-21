@@ -510,3 +510,4 @@ For earlier years you can find entries here:
     * Marked https://github.com/FasterXML/jackson-dataformats-binary/issues/303 as fixed -- Ion, decoding, NPE
 * 2023-12-20 (wed)
     * Fixed https://github.com/FasterXML/jackson-datatypes-collections/issues/142 -- Guava `RangeSet` deserializer, NPEs
+    * Fixed https://github.com/FasterXML/jackson-modules-base/issues/231 -- Jakarta XMLBind dep to jakarta.activation
