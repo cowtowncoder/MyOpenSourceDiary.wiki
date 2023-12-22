@@ -515,3 +515,4 @@ For earlier years you can find entries here:
 * 2023-12-21 (thu)
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/pull/429 -- OSS-Fuzz for Ion, corrupt number
     * Add failing tests with https://github.com/FasterXML/jackson-dataformats-binary/pull/430 -- for Ion/428, int/long over-/underflow
+    * Merge fix for https://github.com/FasterXML/jackson-databind/issues/437 -- Allow failing on properties not part of active View.
