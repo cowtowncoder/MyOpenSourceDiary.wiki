@@ -514,3 +514,4 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/woodstox/issues/67 -- Location info for DTD Subset
 * 2023-12-21 (thu)
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/pull/429 -- OSS-Fuzz for Ion, corrupt number
+    * Add failing tests with https://github.com/FasterXML/jackson-dataformats-binary/pull/430 -- for Ion/428, int/long over-/underflow
