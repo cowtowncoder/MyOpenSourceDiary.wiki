@@ -512,3 +512,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-datatypes-collections/issues/142 -- Guava `RangeSet` deserializer, NPEs
     * Fixed https://github.com/FasterXML/jackson-modules-base/issues/231 -- Jakarta XMLBind dep to jakarta.activation
     * Merged fix for https://github.com/FasterXML/woodstox/issues/67 -- Location info for DTD Subset
+* 2023-12-21 (thu)
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/pull/429 -- OSS-Fuzz for Ion, corrupt number
