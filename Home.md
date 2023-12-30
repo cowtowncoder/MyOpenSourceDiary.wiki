@@ -519,3 +519,5 @@ For earlier years you can find entries here:
 * 2023-12-29 (fri)
     * Work on getting https://github.com/FasterXML/jackson-core/pull/1178 merged -- `DefaultPrettyPrinter` improvements
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/433 -- Ion OSS-Fuzz fix
+* 2023-12-30 (sat)
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/434 -- Ion OSS-Fuzz fix wrt parser.getNumberType()
