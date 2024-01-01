@@ -7,6 +7,13 @@ For earlier years you can find entries here:
 * [2022](2022)
 * [2021 and before](2021-and-before)
 
+## 2024
+
+### January
+
+* 2023-01-01 (mon):
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/437 -- another OSS-Fuzz found NPE
+
 ## 2023
 
 ### January
@@ -522,5 +529,4 @@ For earlier years you can find entries here:
 * 2023-12-30 (sat)
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/434 -- Ion OSS-Fuzz fix wrt parser.getNumberType()
     * Merged https://github.com/FasterXML/jackson-databind/pull/4296 -- More JUnit5 test conversions
-* 2023-12-31 (sun)
-    * Merged https://github.com/FasterXML/jackson-core/pull/1178 -- Improvements to `DefaultPrettyPrinter`
+* 2023-12-31 (sun) Merged https://github.com/FasterXML/jackson-core/pull/1178 -- Improvements to `DefaultPrettyPrinter`
