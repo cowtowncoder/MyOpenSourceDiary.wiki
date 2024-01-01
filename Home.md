@@ -521,3 +521,6 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/433 -- Ion OSS-Fuzz fix
 * 2023-12-30 (sat)
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/434 -- Ion OSS-Fuzz fix wrt parser.getNumberType()
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4296 -- More JUnit5 test conversions
+* 2023-12-31 (sun)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1178 -- Improvements to `DefaultPrettyPrinter`
