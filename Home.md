@@ -13,5 +13,6 @@ For earlier years you can find entries here:
 ### January
 
 * 2023-01-01 (mon): Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/437 -- another OSS-Fuzz found NPE
-* 2023-02-02 (tue):
-    * Worked on https://github.com/FasterXML/jackson-datatypes-collections/pull/144 -- PR for Guava `Range` deserialization from "Stringified"
+* 2023-02-02 (tue): Worked on https://github.com/FasterXML/jackson-datatypes-collections/pull/144 -- PR for Guava `Range` deserialization from "Stringified"
+* 2023-02-03 (wed):
+    * Completed and merged fix for https://github.com/FasterXML/jackson-modules-java8/issues/296 -- Date/Time polymorphic serialization with `DEDUCTION`
