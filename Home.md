@@ -4,6 +4,7 @@ This is my (incomplete) public record of Open Source activities.
 
 For earlier years you can find entries here:
 
+* [2023](2023)
 * [2022](2022)
 * [2021 and before](2021-and-before)
 
