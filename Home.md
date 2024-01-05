@@ -1,4 +1,4 @@
-# Open Source Diary of @cowtowncoder -- current (2023)
+# Open Source Diary of @cowtowncoder -- current (2024)
 
 This is my (incomplete) public record of Open Source activities.
 
@@ -19,3 +19,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/144 -- Guava `Range` deserialization from "Stringified" representation
 * 2023-02-04 (thu):
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/pull/440 -- Another Ion-related OSS-Fuzz issue
+    * Implemented initial part of https://github.com/FasterXML/jackson-core/issues/1149 -- Add `JsonParser.getNumberTypeFP()`
