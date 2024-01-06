@@ -24,3 +24,4 @@ For earlier years you can find entries here:
     * Worked on https://github.com/FasterXML/jackson-dataformats-binary/issues/443 -- `JsonParser.getNumberTypeFP()` for Binary backends
         * https://github.com/FasterXML/jackson-dataformats-binary/pull/444 -- First: Avro
         * https://github.com/FasterXML/jackson-dataformats-binary/pull/445 -- Second: CBOR
+        * https://github.com/FasterXML/jackson-dataformats-binary/pull/446 -- Third: Ion
