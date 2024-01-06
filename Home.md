@@ -21,4 +21,6 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/pull/440 -- Another Ion-related OSS-Fuzz issue
     * Implemented initial part of https://github.com/FasterXML/jackson-core/issues/1149 -- Add `JsonParser.getNumberTypeFP()`
 * 2023-02-06 (sat):
-    * https://github.com/FasterXML/jackson-dataformats-binary/pull/444 -- First part of `JsonParser.getNumberTypeFP()` binary support: Avro
+    * Worked on https://github.com/FasterXML/jackson-dataformats-binary/issues/443 -- `JsonParser.getNumberTypeFP()` for Binary backends
+        * https://github.com/FasterXML/jackson-dataformats-binary/pull/444 -- First: Avro
+        * https://github.com/FasterXML/jackson-dataformats-binary/pull/445 -- Second: CBOR
