@@ -27,3 +27,5 @@ For earlier years you can find entries here:
         * https://github.com/FasterXML/jackson-dataformats-binary/pull/446 -- Third: Ion
         * https://github.com/FasterXML/jackson-dataformats-binary/pull/447 -- Fourth: Protobuf
         * https://github.com/FasterXML/jackson-dataformats-binary/pull/448 -- Fifth: Smile
+   * Solving :
+        * Merged https://github.com/FasterXML/jackson-databind/pull/4304 -- Make `TypeIdResolver`s `java.io.Serializable`
