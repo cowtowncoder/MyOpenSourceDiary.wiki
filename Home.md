@@ -25,3 +25,5 @@ For earlier years you can find entries here:
         * https://github.com/FasterXML/jackson-dataformats-binary/pull/444 -- First: Avro
         * https://github.com/FasterXML/jackson-dataformats-binary/pull/445 -- Second: CBOR
         * https://github.com/FasterXML/jackson-dataformats-binary/pull/446 -- Third: Ion
+        * https://github.com/FasterXML/jackson-dataformats-binary/pull/447 -- Fourth: Protobuf
+        * https://github.com/FasterXML/jackson-dataformats-binary/pull/448 -- Fifth: Smile
