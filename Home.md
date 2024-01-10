@@ -30,4 +30,6 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4304 -- Make `TypeIdResolver`s `java.io.Serializable`
 * 2024-01-08 (mon): Merged modified https://github.com/FasterXML/jackson-dataformats-binary/issues/449 -- Fix for `AvroParser` OSS-Fuzz issue
 * 2024-01-09 (tue):
-    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/452: (cbor) `IndexOutOfBoundsException` in `CBORParser` for invalid input
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/453 -- additional fixes to `AvroParserImpl`
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/452 -- `IndexOutOfBoundsException` in `CBORParser` for invalid input
+    * Merged fix for https://github.com/FasterXML/jackson-databind/pull/4311 -- Enum deser, `PropertyNamingStrategy`
