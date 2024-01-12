@@ -35,3 +35,4 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-databind/pull/4311 -- Enum deser, `PropertyNamingStrategy`
 * 2023-01-11 (thu):
     * Merged https://github.com/FasterXML/jackson-databind/pull/4314 -- Better fix for [databind#4302]
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/455 -- Fix for `IonReader.doubleValue()` + AIOOBE
