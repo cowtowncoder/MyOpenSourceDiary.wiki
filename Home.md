@@ -36,3 +36,4 @@ For earlier years you can find entries here:
 * 2023-01-11 (thu):
     * Merged https://github.com/FasterXML/jackson-databind/pull/4314 -- Better fix for [databind#4302]
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/455 -- Fix for `IonReader.doubleValue()` + AIOOBE
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/456 -- Fix for `CBORParser` OSS-Fuzz boundary issue
