@@ -33,7 +33,9 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/453 -- additional fixes to `AvroParserImpl`
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/452 -- `IndexOutOfBoundsException` in `CBORParser` for invalid input
     * Merged fix for https://github.com/FasterXML/jackson-databind/pull/4311 -- Enum deser, `PropertyNamingStrategy`
-* 2023-01-11 (thu):
+* 2024-01-11 (thu):
     * Merged https://github.com/FasterXML/jackson-databind/pull/4314 -- Better fix for [databind#4302]
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/455 -- Fix for `IonReader.doubleValue()` + AIOOBE
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/456 -- Fix for `CBORParser` OSS-Fuzz boundary issue
+* 2024-01-12 (fri)
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/452 -- Fix for `YAMLParser`, OSS-Fuzz identified `NumberFormatException`
