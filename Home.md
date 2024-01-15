@@ -38,5 +38,6 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/455 -- Fix for `IonReader.doubleValue()` + AIOOBE
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/456 -- Fix for `CBORParser` OSS-Fuzz boundary issue
 * 2024-01-12 (fri) Merged https://github.com/FasterXML/jackson-dataformats-text/pull/452 -- Fix for `YAMLParser`, OSS-Fuzz identified `NumberFormatException`
-* 2024-01-13 (sat)
-    * Fixed https://github.com/FasterXML/jackson-core/issues/1186 -- `BufferRecycler` release logic improvement
+* 2024-01-13 (sat) Fixed https://github.com/FasterXML/jackson-core/issues/1186 -- `BufferRecycler` release logic improvement
+* 2024-01-14 (sun)
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/457 -- Yet Another `IonReader` AIOOBE issue
