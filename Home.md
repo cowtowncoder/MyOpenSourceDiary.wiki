@@ -42,3 +42,4 @@ For earlier years you can find entries here:
 * 2024-01-14 (sun)
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/457 -- Yet Another `IonReader` AIOOBE issue
     * Merged https://github.com/FasterXML/jackson-databind/pull/4318 -- Failing unit test for `databind#4309`
+    * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/45 -- Add `CsvGenerator.Feature.WRITE_LINEFEED_AFTER_LAST_ROW`
