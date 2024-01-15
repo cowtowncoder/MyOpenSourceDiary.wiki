@@ -44,3 +44,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4318 -- Failing unit test for `databind#4309`
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/45 -- Add `CsvGenerator.Feature.WRITE_LINEFEED_AFTER_LAST_ROW`
     * Merged https://github.com/FasterXML/jackson-databind/pull/4317/ -- Junit 5 conversions
+* 2024-01-15 (mon) -- MLK Day! (off from work)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4320 -- Fixing [databind#4309], null-handling
