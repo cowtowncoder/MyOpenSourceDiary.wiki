@@ -53,3 +53,4 @@ For earlier years you can find entries here:
     * Worked on PR https://github.com/FasterXML/jackson-databind/pull/4300 -- More `JDKValueInstantiators` (need CLA)
 * 2024-01-16 (tue)
     * Merged https://github.com/FasterXML/jackson-modules-java8/pull/292 -- 1-based `Month` (de)serializer
+    * Woodstox 6.6 release -- https://github.com/FasterXML/woodstox/wiki/Woodstox-Release-6.6
