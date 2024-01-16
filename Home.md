@@ -48,3 +48,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4320 -- Fixing [databind#4309], null-handling
     * Merged https://github.com/FasterXML/jackson-core/pull/1189 -- Failing test for Async parser + filtering
     * https://github.com/FasterXML/jackson-core/issues/1190 -- Add `JsonRecyclerPools` tests
+    * Merged https://github.com/FasterXML/woodstox/pull/174 -- Optional surrogate-pair-entities feature
