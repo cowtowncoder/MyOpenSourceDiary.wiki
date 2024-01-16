@@ -51,3 +51,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/woodstox/pull/174 -- Optional surrogate-pair-entities feature
     * Worked on PR for https://github.com/FasterXML/jackson-modules-java8/issues/274 -- 1-based `Month` serialization (has CLA, ready to merge)
     * Worked on PR https://github.com/FasterXML/jackson-databind/pull/4300 -- More `JDKValueInstantiators` (need CLA)
+* 2024-01-16 (tue)
+    * Merged https://github.com/FasterXML/jackson-modules-java8/pull/292 -- 1-based `Month` (de)serializer
