@@ -49,3 +49,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-core/pull/1189 -- Failing test for Async parser + filtering
     * https://github.com/FasterXML/jackson-core/issues/1190 -- Add `JsonRecyclerPools` tests
     * Merged https://github.com/FasterXML/woodstox/pull/174 -- Optional surrogate-pair-entities feature
+    * Worked on PR for https://github.com/FasterXML/jackson-modules-java8/issues/274 -- 1-based `Month` serialization
