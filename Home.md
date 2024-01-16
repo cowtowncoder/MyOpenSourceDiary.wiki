@@ -55,3 +55,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-modules-java8/pull/292 -- 1-based `Month` (de)serializer
     * Woodstox 6.6 release -- https://github.com/FasterXML/woodstox/wiki/Woodstox-Release-6.6
     * Merged https://github.com/FasterXML/jackson-databind/issues/4316 -- `Throwable` with `@JsonAnyGetter`
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/458 -- OSS-Fuzz creates NPE for CBOR
