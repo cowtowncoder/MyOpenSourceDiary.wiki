@@ -56,3 +56,5 @@ For earlier years you can find entries here:
     * Woodstox 6.6 release -- https://github.com/FasterXML/woodstox/wiki/Woodstox-Release-6.6
     * Merged https://github.com/FasterXML/jackson-databind/issues/4316 -- `Throwable` with `@JsonAnyGetter`
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/458 -- OSS-Fuzz creates NPE for CBOR
+* 2024-01-17 (wed)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4326 -- further fix towards [databind#4316]
