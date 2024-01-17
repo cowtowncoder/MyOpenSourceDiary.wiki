@@ -58,3 +58,5 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/458 -- OSS-Fuzz creates NPE for CBOR
 * 2024-01-17 (wed)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4326 -- further fix towards [databind#4316]
+    * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/133 -- Joda unit test fix for JDK21
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/460 -- Protobuf/NPE/OSS-Fuzz
