@@ -60,3 +60,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4326 -- further fix towards [databind#4316]
     * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/133 -- Joda unit test fix for JDK21
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/460 -- Protobuf/NPE/OSS-Fuzz
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/462 -- Wrong return value for `ProtobufParser.currentName()` at root level
