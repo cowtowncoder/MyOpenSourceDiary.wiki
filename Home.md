@@ -63,3 +63,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/462 -- Wrong return value for `ProtobufParser.currentName()` at root level
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/454 -- YAMLParser, NumberFormatException
     * https://github.com/FasterXML/jackson-dataformat-xml/pull/626 -- Woodstox 6.6 update
+* 2024-01-18 (thu)
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/464 -- CBOR, OSSFuzzer, corrupt String value
