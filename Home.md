@@ -66,3 +66,4 @@ For earlier years you can find entries here:
 * 2024-01-18 (thu) Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/464 -- CBOR, OSSFuzzer, corrupt String value
 * 2024-01-20 (sat)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4331 -- JUnit 5 migration continuation
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4300 -- JDKValueInstantiators changed for GraalVM
