@@ -73,3 +73,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-core/issues/1195 -- `BufferRecycler` sharing
 * 2024-01-23 (tue)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4334 -- `BufferRecycler` release changes for `ObjectMapper`/`ObjectWriter`
+    * Fixed https://github.com/FasterXML/jackson-bom/issues/66 -- `jackson-module-guice7` missing
