@@ -71,3 +71,5 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/507 -- `JsonWriteFeature.ESCAPE_FORWARD_SLASHES`
     * Follow up to ^^^ wrt Jackson 3.0 defaults: https://github.com/FasterXML/jackson-core/pull/1201
     * Fixed https://github.com/FasterXML/jackson-core/issues/1195 -- `BufferRecycler` sharing
+* 2024-01-23 (tue)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4334 -- `BufferRecycler` release changes for `ObjectMapper`/`ObjectWriter`
