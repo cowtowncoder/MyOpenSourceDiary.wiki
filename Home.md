@@ -67,3 +67,6 @@ For earlier years you can find entries here:
 * 2024-01-20 (sat)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4331 -- JUnit 5 migration continuation
     * Merged https://github.com/FasterXML/jackson-databind/pull/4300 -- JDKValueInstantiators changed for GraalVM
+* 2024-01-22 (mon)
+    * Merged fix for https://github.com/FasterXML/jackson-core/issues/507 -- `JsonWriteFeature.ESCAPE_FORWARD_SLASHES`
+    * Follow up to ^^^ wrt Jackson 3.0 defaults: https://github.com/FasterXML/jackson-core/pull/1201
