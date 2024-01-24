@@ -75,3 +75,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4334 -- `BufferRecycler` release changes for `ObjectMapper`/`ObjectWriter`
     * Fixed https://github.com/FasterXML/jackson-bom/issues/66 -- `jackson-module-guice7` missing
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4337 -- `AtomicReference`, `@JsonSerialize(contentConverter)` not working
+    * Fixed https://github.com/FasterXML/jackson-modules-java8/issues/294 -- `Optional` content converter not working
