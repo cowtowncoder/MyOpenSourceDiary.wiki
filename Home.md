@@ -78,3 +78,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-modules-java8/issues/294 -- `Optional` content converter not working
 * 2024-01-24 (wed)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4327 -- `@JsonAlias` polymorphic deduction
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4324 -- RecyclerPool tests
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/468 -- ion-java upgrade
