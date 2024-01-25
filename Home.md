@@ -85,3 +85,4 @@ For earlier years you can find entries here:
         * https://github.com/FasterXML/jackson-dataformats-binary/pull/470 -- Reproduction of [ion#469]
         * https://github.com/FasterXML/jackson-dataformats-binary/pull/472 -- Reproduction of [ion#471]
         * https://github.com/FasterXML/jackson-dataformats-binary/pull/474 -- not-yet-failing repro for [ion#473]
+    * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/456 -- Max nesting depth for YAML parsing, generation
