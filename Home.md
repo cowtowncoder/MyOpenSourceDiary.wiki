@@ -80,3 +80,8 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4327 -- `@JsonAlias` polymorphic deduction
     * Merged https://github.com/FasterXML/jackson-databind/pull/4324 -- RecyclerPool tests
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/468 -- ion-java upgrade
+* 2024-01-25 (thu)
+    * Ion/Fuzz work, PRs:
+        * https://github.com/FasterXML/jackson-dataformats-binary/pull/470 -- Reproduction of [ion#469]
+        * https://github.com/FasterXML/jackson-dataformats-binary/pull/472 -- Reproduction of [ion#471]
+        * https://github.com/FasterXML/jackson-dataformats-binary/pull/474 -- not-yet-failing repro for [ion#473]
