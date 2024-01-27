@@ -88,4 +88,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/456 -- Max nesting depth for YAML parsing, generation
 * 2024-01-26 (fri)
     * Implemented https://github.com/FasterXML/jackson-core/issues/1202 -- Add `RecyclerPool.clear()` method for dropping all pooled Objects
-
+    * Implemented https://github.com/FasterXML/jackson-core/issues/1117 -- Change default `RecyclerPool` to use
