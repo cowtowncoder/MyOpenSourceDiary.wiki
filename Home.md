@@ -91,3 +91,4 @@ For earlier years you can find entries here:
     * Implemented https://github.com/FasterXML/jackson-core/issues/1117 -- Change default `RecyclerPool` to use
 * 2024-01-27 (sat)
     * https://github.com/FasterXML/jackson-annotations/issues/242 -- `@JsonAnySetter` on (constructor) parameters
+    * https://github.com/FasterXML/jackson-databind/pull/4347 -- failing test for [databind#562] (`@JsonAnySetter` via constructor parameter)
