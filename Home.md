@@ -89,3 +89,5 @@ For earlier years you can find entries here:
 * 2024-01-26 (fri)
     * Implemented https://github.com/FasterXML/jackson-core/issues/1202 -- Add `RecyclerPool.clear()` method for dropping all pooled Objects
     * Implemented https://github.com/FasterXML/jackson-core/issues/1117 -- Change default `RecyclerPool` to use
+* 2024-01-27 (sat)
+    * https://github.com/FasterXML/jackson-annotations/issues/242 -- `@JsonAnySetter` on (constructor) parameters
