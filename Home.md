@@ -95,3 +95,5 @@ For earlier years you can find entries here:
 * 2024-01-29 (mon) Implemented https://github.com/FasterXML/jackson-dataformat-xml/issues/631 -- `XmlMapper` createParser()/createGenerator() overloads
 * 2024-01-30 (tue)
     * Implemented https://github.com/FasterXML/jackson-dataformat-xml/issues/324 -- `xsi:type` support for XML output wrt polymorphic handling
+    * Fixed https://github.com/FasterXML/jackson-core/issues/1207 -- StreamReadConstraints.maxNameLen not updated on symbol table
+
