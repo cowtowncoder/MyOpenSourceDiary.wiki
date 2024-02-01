@@ -98,4 +98,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-core/issues/1207 -- StreamReadConstraints.maxNameLen not updated on symbol table
 * 2024-01-31 (wed)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4151 -- `TypeBindings` improvement wrt generic type resolution
-    * Add failing tests for https://github.com/FasterXML/jackson-dataformats-binary/issues/251
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/251 -- buffering of `Ion` `Timestamp` values
