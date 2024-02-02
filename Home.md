@@ -99,3 +99,8 @@ For earlier years you can find entries here:
 * 2024-01-31 (wed)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4151 -- `TypeBindings` improvement wrt generic type resolution
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/251 -- buffering of `Ion` `Timestamp` values
+
+### February
+
+* 2024-02-01 (thu)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/4355 -- Enum.toString(), `null`
