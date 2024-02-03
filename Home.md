@@ -106,3 +106,5 @@ For earlier years you can find entries here:
 * 2024-02-02 (fri)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4362: JUnit 5 conversions continuing
     * https://github.com/FasterXML/jackson-databind/issues/4364 -- `PropertyName.merge()`
+* 2024-02-03 (sat)
+    * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/637 -- XML namespace merging by annotation introspector
