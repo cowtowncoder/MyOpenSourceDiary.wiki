@@ -102,5 +102,6 @@ For earlier years you can find entries here:
 
 ### February
 
-* 2024-02-01 (thu)
-    * Fixed https://github.com/FasterXML/jackson-databind/issues/4355 -- Enum.toString(), `null`
+* 2024-02-01 (thu) Fixed https://github.com/FasterXML/jackson-databind/issues/4355 -- Enum.toString(), `null`
+* 2024-02-02 (fri)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4362: JUnit 5 conversions continuing
