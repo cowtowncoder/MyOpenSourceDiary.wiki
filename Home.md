@@ -111,3 +111,4 @@ For earlier years you can find entries here:
 * Trip to Santa Clara (team on-site)
 * 2024-02-09 (fri)
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/482 -- bunch of Ion decoding fixes
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/481 -- Ion number overflow checks
