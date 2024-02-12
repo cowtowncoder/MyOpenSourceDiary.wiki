@@ -114,3 +114,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/481 -- Ion number overflow checks
 * 2024-02-11 (sun)
     * Fixed https://github.com/FasterXML/jackson-datatypes-collections/issues/145 -- Guava Optional deserializer delegation for empty value
+    * Fix https://github.com/FasterXML/jackson-datatype-joda/pull/134 -- 2 optimizations for Joda deserializers
