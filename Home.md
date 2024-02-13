@@ -115,3 +115,5 @@ For earlier years you can find entries here:
 * 2024-02-11 (sun)
     * Fixed https://github.com/FasterXML/jackson-datatypes-collections/issues/145 -- Guava Optional deserializer delegation for empty value
     * Fix https://github.com/FasterXML/jackson-datatype-joda/pull/134 -- 2 optimizations for Joda deserializers
+* 2024-02-13 (tue)
+    * Merged https://github.com/FasterXML/jackson-modules-base/pull/236 -- Afterburner/3.0, default methods
