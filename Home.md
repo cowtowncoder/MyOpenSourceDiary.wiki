@@ -120,3 +120,5 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4378 -- NPE for `new TextNode(null)`, `equals()`
 * 2024-02-14 (wed)
     * Merged https://github.com/FasterXML/jackson-core/pull/1216 -- minor cleanup of `JsonPointer`
+    * Merged set of minor optimizations:
+         * https://github.com/FasterXML/jackson-core/pull/1219 -- a2q
