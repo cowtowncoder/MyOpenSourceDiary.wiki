@@ -122,3 +122,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-core/pull/1216 -- minor cleanup of `JsonPointer`
     * Merged set of minor optimizations:
          * https://github.com/FasterXML/jackson-core/pull/1219 -- a2q
+         * https://github.com/FasterXML/jackson-core/pull/1203 -- Div by 1000
