@@ -124,3 +124,4 @@ For earlier years you can find entries here:
          * https://github.com/FasterXML/jackson-core/pull/1219 -- a2q
          * https://github.com/FasterXML/jackson-core/pull/1203 -- Div by 1000
          * https://github.com/FasterXML/jackson-core/pull/1217 -- bitwise OR for char checks
+         * https://github.com/FasterXML/jackson-core/pull/1218 -- Surrogate pair conversion optimization
