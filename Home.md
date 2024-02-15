@@ -118,3 +118,5 @@ For earlier years you can find entries here:
 * 2024-02-13 (tue)
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/236 -- Afterburner/3.0, default methods
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4378 -- NPE for `new TextNode(null)`, `equals()`
+* 2024-02-14 (wed)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1216 -- minor cleanup of `JsonPointer`
