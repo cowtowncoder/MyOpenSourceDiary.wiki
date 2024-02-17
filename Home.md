@@ -128,4 +128,5 @@ For earlier years you can find entries here:
     * https://github.com/FasterXML/jackson-core/pull/1223 -- Actual fix for [core#1173] (attempt 2)
 * 2024-02-15 (thu) Merged https://github.com/FasterXML/jackson-core/pull/1225 -- contributed clean up of bits & pieces.
 * 2024-02-16 (fri)
-    * Fix https://github.com/FasterXML/jackson-jr/issues/78 -- Number type wrappers, null deserialization
+    * Fixed https://github.com/FasterXML/jackson-jr/issues/78 -- Number type wrappers, null deserialization
+    * Fixed https://github.com/FasterXML/jackson-jr/issues/112 -- `java.nio.file.Path` custom serialization
