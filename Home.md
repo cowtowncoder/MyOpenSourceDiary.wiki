@@ -130,3 +130,4 @@ For earlier years you can find entries here:
 * 2024-02-16 (fri)
     * Fixed https://github.com/FasterXML/jackson-jr/issues/78 -- Number type wrappers, null deserialization
     * Fixed https://github.com/FasterXML/jackson-jr/issues/112 -- `java.nio.file.Path` custom serialization
+    * Fixed https://github.com/FasterXML/jackson-jr/issues/116 -- Add read/write for `java.nio.file.Path`
