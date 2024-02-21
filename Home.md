@@ -134,4 +134,7 @@ For earlier years you can find entries here:
 * 2024-02-19 (mon)
     * Merged https://github.com/cowtowncoder/java-uuid-generator/pull/95 -- UUIDUtil.extractTimestamp() utility method
     * Add `version.junit5` to `oss-parent`; update dependencies to make use of it.
-    * Merge https://github.com/FasterXML/jackson-jr/pull/111 -- Java 8 date/time support for jackson-jr
+    * Merged https://github.com/FasterXML/jackson-jr/pull/111 -- Java 8 date/time support for jackson-jr
+* 2024-02-20 (tue)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4393 -- UUID deser with/without padding from Base64-encoded String
+    * Merged fix for https://github.com/FasterXML/jackson-jr/issues/93 -- Groovy, metadata, cycle
