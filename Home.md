@@ -139,3 +139,7 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4393 -- UUID deser with/without padding from Base64-encoded String
     * Merged fix for https://github.com/FasterXML/jackson-jr/issues/93 -- Groovy, metadata, cycle
     * Merged https://github.com/cowtowncoder/java-uuid-generator/pull/94 -- Additional epoch-with-random generation method
+* 2024-02-22 (thu) Merged https://github.com/cowtowncoder/java-uuid-generator/pull/96 -- more test coverage, code cleanup
+* 2024-02-23 (fri)
+    * Merge fix for https://github.com/FasterXML/woodstox/issues/196 -- WstxSAXException, endDocument() call
+
