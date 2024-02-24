@@ -141,5 +141,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/cowtowncoder/java-uuid-generator/pull/94 -- Additional epoch-with-random generation method
 * 2024-02-22 (thu) Merged https://github.com/cowtowncoder/java-uuid-generator/pull/96 -- more test coverage, code cleanup
 * 2024-02-23 (fri)
-    * Merge fix for https://github.com/FasterXML/woodstox/issues/196 -- WstxSAXException, endDocument() call
-
+    * Merged fix for https://github.com/FasterXML/woodstox/issues/196 -- WstxSAXException, endDocument() call
+    * Merged https://github.com/FasterXML/jackson-jr/pull/123 -- add support for single-int Constructors
