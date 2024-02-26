@@ -146,3 +146,4 @@ For earlier years you can find entries here:
 * 2024-02-26 (mon): 
     * Merged https://github.com/FasterXML/woodstox/pull/198 -- Woodstox, module metadata
     * Woodstox 6.6.1 release
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4398 -- more JUnit5 conversion
