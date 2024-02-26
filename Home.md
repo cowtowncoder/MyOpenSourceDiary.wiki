@@ -143,3 +143,6 @@ For earlier years you can find entries here:
 * 2024-02-23 (fri)
     * Merged fix for https://github.com/FasterXML/woodstox/issues/196 -- WstxSAXException, endDocument() call
     * Merged https://github.com/FasterXML/jackson-jr/pull/123 -- add support for single-int Constructors
+* 2024-02-26 (mon): 
+    * Merged https://github.com/FasterXML/woodstox/pull/198 -- Woodstox, module metadata
+    * Woodstox 6.6.1 release
