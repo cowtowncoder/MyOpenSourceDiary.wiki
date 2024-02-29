@@ -150,3 +150,4 @@ For earlier years you can find entries here:
     * Jackson 2.17.0-rc1 release
 * 2024-02-28 (wed)
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/465 -- YAML comment escaping improvements
+    * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/466 -- Unit test regression for TOML/3.0
