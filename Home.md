@@ -147,3 +147,6 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/woodstox/pull/198 -- Woodstox, module metadata
     * Woodstox 6.6.1 release
     * Merged https://github.com/FasterXML/jackson-databind/pull/4398 -- more JUnit5 conversion
+    * Jackson 2.17.0-rc1 release
+* 2024-02-28 (wed)
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/465 -- YAML comment escaping improvements
