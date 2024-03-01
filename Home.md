@@ -151,5 +151,9 @@ For earlier years you can find entries here:
 * 2024-02-28 (wed)
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/465 -- YAML comment escaping improvements
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/466 -- Unit test regression for TOML/3.0
-* 2024-02-29 (thu)
-    * Merged https://github.com/FasterXML/jackson-jr/pull/125 -- Support `int[]` deserialization
+* 2024-02-29 (thu) Merged https://github.com/FasterXML/jackson-jr/pull/125 -- Support `int[]` deserialization
+
+### March
+
+* 2024-03-01 (fri) -- Day Off (employee appreciation day)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4405 -- JUnit5 conversion
