@@ -158,3 +158,4 @@ For earlier years you can find entries here:
 * 2024-03-01 (fri) -- Day Off (employee appreciation day)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4405 -- JUnit5 conversion
     * Merged https://github.com/FasterXML/jackson-core/pull/1232 -- Fast FP read/write enabled by default for 3.0
+    * Merged https://github.com/FasterXML/jackson-core/pull/1234 -- Lower default Max Nesting Depth limit for 3.0 (500)
