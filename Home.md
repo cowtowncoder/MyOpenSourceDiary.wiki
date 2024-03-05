@@ -160,5 +160,7 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-core/pull/1232 -- Fast FP read/write enabled by default for 3.0
     * Merged https://github.com/FasterXML/jackson-core/pull/1234 -- Lower default Max Nesting Depth limit for 3.0 (500)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4406 -- No `nulls` for `TextNode` et al (in 3.0)
-* 2024-03-02 (sat(
-    * Created and merged https://github.com/FasterXML/jackson-databind/pull/4408: Add failing test for #4403 (default enum read fail)
+* 2024-03-02 (sat) Created and merged https://github.com/FasterXML/jackson-databind/pull/4408: Add failing test for #4403 (default enum read fail)
+* 2024-03-03 (sun) Merged https://github.com/FasterXML/jackson-core/pull/1235 -- improve `JsonParser.getNumberTypeFP()`
+* 2024-03-04 (mon)
+    * Merged https://github.com/FasterXML/jackson-jr/pull/128 -- jackson-jr, groovy test module
