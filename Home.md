@@ -164,3 +164,4 @@ For earlier years you can find entries here:
 * 2024-03-03 (sun) Merged https://github.com/FasterXML/jackson-core/pull/1235 -- improve `JsonParser.getNumberTypeFP()`
 * 2024-03-04 (mon)
     * Merged https://github.com/FasterXML/jackson-jr/pull/128 -- jackson-jr, groovy test module
+    * Merged weekly Dependabot PRs for plugin updates
