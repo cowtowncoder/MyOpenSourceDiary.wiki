@@ -165,3 +165,5 @@ For earlier years you can find entries here:
 * 2024-03-04 (mon)
     * Merged https://github.com/FasterXML/jackson-jr/pull/128 -- jackson-jr, groovy test module
     * Merged weekly Dependabot PRs for plugin updates
+* 2024-03-06 (wed)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4409 -- Enums + PropertyNamingStrategy
