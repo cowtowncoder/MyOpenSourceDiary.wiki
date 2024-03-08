@@ -168,3 +168,5 @@ For earlier years you can find entries here:
 * 2024-03-06 (wed)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4409 -- Enums + PropertyNamingStrategy
     * Merged https://github.com/FasterXML/jackson-databind/pull/4419 -- Deprecate `JsonNode.asText(String)`
+* 2024-03-07 (thu)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4420 -- Prevent use of "001" as Enum index on deser
