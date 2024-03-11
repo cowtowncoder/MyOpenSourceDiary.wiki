@@ -172,6 +172,6 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4420 -- Prevent use of "001" as Enum index on deser
     * https://github.com/FasterXML/jackson-databind/issues/4417 -- added failing test for
     * Implemented https://github.com/FasterXML/jackson-jr/issues/131 -- JSON.Feature access for Extensions
-* 2024-03-09 (sat)
-    * Jackson 2.16.2 release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.16.2
-
+* 2024-03-09 (sat): Jackson 2.16.2 release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.16.2
+* 2024-03-10 (sun):
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4423 -- jackson-databind JUnit5 conversion
