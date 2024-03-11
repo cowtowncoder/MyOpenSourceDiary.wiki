@@ -175,3 +175,4 @@ For earlier years you can find entries here:
 * 2024-03-09 (sat): Jackson 2.16.2 release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.16.2
 * 2024-03-10 (sun):
     * Merged https://github.com/FasterXML/jackson-databind/pull/4423 -- jackson-databind JUnit5 conversion
+    * Merged Duplicate key detection does not work for (simple) Trees -- Support dup detection for Simple Tree reading
