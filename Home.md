@@ -177,3 +177,6 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4423 -- jackson-databind JUnit5 conversion
     * Merged Duplicate key detection does not work for (simple) Trees -- Support dup detection for Simple Tree reading
     * Merged https://github.com/FasterXML/jackson-jr/pull/130 -- Support JDK 17 Record serialization
+* 2024-03-12 (tue)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4426 -- fix for delegating creator, bogus property name
+    * Jackson 2.17.0 release!
