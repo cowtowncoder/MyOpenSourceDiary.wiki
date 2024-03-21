@@ -180,3 +180,5 @@ For earlier years you can find entries here:
 * 2024-03-12 (tue)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4426 -- fix for delegating creator, bogus property name
     * Jackson 2.17.0 release!
+* 2024-03-20 (wed) -- back from Finland
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4434 -- JUnit5 conversion
