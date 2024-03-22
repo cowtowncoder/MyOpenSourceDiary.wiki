@@ -186,3 +186,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-core/pull/1238 -- JUnit5 conversion (jackson-core)
 * 2024-03-21 (thu)
     * Merged https://github.com/FasterXML/jackson-core/pull/1244 -- JUnit5 conversion (jackson-core)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1245 -- JUnit5 conversion (jackson-core)
