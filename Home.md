@@ -184,3 +184,5 @@ For earlier years you can find entries here:
     * Tons of Dependabot PRs merged
     * Merged https://github.com/FasterXML/jackson-databind/pull/4434 -- JUnit5 conversion (jackson-databind)
     * Merged https://github.com/FasterXML/jackson-core/pull/1238 -- JUnit5 conversion (jackson-core)
+* 2024-03-21 (thu)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1244 -- JUnit5 conversion (jackson-core)
