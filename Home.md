@@ -191,3 +191,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-core/pull/1246 -- JUnit5 conversion 4/6 (jackson-core)
     * Merged https://github.com/FasterXML/jackson-core/pull/1247 -- JUnit5 conversion 5/6 (jackson-core)
     * Merged https://github.com/FasterXML/jackson-core/pull/1248 -- JUnit5 conversion 6/6 (jackson-core)
+* 2024-03-34 (sat)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1241 -- fix `NumberUtil.looksLikeValidNumber()`
