@@ -193,3 +193,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-core/pull/1248 -- JUnit5 conversion 6/6 (jackson-core)
 * 2024-03-34 (sat)
     * Merged https://github.com/FasterXML/jackson-core/pull/1241 -- fix `NumberUtil.looksLikeValidNumber()`
+    * Merge fix for https://github.com/FasterXML/jackson-databind/issues/4435 -- Can't deserialize Stringified BigDecimal
