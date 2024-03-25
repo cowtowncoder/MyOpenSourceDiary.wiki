@@ -197,3 +197,4 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-jr/issues/90 -- USE_BIG_DECIMAL not working with TreeCodec 
 * 2024-03-25 (mon)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4447 -- JUnit5 conversion
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4448 -- JUnit5 conversion as well
