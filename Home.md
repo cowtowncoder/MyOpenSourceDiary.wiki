@@ -201,3 +201,5 @@ For earlier years you can find entries here:
 * 2024-03-26 (tue)
    * Merged https://github.com/FasterXML/woodstox/issues/200 -- Woodstox shading fix (isorelax) 
    * Woodstox 6.6.2 release
+* 2024-03-27 (wed)
+   * Merged https://github.com/FasterXML/jackson-modules-java8/pull/305 -- More supported formats for `ZonedDateTime` as (Map) key
