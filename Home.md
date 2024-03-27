@@ -199,4 +199,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4447 -- JUnit5 conversion
     * Merged https://github.com/FasterXML/jackson-databind/pull/4448 -- JUnit5 conversion as well
 * 2024-03-26 (tue)
-   * Merged https://github.com/FasterXML/woodstox/issues/200 -- Woodstox shading fix (isorelax)
+   * Merged https://github.com/FasterXML/woodstox/issues/200 -- Woodstox shading fix (isorelax) 
+   * Woodstox 6.6.2 release
