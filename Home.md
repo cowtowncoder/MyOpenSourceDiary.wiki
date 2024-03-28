@@ -203,3 +203,4 @@ For earlier years you can find entries here:
    * Woodstox 6.6.2 release
 * 2024-03-27 (wed)
    * Merged https://github.com/FasterXML/jackson-modules-java8/pull/305 -- More supported formats for `ZonedDateTime` as (Map) key
+   * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/468 -- remove sync around `LRUMap` in `CsvMapper`
