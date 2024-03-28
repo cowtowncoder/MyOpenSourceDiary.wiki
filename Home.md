@@ -205,3 +205,5 @@ For earlier years you can find entries here:
    * Merged https://github.com/FasterXML/jackson-modules-java8/pull/305 -- More supported formats for `ZonedDateTime` as (Map) key
    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/468 -- remove sync around `LRUMap` in `CsvMapper`
    * Merged https://github.com/FasterXML/jackson-core/pull/1252 -- replace synchronized for "ThreadLocalBufferManager" with `ReentrantLock`
+* 2024-03-28 (thu)
+   * Merged https://github.com/FasterXML/jackson-core/pull/1251 -- `InternCache` sync
