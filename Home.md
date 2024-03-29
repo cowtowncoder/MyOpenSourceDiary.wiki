@@ -208,3 +208,5 @@ For earlier years you can find entries here:
 * 2024-03-28 (thu)
    * Merged https://github.com/FasterXML/jackson-core/pull/1251 -- `InternCache` sync
    * Wrote https://github.com/FasterXML/jackson-core/pull/1257 -- increase `InternCache` size
+* 2024-03-29 (fri)
+   * Merged https://github.com/FasterXML/jackson-databind/pull/4430 -- sync for `DeserializerCache`
