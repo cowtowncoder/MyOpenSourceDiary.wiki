@@ -211,3 +211,5 @@ For earlier years you can find entries here:
 * 2024-03-29 (fri) Merged https://github.com/FasterXML/jackson-databind/pull/4430 -- sync for `DeserializerCache`
 * 2024-03-30 (sat)
    * Merged https://github.com/FasterXML/oss-parent/pull/128 -- Moditect plugin version
+   * Merged https://github.com/FasterXML/jackson-databind/pull/4460 -- JUnit5 conversion
+   * Merged https://github.com/FasterXML/jackson-databind/pull/4462 -- BaseMapTest, junit4 removal
