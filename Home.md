@@ -218,3 +218,5 @@ For earlier years you can find entries here:
 
 ### April
 
+* 2024-04-03 (wed)
+   * Merged https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/26 -- remove synchronized blocks
