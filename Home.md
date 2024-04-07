@@ -226,4 +226,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-annotations/pull/248 -- JUnit5 conversion
     * Merged https://github.com/FasterXML/jackson-databind/pull/4456 -- DeserializerCache, locking
 * 2024-04-07 (sun)
-    * Merged https://github.com/FasterXML/jackson-databind/pull/4458
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4458 -- Rewrite sync for BeanDeserializerBase
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4472 -- Rewrite sync for TypeDeserializerBase
