@@ -228,3 +228,4 @@ For earlier years you can find entries here:
 * 2024-04-07 (sun)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4458 -- Rewrite sync for BeanDeserializerBase
     * Merged https://github.com/FasterXML/jackson-databind/pull/4472 -- Rewrite sync for TypeDeserializerBase
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/484 -- Rewrite sync in ProtobufMapper
