@@ -223,3 +223,4 @@ For earlier years you can find entries here:
 * 2024-04-06 (sat)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4467 -- NON_DEFAULT handling
     * Merged https://github.com/FasterXML/jackson-databind/pull/4469 -- `null` + set
+    * Merged https://github.com/FasterXML/jackson-annotations/pull/248 -- JUnit5 conversion
