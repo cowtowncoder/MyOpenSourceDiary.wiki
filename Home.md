@@ -231,3 +231,6 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/484 -- Rewrite sync in ProtobufMapper
 * 2024-04-08 (mon)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4476 -- JsonNode javadoc improvement
+    * https://github.com/FasterXML/jackson-jr/pull/141 -- Dependabot plugin upgrade
+    * https://github.com/FasterXML/jackson-core/pull/1259  -- Dependabot plugin upgrade
+    * https://github.com/FasterXML/jackson-databind/pull/4475 -- Dependabot plugin upgrade
