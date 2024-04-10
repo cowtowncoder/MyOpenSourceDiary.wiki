@@ -234,3 +234,5 @@ For earlier years you can find entries here:
     * https://github.com/FasterXML/jackson-jr/pull/141 -- Dependabot plugin upgrade
     * https://github.com/FasterXML/jackson-core/pull/1259  -- Dependabot plugin upgrade
     * https://github.com/FasterXML/jackson-databind/pull/4475 -- Dependabot plugin upgrade
+* 2024-04-09 (tue)
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/486 -- ion-java dep update
