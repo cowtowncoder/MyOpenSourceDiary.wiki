@@ -240,3 +240,4 @@ For earlier years you can find entries here:
 * 2024-04-10 (wed)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4474 -- allow use of `double`-taking single-arg constructor to deser from JSON Integer
     * Merged https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/28 -- add `volatile` for safer access
+    * Merged https://github.com/FasterXML/jackson-jaxrs-providers/pull/187 -- add `volatile` for safer access
