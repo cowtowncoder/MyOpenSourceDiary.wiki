@@ -247,3 +247,4 @@ For earlier years you can find entries here:
          * https://github.com/FasterXML/oss-parent/pull/132 -- scm plugin
          * https://github.com/FasterXML/oss-parent/pull/133 -- jar plugin
     * Merged https://github.com/FasterXML/jackson-databind/pull/4477 -- failing for a Record+Creator issue
+    * Merged https://github.com/FasterXML/jackson-core/issues/1262 -- add `RecyclerPool.pooledCount()`
