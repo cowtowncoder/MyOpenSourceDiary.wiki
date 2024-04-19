@@ -250,3 +250,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-core/issues/1262 -- add `RecyclerPool.pooledCount()`
 * 2024-04-18 (thu)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4483 -- remove `final` from `BeanSerializer.serialize()`
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/4481 -- Enum setting override
