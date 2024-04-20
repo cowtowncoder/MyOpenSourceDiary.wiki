@@ -252,3 +252,6 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4483 -- remove `final` from `BeanSerializer.serialize()`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4481 -- Enum setting override
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4443 -- Add `Iterable` as `IterationType`
+* 2024-04-19 (fri)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1267 -- revert default recycler pool back to `ThreadLocalPool`
+    * Merged https://github.com/FasterXML/jackson-core/pull/1268 -- Change default RecyclerPool to newConcurrentDequePool (for 2.18)
