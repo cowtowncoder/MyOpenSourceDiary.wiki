@@ -256,3 +256,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-core/pull/1267 -- revert default recycler pool back to `ThreadLocalPool`
     * Merged https://github.com/FasterXML/jackson-core/pull/1268 -- Change default RecyclerPool to newConcurrentDequePool (for 2.18)
     * Merged https://github.com/FasterXML/jackson-core/pull/1270 -- Allow deferred `RecyclerPool` instantiation in 3.0
+    * Merged https://github.com/FasterXML/jackson-core/pull/1230 -- Improve perf of TextBuffer, float/double parsing
