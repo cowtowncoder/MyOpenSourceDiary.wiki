@@ -259,3 +259,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-core/pull/1230 -- Improve perf of TextBuffer, float/double parsing
 * 2024-04-20 (sat)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4489 -- Unable to override DeserializationFeature.READ_UNKNOWN_ENUM_VALUES_USING_DEFAULT_VALUE with JsonFormat.Feature.READ_UNKNOWN_ENUM_VALUES_USING_DEFAULT
+    * Merged https://github.com/FasterXML/jackson-bom/pull/69 -- remove JUnit4 dependency from `jackson-base`
