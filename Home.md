@@ -264,3 +264,4 @@ For earlier years you can find entries here:
 * 2024-04-26 (fri): Merged https://github.com/FasterXML/jackson-core/pull/1275 -- tests for `SerializedString`
 * 2024-04-27 (sat):
     * Merged https://github.com/FasterXML/jackson-databind/pull/4504 -- Un-deprecate `JsonNode.asText(String)`
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4505 -- revert "IterationType from Iterable" (issue [databind\#4443])
