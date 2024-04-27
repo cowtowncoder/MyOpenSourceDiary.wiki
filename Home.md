@@ -261,5 +261,6 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4489 -- Unable to override DeserializationFeature.READ_UNKNOWN_ENUM_VALUES_USING_DEFAULT_VALUE with JsonFormat.Feature.READ_UNKNOWN_ENUM_VALUES_USING_DEFAULT
     * Merged https://github.com/FasterXML/jackson-bom/pull/69 -- remove JUnit4 dependency from `jackson-base`
 * 2024-04-22 - 2024-04-25: work trip (off-site) to Santa Clara
-* 2024-04-26 (fri):
-    * Merged https://github.com/FasterXML/jackson-core/pull/1275 -- tests for `SerializedString`
+* 2024-04-26 (fri): Merged https://github.com/FasterXML/jackson-core/pull/1275 -- tests for `SerializedString`
+* 2024-04-27 (sat):
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4504 -- Un-deprecate `JsonNode.asText(String)`
