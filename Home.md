@@ -265,3 +265,6 @@ For earlier years you can find entries here:
 * 2024-04-27 (sat):
     * Merged https://github.com/FasterXML/jackson-databind/pull/4504 -- Un-deprecate `JsonNode.asText(String)`
     * Merged https://github.com/FasterXML/jackson-databind/pull/4505 -- revert "IterationType from Iterable" (issue [databind\#4443])
+    * Merged HPPC dep updates:
+        * https://github.com/FasterXML/jackson-datatypes-collections/pull/150 -- HPPC 0.9.1 for 2.18
+        * https://github.com/FasterXML/jackson-datatypes-collections/pull/150 -- HPPC 0.8.2 for 2.17
