@@ -270,3 +270,4 @@ For earlier years you can find entries here:
         * https://github.com/FasterXML/jackson-datatypes-collections/pull/150 -- HPPC 0.8.2 for 2.17
 * 2024-04-29 (mon):
     * Completed https://github.com/FasterXML/jackson-datatypes-collections/issues/149 -- CI workflow matrix build
+    * Merged https://github.com/FasterXML/woodstox/pull/205 -- Woodstox, EventFactory, Location
