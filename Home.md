@@ -271,5 +271,9 @@ For earlier years you can find entries here:
 * 2024-04-29 (mon)
     * Completed https://github.com/FasterXML/jackson-datatypes-collections/issues/149 -- CI workflow matrix build
     * Merged https://github.com/FasterXML/woodstox/pull/205 -- Woodstox, EventFactory, Location
-* 2024-04-30 (tue)
-    * Fixed https://github.com/FasterXML/jackson-core/issues/1277 -- FastDoubleParser optimization for JDK 22
+* 2024-04-30 (tue): Fixed https://github.com/FasterXML/jackson-core/issues/1277 -- FastDoubleParser optimization for JDK 22
+
+### May
+
+* 2024-05-01 (wed)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4510 -- databind/CI improvements
