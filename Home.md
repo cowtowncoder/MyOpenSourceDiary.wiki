@@ -278,3 +278,4 @@ For earlier years you can find entries here:
 * 2024-05-01 (wed): Merged https://github.com/FasterXML/jackson-databind/pull/4510 -- databind/CI improvements
 * 2024-05-04 (sat)
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/491 -- Ion float/double parsing problem in 2.17.0, test
+    * Fixed https://github.com/FasterXML/jackson-core/issues/1264 -- FastDoubleParser shading
