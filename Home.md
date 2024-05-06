@@ -281,4 +281,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-core/issues/1264 -- FastDoubleParser shading
 * 2024-05-06 (mon)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4518 -- minor pom.xml cleanup wrt JDK 11 test
-
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4517 -- fix CI for JDK 22
