@@ -282,3 +282,6 @@ For earlier years you can find entries here:
 * 2024-05-06 (mon)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4518 -- minor pom.xml cleanup wrt JDK 11 test
     * Merged https://github.com/FasterXML/jackson-databind/pull/4517 -- fix CI for JDK 22
+* 2024-05-07 (tue): Implemented https://github.com/FasterXML/jackson-databind/issues/4516 -- cascading rebuilds via CI
+* 2024-05-10 (fri)
+   * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/509 -- Jackson 2.13+, mixed content
