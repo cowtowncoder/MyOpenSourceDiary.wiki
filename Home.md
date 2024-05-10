@@ -285,3 +285,4 @@ For earlier years you can find entries here:
 * 2024-05-07 (tue): Implemented https://github.com/FasterXML/jackson-databind/issues/4516 -- cascading rebuilds via CI
 * 2024-05-10 (fri)
    * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/509 -- Jackson 2.13+, mixed content
+   * https://github.com/FasterXML/jackson-core/issues/1271 -- Deprecate "lockFreePool" in 2.18; remove from 3.0
