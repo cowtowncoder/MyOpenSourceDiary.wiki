@@ -286,3 +286,6 @@ For earlier years you can find entries here:
 * 2024-05-10 (fri)
    * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/509 -- Jackson 2.13+, mixed content
    * https://github.com/FasterXML/jackson-core/issues/1271 -- Deprecate "lockFreePool" in 2.18; remove from 3.0
+* 2024-05-17 (fri): Worked on "Bean Introspection rewrite" (and couple of previous days too)
+* 2024-05-18 (sat):
+   * Fixed https://github.com/FasterXML/jackson-databind/issues/4452 -- Record serialization `@JsonProperty` renaming
