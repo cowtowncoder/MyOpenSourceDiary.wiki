@@ -292,3 +292,4 @@ For earlier years you can find entries here:
    * Merged https://github.com/FasterXML/jackson-databind/pull/4532 -- First part of major Bean Property Introspection rewrite
 * 2024-05-20 (mon):
    * Merged https://github.com/FasterXML/jackson-modules-base/pull/235 -- JAXB version loosening
+   * Merged https://github.com/cowtowncoder/java-uuid-generator/pull/106 -- Fixes UUID v1/v6 timestamp extraction
