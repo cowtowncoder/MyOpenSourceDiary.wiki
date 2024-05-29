@@ -293,3 +293,6 @@ For earlier years you can find entries here:
 * 2024-05-20 (mon):
    * Merged https://github.com/FasterXML/jackson-modules-base/pull/235 -- JAXB version loosening
    * Merged https://github.com/cowtowncoder/java-uuid-generator/pull/106 -- Fixes UUID v1/v6 timestamp extraction
+* 2024-05-25 - 27: Oregon trip (no OSS)
+* 2024-05-28 (tue):
+   * Finished (https://github.com/FasterXML/jackson-databind/issues/4515): Rewrite Bean Property Introspection logic in Jackson 2.x
