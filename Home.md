@@ -298,4 +298,5 @@ For earlier years you can find entries here:
     * Finished 2.x version of https://github.com/FasterXML/jackson-databind/issues/4515: Rewrite Bean Property Introspection logic in Jackson 2.x
 * 2024-05-29 (wen):
     * Completed https://github.com/FasterXML/jackson-databind/issues/4515 -- Rewrite Bean Property Introspection -- merging into 3.0
-
+    * (Marked as) Fixed https://github.com/FasterXML/jackson-databind/issues/4119 -- Constructor, read-only
+    * (Marked as) Fixed https://github.com/FasterXML/jackson-databind/issues/3241 -- Constructor, SetterInfo
