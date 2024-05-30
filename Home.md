@@ -284,15 +284,18 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4517 -- fix CI for JDK 22
 * 2024-05-07 (tue): Implemented https://github.com/FasterXML/jackson-databind/issues/4516 -- cascading rebuilds via CI
 * 2024-05-10 (fri)
-   * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/509 -- Jackson 2.13+, mixed content
-   * https://github.com/FasterXML/jackson-core/issues/1271 -- Deprecate "lockFreePool" in 2.18; remove from 3.0
+    * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/509 -- Jackson 2.13+, mixed content
+    * https://github.com/FasterXML/jackson-core/issues/1271 -- Deprecate "lockFreePool" in 2.18; remove from 3.0
 * 2024-05-17 (fri): Worked on "Bean Introspection rewrite" (and couple of previous days too)
 * 2024-05-18 (sat):
-   * Fixed https://github.com/FasterXML/jackson-databind/issues/4452 -- Record serialization `@JsonProperty` renaming
-   * Merged https://github.com/FasterXML/jackson-databind/pull/4532 -- First part of major Bean Property Introspection rewrite
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/4452 -- Record serialization `@JsonProperty` renaming
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4532 -- First part of major Bean Property Introspection rewrite
 * 2024-05-20 (mon):
-   * Merged https://github.com/FasterXML/jackson-modules-base/pull/235 -- JAXB version loosening
-   * Merged https://github.com/cowtowncoder/java-uuid-generator/pull/106 -- Fixes UUID v1/v6 timestamp extraction
+    * Merged https://github.com/FasterXML/jackson-modules-base/pull/235 -- JAXB version loosening
+    * Merged https://github.com/cowtowncoder/java-uuid-generator/pull/106 -- Fixes UUID v1/v6 timestamp extraction
 * 2024-05-25 - 27: Oregon trip (no OSS)
 * 2024-05-28 (tue):
-   * Finished (https://github.com/FasterXML/jackson-databind/issues/4515): Rewrite Bean Property Introspection logic in Jackson 2.x
+    * Finished 2.x version of https://github.com/FasterXML/jackson-databind/issues/4515: Rewrite Bean Property Introspection logic in Jackson 2.x
+* 2024-05-29 (wen):
+    * Completed https://github.com/FasterXML/jackson-databind/issues/4515 -- Rewrite Bean Property Introspection -- merging into 3.0
+
