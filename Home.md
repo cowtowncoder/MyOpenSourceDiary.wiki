@@ -301,3 +301,4 @@ For earlier years you can find entries here:
     * (Marked as) Fixed https://github.com/FasterXML/jackson-databind/issues/4119 -- Constructor, read-only
     * (Marked as) Fixed https://github.com/FasterXML/jackson-databind/issues/3241 -- Constructor, SetterInfo
     * (Marked as) Fixed https://github.com/FasterXML/jackson-databind/issues/2977 -- Incompatible FAIL_ON_MISSING_PRIMITIVE_PROPERTIES and field level @JsonProperty
+    * (Marked as) Fixed https://github.com/FasterXML/jackson-databind/issues/806 -- JsonCreator, implicit names, NamingStrategy
