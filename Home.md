@@ -305,3 +305,4 @@ For earlier years you can find entries here:
 * 2024-05-30 (thu): Merged https://github.com/FasterXML/jackson-databind/pull/4551 -- unit test to try to reproduce [\#4085]
 * 2024-05-31 (fri)
     * Code review https://github.com/FasterXML/jackson-databind/pull/4366 -- `@JsonAnySetter` for Creators -- NOT yet merged
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/4356 -- BeanDeserializerModifier.updateBuilder() not working
