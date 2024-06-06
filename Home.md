@@ -312,3 +312,7 @@ For earlier years you can find entries here:
 * 2024-06-02 (sun): Released JUG 5.1.0
 * 2024-06-03 (mon): https://github.com/FasterXML/jackson-core/pull/1294 -- revert Default Recycler Pool change (back to ThreadLocal-based) for 2.18
 * 2024-06-04 (tue): Fixed https://github.com/FasterXML/jackson-databind/issues/4561 -- ReentrantLock + DeserializerCache issue in 2.17.1
+* 2024-06-05 (wed): Nasal surgery -- no work of any kind
+* 2024-06-06 (thu):
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4568 -- revert [#4561] from monday, re-apply `ReentrantLock` in 2.17 for 2.17.1
+
