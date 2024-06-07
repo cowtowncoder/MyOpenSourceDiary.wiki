@@ -322,3 +322,4 @@ For earlier years you can find entries here:
         * Merged fix for https://github.com/FasterXML/aalto-xml/issues/91 -- Split surrogate for Comment
         * Merged fix for https://github.com/FasterXML/aalto-xml/issues/93 -- Split surrogate for PI
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/494 -- Avro Enum-as-String (Schema)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4566 -- Jackson 3.0 default for DeserializationFeature.READ_ENUMS_USING_TO_STRING
