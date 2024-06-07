@@ -325,4 +325,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4566 -- Jackson 3.0 default for DeserializationFeature.READ_ENUMS_USING_TO_STRING
 * 2024-06-07 (fri):
     * Fix https://github.com/FasterXML/jackson-databind/issues/4570: Deprecate `ObjectMapper.canDeserialize()`/`ObjectMapper.canSerialize()`
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4564: https://github.com/FasterXML/jackson-databind/issues/4564
 
