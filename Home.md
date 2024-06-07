@@ -315,6 +315,10 @@ For earlier years you can find entries here:
 * 2024-06-05 (wed): Nasal surgery -- no work of any kind
 * 2024-06-06 (thu):
     * Merged https://github.com/FasterXML/jackson-databind/pull/4568 -- revert [#4561] from monday, re-apply `ReentrantLock` in 2.17 for 2.17.1
-    * Aalto XML clean up etc
+    * Aalto XML
         * https://github.com/FasterXML/aalto-xml/pull/88 -- CI, Maven clean up
         * https://github.com/FasterXML/aalto-xml/pull/90 -- Stax2 API dep update
+        * Merged fix for https://github.com/FasterXML/aalto-xml/issues/86 -- Split surrogate for CDATA
+        * Merged fix for https://github.com/FasterXML/aalto-xml/issues/91 -- Split surrogate for Comment
+        * Merged fix for https://github.com/FasterXML/aalto-xml/issues/93 -- Split surrogate for PI
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/494 -- Avro Enum-as-String (Schema)
