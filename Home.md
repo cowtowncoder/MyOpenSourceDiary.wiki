@@ -328,3 +328,4 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4564: Possible 2.16.0 Enum-as-JSON-Object serialization regression
     * Release Aalto-xml 1.3.3 (with 4 fixes)
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/497 -- `IonValueMapper.copy()` missing
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/499 -- `ObjectMapper.copy()/copyWith()` for Smile, CBOR mappers
