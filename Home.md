@@ -330,3 +330,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/497 -- `IonValueMapper.copy()` missing
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/499 -- `ObjectMapper.copy()/copyWith()` for Smile, CBOR mappers
     * Merged https://github.com/cowtowncoder/java-uuid-generator/pull/110 -- JUG, code coverage
+* 2024-06-09 (sun)
+    * https://github.com/FasterXML/jackson-core/issues/1274 -- `SerializedString`, volatile
