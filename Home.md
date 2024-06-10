@@ -331,5 +331,6 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/499 -- `ObjectMapper.copy()/copyWith()` for Smile, CBOR mappers
     * Merged https://github.com/cowtowncoder/java-uuid-generator/pull/110 -- JUG, code coverage
 * 2024-06-08 (sat): Merged [fix for ](https://github.com/FasterXML/jackson-databind/pull/4558) -- PR to Allow `@JsonAnySetter` for Creator properties
-* 2024-06-09 (sun)
-    * https://github.com/FasterXML/jackson-core/issues/1274 -- `SerializedString`, volatile
+* 2024-06-09 (sun) https://github.com/FasterXML/jackson-core/issues/1274 -- `SerializedString`, volatile
+* 2024-06-10 (mon)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1299 -- minor fix to `StreamReadConstraints` constructor
