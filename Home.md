@@ -335,3 +335,4 @@ For earlier years you can find entries here:
 * 2024-06-10 (mon)
     * Merged https://github.com/FasterXML/jackson-core/pull/1299 -- minor fix to `StreamReadConstraints` constructor
     * Merged https://github.com/FasterXML/jackson-core/pull/1300 -- part of moving `Reference` down to `JacksonException`
+    * Merged https://github.com/FasterXML/jackson-core/pull/1301 -- 2nd part of moving `Reference` down to `JacksonException`
