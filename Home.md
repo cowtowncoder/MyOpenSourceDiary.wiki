@@ -339,3 +339,6 @@ For earlier years you can find entries here:
 * 2024-06-11 (tue): Merged https://github.com/FasterXML/jackson-core/pull/1303 -- one last PR for `JacksonException` refactoring
 * 2024-06-12 (wed):
     * Merged https://github.com/FasterXML/jackson-core/pull/1306 -- demote `StreamReadConstraints` to `ParserMinimalBase`
+    * Work on Jackson-3.0 dependant/triggered builds
+* 2024-06-13 (thu):
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4575 -- `null` from `Converter` not handled
