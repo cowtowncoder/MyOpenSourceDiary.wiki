@@ -342,3 +342,4 @@ For earlier years you can find entries here:
     * Work on Jackson-3.0 dependant/triggered builds
 * 2024-06-13 (thu):
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4575 -- `null` from `Converter` not handled
+    * Merged https://github.com/FasterXML/jackson-jr/pull/148 -- Record deserialization support
