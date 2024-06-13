@@ -344,3 +344,4 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4575 -- `null` from `Converter` not handled
     * Merged https://github.com/FasterXML/jackson-jr/pull/148 -- Record deserialization support
     * Fix https://github.com/FasterXML/jackson-dataformats-binary/issues/501 -- `ion-java` dep to 1.11.8
+    * Fix https://github.com/FasterXML/jackson-core/issues/1308 -- allow trailing dot on `NumberInput.looksLikeValidNumber()`
