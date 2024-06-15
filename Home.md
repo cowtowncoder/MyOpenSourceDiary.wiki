@@ -348,3 +348,6 @@ For earlier years you can find entries here:
     * https://github.com/FasterXML/jackson-databind/issues/4577 -- Same as above (see ^^^)
 * 2024-06-14 (fri):
     * Merged https://github.com/FasterXML/jackson-databind/pull/4572 -- default for `MapperFeature.SORT_PROPERTIES_ALPHABETICALLY` for 3.0
+* 2024-06-15 (sat):
+    * Start work on https://github.com/FasterXML/jackson-databind/issues/4407: Allow `null` type id
+        * PR (draft): https://github.com/FasterXML/jackson-databind/pull/4583
