@@ -351,7 +351,9 @@ For earlier years you can find entries here:
 * 2024-06-15 (sat):
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4407: Allow `null` type id from `TypeIdResolver`
     * Fixed Jackson 2.18 dep build (wrt Sonatype changes)
-* 2024-06-16 (sun) Father's day!
+* 2024-06-16 (sun): Father's day!
 * 2024-06-17 (mon):
     * Maven plug-in updates by Dependabot to `oss-parent`
     * Fixed Jackson 3.0 dep build (wrt Sonatype changes)
+* 2024-06-18 (tue):
+    * Merged https://github.com/FasterXML/jackson-core/pull/1296 -- maxTokenCount `StreamReadConstraints`
