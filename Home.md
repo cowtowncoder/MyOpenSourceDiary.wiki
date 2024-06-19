@@ -358,3 +358,5 @@ For earlier years you can find entries here:
 * 2024-06-18 (tue):
     * Merged https://github.com/FasterXML/jackson-core/pull/1296 -- maxTokenCount `StreamReadConstraints`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4580 -- Add `MapperFeature.SORT_CREATOR_PROPERTIES_BY_DECLARATION_ORDER`
+* 2024-06-19 (wed): -- Juneteenth
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/4589 -- Remove `MapperFeature.SORT_CREATOR_PROPERTIES_BY_DECLARATION_ORDER` from 3.0; make logic default
