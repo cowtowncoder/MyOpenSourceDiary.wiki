@@ -361,5 +361,6 @@ For earlier years you can find entries here:
 * 2024-06-19 (wed): -- Juneteenth
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4589 -- Remove `MapperFeature.SORT_CREATOR_PROPERTIES_BY_DECLARATION_ORDER` from 3.0; make logic default
     * Merged https://github.com/FasterXML/jackson-jr/pull/161 -- revert jackson-jr\#148 (Record deserialization)
-* 2024-06-20 (thu):
-    * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/47 -- fix for `jakarta-jsonp` module-info
+* 2024-06-20 (thu): Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/47 -- fix for `jakarta-jsonp` module-info
+* 2024-06-21 (fri):
+    * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/657 -- XML nesting depth tracking
