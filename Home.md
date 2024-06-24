@@ -365,3 +365,5 @@ For earlier years you can find entries here:
 * 2024-06-21 (fri): Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/657 -- XML nesting depth tracking
 * 2024-06-22 (sat): Merged https://github.com/FasterXML/jackson-databind/pull/4594 -- Test for null deserialization
 * 2024-06-23 (sun): Merged https://github.com/FasterXML/jackson-databind/issues/736 -- Fix Kotlin 3.0 tests wrt `MapperFeature` default change
+* 2024-06-25 (mon):
+    * Merged https://github.com/FasterXML/oss-parent/pull/155 and 2 other Dependabot updates for Maven plug-in versions
