@@ -370,3 +370,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/659 -- Problem with annotation merging wrt `PropertyName.NO_NAME`, XML wrapper name
         * also wrote a `jackson-databind` test verifying same for `AnnotationIntrospectorPair`
     * Fixed https://github.com/FasterXML/jackson-core/issues/1284 -- `JsonParser.getDoubleValue()` without forced buffering
+* 2024-06-26 (tue)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4599 -- Use new "_updateToken()" methods by `TokenBuffer` etc
