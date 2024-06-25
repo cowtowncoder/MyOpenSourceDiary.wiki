@@ -369,3 +369,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/oss-parent/pull/155 and 2 other Dependabot updates for Maven plug-in versions
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/659 -- Problem with annotation merging wrt `PropertyName.NO_NAME`, XML wrapper name
         * also wrote a `jackson-databind` test verifying same for `AnnotationIntrospectorPair`
+    * Fixed https://github.com/FasterXML/jackson-core/issues/1284 -- `JsonParser.getDoubleValue()` without forced buffering
