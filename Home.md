@@ -372,3 +372,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-core/issues/1284 -- `JsonParser.getDoubleValue()` without forced buffering
 * 2024-06-26 (tue)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4599 -- Use new "_updateToken()" methods by `TokenBuffer` etc
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/480 -- use new "_updateToken()" method for CSV, YAML parsers
