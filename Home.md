@@ -367,3 +367,5 @@ For earlier years you can find entries here:
 * 2024-06-23 (sun): Merged https://github.com/FasterXML/jackson-databind/issues/736 -- Fix Kotlin 3.0 tests wrt `MapperFeature` default change
 * 2024-06-25 (mon):
     * Merged https://github.com/FasterXML/oss-parent/pull/155 and 2 other Dependabot updates for Maven plug-in versions
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/659 -- Problem with annotation merging wrt `PropertyName.NO_NAME`, XML wrapper name
+        * also wrote a `jackson-databind` test verifying same for `AnnotationIntrospectorPair`
