@@ -365,12 +365,14 @@ For earlier years you can find entries here:
 * 2024-06-21 (fri): Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/657 -- XML nesting depth tracking
 * 2024-06-22 (sat): Merged https://github.com/FasterXML/jackson-databind/pull/4594 -- Test for null deserialization
 * 2024-06-23 (sun): Merged https://github.com/FasterXML/jackson-databind/issues/736 -- Fix Kotlin 3.0 tests wrt `MapperFeature` default change
-* 2024-06-25 (mon):
+* 2024-06-24 (mon):
     * Merged https://github.com/FasterXML/oss-parent/pull/155 and 2 other Dependabot updates for Maven plug-in versions
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/659 -- Problem with annotation merging wrt `PropertyName.NO_NAME`, XML wrapper name
         * also wrote a `jackson-databind` test verifying same for `AnnotationIntrospectorPair`
     * Fixed https://github.com/FasterXML/jackson-core/issues/1284 -- `JsonParser.getDoubleValue()` without forced buffering
-* 2024-06-26 (tue)
+* 2024-06-25 (tue)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4599 -- Use new "_updateToken()" methods by `TokenBuffer` etc
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/480 -- use new "_updateToken()" method for CSV, YAML parsers
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/503 -- use new "_updateToken()" for Ion
+* 2024-06-26 (wed)
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/481 -- Fix setSchema() for CSV
