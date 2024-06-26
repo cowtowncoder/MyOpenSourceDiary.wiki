@@ -376,3 +376,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/503 -- use new "_updateToken()" for Ion
 * 2024-06-26 (wed)
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/481 -- Fix setSchema() for CSV
+    * Merged https://github.com/FasterXML/jackson-core/pull/1314 -- `ParserMinimalBase._nullSafeUpdateToken()`
