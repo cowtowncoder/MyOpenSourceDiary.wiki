@@ -373,3 +373,4 @@ For earlier years you can find entries here:
 * 2024-06-26 (tue)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4599 -- Use new "_updateToken()" methods by `TokenBuffer` etc
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/480 -- use new "_updateToken()" method for CSV, YAML parsers
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/503 -- use new "_updateToken()" for Ion
