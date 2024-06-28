@@ -378,3 +378,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/481 -- Fix setSchema() for CSV
     * Merged https://github.com/FasterXML/jackson-core/pull/1314 -- `ParserMinimalBase._nullSafeUpdateToken()`
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/660 -- "_updateToken()" for XML parser too
+* 2024-06-27 (thu)
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/662 -- XML token count test
