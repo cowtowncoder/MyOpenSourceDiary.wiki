@@ -380,3 +380,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/660 -- "_updateToken()" for XML parser too
 * 2024-06-27 (thu)
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/662 -- XML token count test
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/504 -- _updateToken() for binary formats too
