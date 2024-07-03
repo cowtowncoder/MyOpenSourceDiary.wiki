@@ -381,5 +381,10 @@ For earlier years you can find entries here:
 * 2024-06-27 (thu)
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/662 -- XML token count test
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/504 -- _updateToken() for binary formats too
-* 2024-06-30 (sat)
-    * Merged fix for https://github.com/FasterXML/jackson-jr/issues/162 -- Jackson-jr Record deserialization support
+* 2024-06-30 (sat): Merged fix for https://github.com/FasterXML/jackson-jr/issues/162 -- Jackson-jr Record deserialization support
+
+### July
+
+* 2024-07-01 (mon): Merged github CI plugin updates, `oss-parent` versions (Dependabot PRs)
+* 2024-07-02 (tue): Merged https://github.com/FasterXML/jackson-databind/pull/4609 -- fixes [databind#4602], Array-delegating Creator
+
