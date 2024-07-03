@@ -386,5 +386,6 @@ For earlier years you can find entries here:
 ### July
 
 * 2024-07-01 (mon): Merged github CI plugin updates, `oss-parent` versions (Dependabot PRs)
-* 2024-07-02 (tue): Merged https://github.com/FasterXML/jackson-databind/pull/4609 -- fixes [databind#4602], Array-delegating Creator
-
+* 2024-07-02 (tue)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4609 -- fixes [databind#4602], Array-delegating Creator
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4608 -- failing test for [databind#4607]
