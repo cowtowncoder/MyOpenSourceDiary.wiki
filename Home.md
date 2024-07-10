@@ -391,3 +391,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4608 -- failing test for [databind#4607]
 * 2024-07-03 (wed) Merged https://github.com/FasterXML/jackson-databind/pull/4611 -- fix for ObjectId failure, wrt `DeserializationFeature.FAIL_ON_UNRESOLVED_OBJECT_IDS`
 * 2024-07-04 (thu) Merged https://github.com/FasterXML/jackson-databind/pull/4612 -- Fix ObjectId handling with native Object Ids (YAML)
+* 2024-07-09 (tue) Completed impl for https://github.com/FasterXML/jackson-databind/issues/4584 -- Primary Creator extension point
