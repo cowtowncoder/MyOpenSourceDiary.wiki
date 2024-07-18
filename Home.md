@@ -394,4 +394,4 @@ For earlier years you can find entries here:
 * 2024-07-05 (fri) Jackson 2.17.2 release -- https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.17.2
 * 2024-07-09 (tue) Completed impl for https://github.com/FasterXML/jackson-databind/issues/4584 -- Primary Creator extension point
 * 2024-07-16 (tue) Fixed https://github.com/FasterXML/jackson-databind/issues/4620 -- problem with Default Creator discovery, implicit Creators (wrt Kotlin module)
-
+* 2024-07-18 (thu) Merged https://github.com/FasterXML/jackson-databind/pull/4624 -- More Record testing for solved issues
