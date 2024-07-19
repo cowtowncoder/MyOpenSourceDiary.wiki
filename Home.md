@@ -395,3 +395,5 @@ For earlier years you can find entries here:
 * 2024-07-09 (tue) Completed impl for https://github.com/FasterXML/jackson-databind/issues/4584 -- Primary Creator extension point
 * 2024-07-16 (tue) Fixed https://github.com/FasterXML/jackson-databind/issues/4620 -- problem with Default Creator discovery, implicit Creators (wrt Kotlin module)
 * 2024-07-18 (thu) Merged https://github.com/FasterXML/jackson-databind/pull/4624 -- More Record testing for solved issues
+* 2024-07-19 (fri)
+    * Kotlin build improvement to include Kotlin sources: https://github.com/FasterXML/jackson-module-kotlin/pull/820 (and 2 for other branches)
