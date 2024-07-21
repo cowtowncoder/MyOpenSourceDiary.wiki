@@ -402,3 +402,4 @@ For earlier years you can find entries here:
 * 2024-07-21 (sun):
     * Marked https://github.com/FasterXML/jackson-databind/issues/4617 as fixed -- Record serialization order
     * Fixed https://github.com/FasterXML/jackson-annotations/issues/258 -- `@JsonIgnore` on Constructor parameter
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4627 -- fixes 2 Record issues (4626, 4630)
