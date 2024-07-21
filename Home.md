@@ -396,4 +396,6 @@ For earlier years you can find entries here:
 * 2024-07-16 (tue) Fixed https://github.com/FasterXML/jackson-databind/issues/4620 -- problem with Default Creator discovery, implicit Creators (wrt Kotlin module)
 * 2024-07-18 (thu) Merged https://github.com/FasterXML/jackson-databind/pull/4624 -- More Record testing for solved issues
 * 2024-07-19 (fri) Kotlin build improvement to include Kotlin sources: https://github.com/FasterXML/jackson-module-kotlin/pull/820 (and 2 for other branches)
-* 2024-07-20 (sat): Merged https://github.com/FasterXML/jackson-databind/pull/4625 -- Change `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES` default to `false`
+* 2024-07-20 (sat):
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4625 -- Change `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES` default to `false`
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/482 -- Allow passing `ParserImpl` by a subclass or overwrite the events
