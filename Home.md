@@ -401,3 +401,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/482 -- Allow passing `ParserImpl` by a subclass or overwrite the events
 * 2024-07-21 (sun):
     * Marked https://github.com/FasterXML/jackson-databind/issues/4617 as fixed -- Record serialization order
+    * Fixed https://github.com/FasterXML/jackson-annotations/issues/258 -- `@JsonIgnore` on Constructor parameter
