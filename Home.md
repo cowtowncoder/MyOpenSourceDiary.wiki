@@ -399,3 +399,5 @@ For earlier years you can find entries here:
 * 2024-07-20 (sat):
     * Merged https://github.com/FasterXML/jackson-databind/pull/4625 -- Change `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES` default to `false`
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/482 -- Allow passing `ParserImpl` by a subclass or overwrite the events
+* 2024-07-21 (sun):
+    * Marked https://github.com/FasterXML/jackson-databind/issues/4617 as fixed -- Record serialization order
