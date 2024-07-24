@@ -404,5 +404,6 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-annotations/issues/258 -- `@JsonIgnore` on Constructor parameter
     * Merged https://github.com/FasterXML/jackson-databind/pull/4627 -- fixes 2 Record issues (4626, 4630)
         * ^^^ had to revert due to regressions!
-* 2024-07-22 (mon):
-    * Merged a test for https://github.com/FasterXML/jackson-databind/issues/3439 -- (already fixed Record, `@JsonAnySetter` issue)
+* 2024-07-22 (mon): Merged a test for https://github.com/FasterXML/jackson-databind/issues/3439 -- (already fixed Record, `@JsonAnySetter` issue)
+* 2024-07-24 (wed)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4641 -- fix to `@JsonAnySetter` + Creator introspection
