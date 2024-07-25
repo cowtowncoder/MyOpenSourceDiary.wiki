@@ -407,3 +407,4 @@ For earlier years you can find entries here:
 * 2024-07-22 (mon): Merged a test for https://github.com/FasterXML/jackson-databind/issues/3439 -- (already fixed Record, `@JsonAnySetter` issue)
 * 2024-07-24 (wed)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4641 -- fix to `@JsonAnySetter` + Creator introspection
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/506 -- Protobuf, UUIDs
