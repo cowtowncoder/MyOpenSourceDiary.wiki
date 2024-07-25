@@ -408,3 +408,5 @@ For earlier years you can find entries here:
 * 2024-07-24 (wed)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4641 -- fix to `@JsonAnySetter` + Creator introspection
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/506 -- Protobuf, UUIDs
+    * Fixed Jackson 3.x Snapshot builds (Credential invalidated?)
+    * Updated `ion-java` to 1.11.9
