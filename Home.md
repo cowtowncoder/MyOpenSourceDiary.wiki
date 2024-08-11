@@ -410,5 +410,7 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/506 -- Protobuf, UUIDs
     * Fixed Jackson 3.x Snapshot builds (Credential invalidated?)
     * Updated `ion-java` to 1.11.9
-* 2024-07-26 (fri)
-    * Merged https://github.com/FasterXML/jackson-jaxrs-providers/pull/192 -- JAX-RS 1.x back for 2.18
+* 2024-07-26 (fri): Merged https://github.com/FasterXML/jackson-jaxrs-providers/pull/192 -- JAX-RS 1.x back for 2.18
+* 2024-07-27 - 2024-08-10: On Vacation! (Finland, Latvia)
+* 2024-08-11 (sun):
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/508 -- fix on Avro serialization
