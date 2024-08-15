@@ -414,5 +414,6 @@ For earlier years you can find entries here:
 * 2024-07-27 - 2024-08-10: On Vacation! (Finland, Latvia)
 * 2024-08-11 (sun): Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/508 -- fix on Avro serialization
 * 2024-08-12 (mon): Fix JAX-RS / Jakarta-RS CI (3.0) wrt default change to `DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES`
-* 2024-08-14 (wed)
-    * Merged https://github.com/FasterXML/jackson-modules-base/pull/249 -- fix for Android Records, annotation handling
+* 2024-08-14 (wed): Merged https://github.com/FasterXML/jackson-modules-base/pull/249 -- fix for Android Records, annotation handling
+* 2024-08-15 (thu):
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/510 -- `IonValueMapper` builder overloads
