@@ -417,3 +417,4 @@ For earlier years you can find entries here:
 * 2024-08-14 (wed): Merged https://github.com/FasterXML/jackson-modules-base/pull/249 -- fix for Android Records, annotation handling
 * 2024-08-15 (thu):
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/510 -- `IonValueMapper` builder overloads
+    * Merged https://github.com/FasterXML/jackson-modules-java8/pull/317 -- Add failing test for issue 279 (OffsetDateTime deser with pattern)
