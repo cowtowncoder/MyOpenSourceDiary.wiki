@@ -420,3 +420,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-modules-java8/pull/317 -- Add failing test for issue 279 (OffsetDateTime deser with pattern)
     * https://github.com/FasterXML/jackson-modules-java8/pull/318 -- Add failing test for issue 307 (BigDecimal, JsonNode)
     * (REVERTED) https://github.com/FasterXML/jackson-databind/issues/4663 -- `EnumNamingStrategies` new variant, renaming of old
+    * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/485 -- CSV, int/long range checks
