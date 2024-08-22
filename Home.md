@@ -427,3 +427,4 @@ For earlier years you can find entries here:
 * 2024-08-20 (tue) Merged https://github.com/FasterXML/oss-parent/pull/168 and other Dependabot PR for Maven plug-ins.
 * 2024-08-21 (wed)
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/483 -- CSV error Location
+    * https://github.com/FasterXML/jackson-dataformats-binary/pull/513 -- minor Protobuf error message improvement (wrt 483 issue)
