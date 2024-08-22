@@ -424,5 +424,6 @@ For earlier years you can find entries here:
     * https://github.com/FasterXML/jackson-modules-java8/pull/318 -- Add failing test for issue 307 (BigDecimal, JsonNode)
     * (REVERTED) https://github.com/FasterXML/jackson-databind/issues/4663 -- `EnumNamingStrategies` new variant, renaming of old
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/485 -- CSV, int/long range checks
-* 2024-08-20 (tue):
-    * Merged https://github.com/FasterXML/oss-parent/pull/168 and other Dependabot PR for Maven plug-ins.
+* 2024-08-20 (tue) Merged https://github.com/FasterXML/oss-parent/pull/168 and other Dependabot PR for Maven plug-ins.
+* 2024-08-21 (wed)
+    * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/483 -- CSV error Location
