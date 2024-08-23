@@ -431,3 +431,5 @@ For earlier years you can find entries here:
 * 2024-08-22 (thu)
     * Merged https://github.com/FasterXML/jackson-jaxrs-providers/pull/194 -- JAX-RS, `@Consumes` for JSON Etc
     * Merged https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/31 -- Same as ^^^
+    * Merged https://github.com/FasterXML/woodstox/pull/210 -- Woodstox/SAX `LexicalHandler`
+    * Added test for https://github.com/FasterXML/jackson-dataformats-text/issues/492 -- no actual problem
