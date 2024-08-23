@@ -428,3 +428,5 @@ For earlier years you can find entries here:
 * 2024-08-21 (wed)
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/483 -- CSV error Location
     * https://github.com/FasterXML/jackson-dataformats-binary/pull/513 -- minor Protobuf error message improvement (wrt 483 issue)
+* 2024-08-22 (thu)
+    * Merged https://github.com/FasterXML/jackson-jaxrs-providers/pull/194 -- JAX-RS, `@Consumes` for JSON Etc
