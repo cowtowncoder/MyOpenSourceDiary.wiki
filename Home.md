@@ -436,3 +436,5 @@ For earlier years you can find entries here:
 * 2024-08-23 (fri)
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/512 -- Avro 1.11.3 upgrade!
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4678 -- Records, MapperFeature.REQUIRE_SETTERS_FOR_GETTERS
+* 2024-08-26 (mon)
+    * Completed https://github.com/FasterXML/jackson-dataformats-text/issues/442 -- Read "decorated" values (brackets for Arrays)
