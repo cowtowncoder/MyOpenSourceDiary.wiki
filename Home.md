@@ -438,3 +438,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4678 -- Records, MapperFeature.REQUIRE_SETTERS_FOR_GETTERS
 * 2024-08-26 (mon)
     * Completed https://github.com/FasterXML/jackson-dataformats-text/issues/442 -- Read "decorated" values (brackets for Arrays)
+    * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/495 -- Write "decorated" values, too
