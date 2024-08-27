@@ -439,3 +439,4 @@ For earlier years you can find entries here:
 * 2024-08-26 (mon)
     * Completed https://github.com/FasterXML/jackson-dataformats-text/issues/442 -- Read "decorated" values (brackets for Arrays)
     * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/495 -- Write "decorated" values, too
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4664 -- 3.0, Enums, `AnnotationIntrospector`
