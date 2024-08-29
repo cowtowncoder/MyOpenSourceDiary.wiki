@@ -440,3 +440,6 @@ For earlier years you can find entries here:
     * Completed https://github.com/FasterXML/jackson-dataformats-text/issues/442 -- Read "decorated" values (brackets for Arrays)
     * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/495 -- Write "decorated" values, too
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4664 -- 3.0, Enums, `AnnotationIntrospector`
+* 2024-08-27 (tue): At Jeff Lynne's ELO concert in Seattle!!!
+* 2024-08-28 (wed):
+    * Merged https://github.com/FasterXML/woodstox/pull/212 -- Woodstox, SAX, entity-replace defaults
