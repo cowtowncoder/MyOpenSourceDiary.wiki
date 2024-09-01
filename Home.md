@@ -441,5 +441,5 @@ For earlier years you can find entries here:
     * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/495 -- Write "decorated" values, too
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4664 -- 3.0, Enums, `AnnotationIntrospector`
 * 2024-08-27 (tue): At Jeff Lynne's ELO concert in Seattle!!!
-* 2024-08-28 (wed):
-    * Merged https://github.com/FasterXML/woodstox/pull/212 -- Woodstox, SAX, entity-replace defaults
+* 2024-08-28 (wed): Merged https://github.com/FasterXML/woodstox/pull/212 -- Woodstox, SAX, entity-replace defaults
+* 2024-08-30 (fri): Jackson 2.18.0-rc1 release!
