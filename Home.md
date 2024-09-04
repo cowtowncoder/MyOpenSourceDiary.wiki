@@ -443,3 +443,10 @@ For earlier years you can find entries here:
 * 2024-08-27 (tue): At Jeff Lynne's ELO concert in Seattle!!!
 * 2024-08-28 (wed): Merged https://github.com/FasterXML/woodstox/pull/212 -- Woodstox, SAX, entity-replace defaults
 * 2024-08-30 (fri): Jackson 2.18.0-rc1 release!
+
+### September
+
+* Labor day!
+* 2024-09-03 (tue):
+    * Merged https://github.com/FasterXML/jackson-modules-base/pull/252 -- Android Records fix
+
