@@ -447,6 +447,6 @@ For earlier years you can find entries here:
 ### September
 
 * Labor day!
-* 2024-09-03 (tue):
-    * Merged https://github.com/FasterXML/jackson-modules-base/pull/252 -- Android Records fix
+* 2024-09-03 (tue): Merged https://github.com/FasterXML/jackson-modules-base/pull/252 -- Android Records fix
+* 2024-09-04 (wed): https://github.com/FasterXML/jackson-databind/pull/4687
 
