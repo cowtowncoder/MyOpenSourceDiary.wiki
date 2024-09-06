@@ -451,4 +451,4 @@ For earlier years you can find entries here:
 * 2024-09-04 (wed)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4687 -- minor perf optimization
     * Merged https://github.com/FasterXML/jackson-databind/pull/4685 -- failing test for an issue
-
+* 2024-09-05 (thu): Merged https://github.com/FasterXML/jackson-core/pull/1329 -- failing test for [\#1328] (JsonPointer.head())
