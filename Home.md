@@ -454,5 +454,5 @@ For earlier years you can find entries here:
 * 2024-09-05 (thu)
     * Merged https://github.com/FasterXML/jackson-core/pull/1329 -- failing test for [\#1328] (JsonPointer.head())
     * Merged https://github.com/FasterXML/jackson-databind/pull/4689 -- Fix for [\#4688], `@JsonCreator` regression in 2.18.0-rc1
-* 2024-09-10 (tue)
-    * Fixed/merged https://github.com/FasterXML/jackson-datatypes-collections/pull/161 -- Guava OSGi dep
+* 2024-09-10 (tue) Fixed/merged https://github.com/FasterXML/jackson-datatypes-collections/pull/161 -- Guava OSGi dep
+* 2024-09-11 (wed) Merged https://github.com/FasterXML/jackson-databind/pull/4692 -- Make ArrayNode.elements() return ListIterator()
