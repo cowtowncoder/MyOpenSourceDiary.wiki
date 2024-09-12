@@ -458,3 +458,4 @@ For earlier years you can find entries here:
 * 2024-09-11 (wed)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4692 -- Make ArrayNode.elements() return ListIterator()
     * Add https://github.com/FasterXML/jackson-databind/pull/4695 -- failing test for `BigDecimal` bug in jackson-core
+    * Merged https://github.com/FasterXML/jackson-core/pull/1332 -- More unit tests wrt `BigDecimal` bug
