@@ -462,3 +462,4 @@ For earlier years you can find entries here:
 * 2024-09-13 (fri)
     * Merged https://github.com/FasterXML/jackson-core/pull/1331 -- Update to FastDoubleParser v1.0.1 to fix `BigDecimal` decoding problem
     * Merged https://github.com/FasterXML/jackson-databind/pull/4700 -- same as ^^^ but for databind
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4699 -- Add `TokenBuffer.writeNumber()` overload
