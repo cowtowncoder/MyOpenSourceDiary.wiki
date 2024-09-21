@@ -465,3 +465,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4699 -- Add `TokenBuffer.writeNumber()` overload
 * 2024-09-17 (tue): Merged https://github.com/FasterXML/jackson-core/pull/1335 -- Surrogate-pair output fix
 * 2024-09-20 (fri): Merged https://github.com/FasterXML/jackson-databind/pull/4709 -- `JacksonCollectors.toArrayNode()`
+* 2024-09-21 (sat):
+    * Merged https://github.com/FasterXML/jackson-core/pull/1337 -- More 19-digit int parsing tests
