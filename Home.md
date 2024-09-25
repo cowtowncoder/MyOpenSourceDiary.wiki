@@ -468,5 +468,5 @@ For earlier years you can find entries here:
 * 2024-09-21 (sat):
     * Merged https://github.com/FasterXML/jackson-core/pull/1337 -- More 19-digit int parsing tests.
     * Merged https://github.com/FasterXML/jackson-databind/pull/4711 -- failing test for [databind#4697]
-* 2024-09-24 (tue):
-    * Verified https://github.com/FasterXML/jackson-databind/issues/3202 has been fixed since 2.15, closed
+* 2024-09-24 (tue): Verified https://github.com/FasterXML/jackson-databind/issues/3202 has been fixed since 2.15, closed
+* 2024-09-25 (wed): Merged https://github.com/FasterXML/jackson-core/issues/1340 -- add missing `JsonFactory` provides in `jackson-core`
