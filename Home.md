@@ -475,3 +475,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/499 -- SnakeYAML 2.3
     * Merged https://github.com/FasterXML/jackson-databind/pull/4720 -- fix for Kotlin/JsonAnySetter+constructor issue
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4718 -- DateTimeException problem
+    * Merged https://github.com/FasterXML/jackson-modules-java8/pull/321 -- Basically same as ^^^
