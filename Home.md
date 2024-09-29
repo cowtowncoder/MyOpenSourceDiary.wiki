@@ -474,3 +474,4 @@ For earlier years you can find entries here:
 * 2024-09-28 (sat)
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/499 -- SnakeYAML 2.3
     * Merged https://github.com/FasterXML/jackson-databind/pull/4720 -- fix for Kotlin/JsonAnySetter+constructor issue
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/4718 -- DateTimeException problem
