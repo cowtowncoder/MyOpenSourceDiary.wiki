@@ -471,3 +471,4 @@ For earlier years you can find entries here:
 * 2024-09-24 (tue): Verified https://github.com/FasterXML/jackson-databind/issues/3202 has been fixed since 2.15, closed
 * 2024-09-25 (wed): Merged https://github.com/FasterXML/jackson-core/issues/1340 -- add missing `JsonFactory` provides in `jackson-core`
 * 2024-09-26 (thu): Jackson 2.18.0 release!
+* 2024-09-28 (sat): Merged https://github.com/FasterXML/jackson-dataformats-text/pull/499 -- SnakeYAML 2.3
