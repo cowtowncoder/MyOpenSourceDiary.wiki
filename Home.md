@@ -476,3 +476,9 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4720 -- fix for Kotlin/JsonAnySetter+constructor issue
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4718 -- DateTimeException problem
     * Merged https://github.com/FasterXML/jackson-modules-java8/pull/321 -- Basically same as ^^^
+
+### October
+
+* 2024-10-01 (tue)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4726 -- add failing tests
+
