@@ -482,4 +482,5 @@ For earlier years you can find entries here:
 * 2024-10-01 (tue)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4726 -- add failing tests
     * Merged https://github.com/FasterXML/jackson-databind/pull/4728 -- More Enum naming strategies
-
+* 2024-10-03 (thu)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4722 -- `@JsonUnwrapped` caching fix
