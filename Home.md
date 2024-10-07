@@ -485,3 +485,5 @@ For earlier years you can find entries here:
 * 2024-10-03 (thu)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4722 -- `@JsonUnwrapped` caching fix
     * Merged https://github.com/FasterXML/jackson-databind/pull/4723 -- Global EnumNamingStrategy config
+* 2024-10-07 (mon)
+    * Merged https://github.com/FasterXML/oss-parent/pull/181 -- and 3 others for plugin dep upgrades
