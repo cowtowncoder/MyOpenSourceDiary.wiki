@@ -487,4 +487,6 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4723 -- Global EnumNamingStrategy config
 * 2024-10-07 (mon) Merged https://github.com/FasterXML/oss-parent/pull/181 -- and 3 others for plugin dep upgrades
 * 2024-10-08 (tue) Fixed https://github.com/FasterXML/jackson-databind/issues/4724 -- Records, default creator detection, delegating constructor
-* 2024-10-09 (wed) Merged fix for https://github.com/FasterXML/jackson-databind/issues/4639 -- `@JsonAnyProperty` on field, handling
+* 2024-10-09 (wed)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4639 -- `@JsonAnyProperty` on field, handling
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/672 -- JDK 17 tests for `jackson-dataformat-xml`
