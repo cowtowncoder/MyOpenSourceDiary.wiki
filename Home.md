@@ -490,3 +490,5 @@ For earlier years you can find entries here:
 * 2024-10-09 (wed)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4639 -- `@JsonAnyProperty` on field, handling
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/672 -- JDK 17 tests for `jackson-dataformat-xml`
+* 2024-10-10 (thu)
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/673 -- Unit tests to show an issue
