@@ -490,8 +490,8 @@ For earlier years you can find entries here:
 * 2024-10-09 (wed)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4639 -- `@JsonAnyProperty` on field, handling
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/672 -- JDK 17 tests for `jackson-dataformat-xml`
-* 2024-10-10 (thu)
-    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/673 -- Unit tests to show an issue
+* 2024-10-10 (thu): Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/673 -- Unit tests to show an issue
 * 2024-10-12 (sat)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4659 -- Remove `TypeFactory.defaultInstance()` from 3.0 
     * Fixed https://github.com/FasterXML/jackson-parent/issues/15 -- Moditect downgrade to 1.1.0
+* 2024-10-13 (sun): Merged https://github.com/FasterXML/jackson-databind/pull/4749 -- fix to `StdDelegatingSerializer`
