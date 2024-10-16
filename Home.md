@@ -498,3 +498,4 @@ For earlier years you can find entries here:
 * 2024-10-14 (mon): Updated Jetty for `jackson-jaxrs-providers`, `jackson-jakarta-rs-providers`
 * 2024-10-15 (tue)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4753 -- Test refactoring
+    * Fix https://github.com/FasterXML/jackson-databind/issues/4741 -- `@JsonInclude` regression for `NON_DEFAULT` in 2.18.0
