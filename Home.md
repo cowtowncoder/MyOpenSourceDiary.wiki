@@ -495,3 +495,6 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4659 -- Remove `TypeFactory.defaultInstance()` from 3.0 
     * Fixed https://github.com/FasterXML/jackson-parent/issues/15 -- Moditect downgrade to 1.1.0
 * 2024-10-13 (sun): Merged https://github.com/FasterXML/jackson-databind/pull/4749 -- fix to `StdDelegatingSerializer`
+* 2024-10-14 (mon): Updated Jetty for `jackson-jaxrs-providers`, `jackson-jakarta-rs-providers`
+* 2024-10-15 (tue)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4753 -- Test refactoring
