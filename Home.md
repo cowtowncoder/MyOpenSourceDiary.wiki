@@ -502,5 +502,5 @@ For earlier years you can find entries here:
 * 2024-10-17 (thu)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4734 -- jackson-databind 2.19 import reorder
     * Merged https://github.com/FasterXML/jackson-databind/pull/4735 -- jackson-databind 3.x import reorder
-* 2024-10-18 (fri)
-    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/518 -- Fix for CBOR text segment decoding
+* 2024-10-18 (fri) Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/518 -- Fix for CBOR text segment decoding
+* 2024-10-21 (mon) Fixed https://github.com/FasterXML/jackson-jr/issues/167 -- jackson-jr, Records
