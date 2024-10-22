@@ -506,3 +506,5 @@ For earlier years you can find entries here:
 * 2024-10-21 (mon) Fixed https://github.com/FasterXML/jackson-jr/issues/167 -- jackson-jr, Records
 * 2024-10-22 (tue)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4760 -- minor `pom.xml` fix (drop "--enable-preview" from JDK 11)
+    * Woodstox 7.1.0 release!
+    * https://github.com/FasterXML/jackson-dataformat-xml/pull/677 -- Woodstox 7.1.0 for XML module
