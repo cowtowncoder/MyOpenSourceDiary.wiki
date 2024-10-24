@@ -508,3 +508,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4760 -- minor `pom.xml` fix (drop "--enable-preview" from JDK 11)
     * Woodstox 7.1.0 release!
     * https://github.com/FasterXML/jackson-dataformat-xml/pull/677 -- Woodstox 7.1.0 for XML module
+* 2024-10-23 (wed)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4757 -- Failing test for issue databind#4742
