@@ -512,3 +512,4 @@ For earlier years you can find entries here:
 * 2024-10-26 (sat) Merged https://github.com/FasterXML/jackson-databind/pull/4764 -- Unit test improvement wrt Locale
 * 2024-10-27 (sun):
     * Merged impl of https://github.com/FasterXML/jackson-databind/issues/2951 -- `@JsonProperty(access=)` inversion
+    * Merged https://github.com/FasterXML/jackson-core/pull/1352 into 2.17 -- fix overflow/infinite loop problem
