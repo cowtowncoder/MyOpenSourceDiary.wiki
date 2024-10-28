@@ -513,3 +513,5 @@ For earlier years you can find entries here:
 * 2024-10-27 (sun):
     * Merged impl of https://github.com/FasterXML/jackson-databind/issues/2951 -- `@JsonProperty(access=)` inversion
     * Merged https://github.com/FasterXML/jackson-core/pull/1352 into 2.17 -- fix overflow/infinite loop problem
+* 2024-10-28 (mon)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1353 -- FastDoubleParser 1.90.0
