@@ -510,3 +510,5 @@ For earlier years you can find entries here:
     * https://github.com/FasterXML/jackson-dataformat-xml/pull/677 -- Woodstox 7.1.0 for XML module
 * 2024-10-23 (wed) Merged https://github.com/FasterXML/jackson-databind/pull/4757 -- Failing test for issue databind#4742
 * 2024-10-26 (sat) Merged https://github.com/FasterXML/jackson-databind/pull/4764 -- Unit test improvement wrt Locale
+* 2024-10-27 (sun):
+    * Merged impl of https://github.com/FasterXML/jackson-databind/issues/2951 -- `@JsonProperty(access=)` inversion
