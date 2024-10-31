@@ -515,3 +515,6 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-core/pull/1352 into 2.17 -- fix overflow/infinite loop problem
 * 2024-10-28 (mon)
     * Merged https://github.com/FasterXML/jackson-core/pull/1353 -- FastDoubleParser 1.90.0
+    * Jackson 2.18.1 release!
+* 2024-10-30 (wed)
+    * Fixed https://github.com/FasterXML/jackson-core/issues/1328 -- `JsonPointer.head()` optimization
