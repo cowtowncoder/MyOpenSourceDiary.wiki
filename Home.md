@@ -518,3 +518,7 @@ For earlier years you can find entries here:
     * Jackson 2.18.1 release!
 * 2024-10-30 (wed)
     * Fixed https://github.com/FasterXML/jackson-core/issues/1328 -- `JsonPointer.head()` optimization
+
+### November
+
+* 2024-11-01 (fri): Jackson 2.17.3 release!
