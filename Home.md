@@ -523,3 +523,4 @@ For earlier years you can find entries here:
 
 * 2024-11-01 (fri): Jackson 2.17.3 release!
 * 2024-11-02 (sat): Merged https://github.com/FasterXML/jackson-databind/pull/4776 -- Test for "Serialize Map Keys" feature wrt non-Comparable key values
+* 2024-11-03 (sun): Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/680 -- allow overriding `SerializerFactory`
