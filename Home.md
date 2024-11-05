@@ -527,3 +527,4 @@ For earlier years you can find entries here:
 * 2024-11-04 (mon)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4773 -- Sort Maps with non-Comparable keys
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4733 -- Enum Type Id serialization wrong
+    * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/163 -- Add Guava Table deserialization support
