@@ -526,3 +526,4 @@ For earlier years you can find entries here:
 * 2024-11-03 (sun): Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/680 -- allow overriding `SerializerFactory`
 * 2024-11-04 (mon)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4773 -- Sort Maps with non-Comparable keys
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/4733 -- Enum Type Id serialization wrong
