@@ -529,3 +529,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4733 -- Enum Type Id serialization wrong
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/163 -- Add Guava Table deserialization support
     * Implement https://github.com/FasterXML/jackson-jr/issues/171 -- JSON.Feature for retaining Record field declaration order for serialization
+    * Fixed https://github.com/FasterXML/jackson-jr/issues/172 -- Record deser with extra fields failing
