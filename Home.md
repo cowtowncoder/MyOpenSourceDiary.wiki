@@ -530,3 +530,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/163 -- Add Guava Table deserialization support
     * Implement https://github.com/FasterXML/jackson-jr/issues/171 -- JSON.Feature for retaining Record field declaration order for serialization
     * Fixed https://github.com/FasterXML/jackson-jr/issues/172 -- Record deser with extra fields failing
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4684 -- fix issue with custom Key deserializer via "untyped" Map deserialization
