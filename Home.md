@@ -531,3 +531,6 @@ For earlier years you can find entries here:
     * Implement https://github.com/FasterXML/jackson-jr/issues/171 -- JSON.Feature for retaining Record field declaration order for serialization
     * Fixed https://github.com/FasterXML/jackson-jr/issues/172 -- Record deser with extra fields failing
     * Merged https://github.com/FasterXML/jackson-databind/pull/4684 -- fix issue with custom Key deserializer via "untyped" Map deserialization
+* 2024-11-05 (tue): US Elections. OHHHHHHHHHHH... FUCK. :( *shit-emoji*
+* 2024-11-06 (wed): Recovering from ^^^ sh1tsh0w :(
+
