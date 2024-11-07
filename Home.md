@@ -533,4 +533,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4684 -- fix issue with custom Key deserializer via "untyped" Map deserialization
 * 2024-11-05 (tue): US Elections. OHHHHHHHHHHH... FUCK. :( *shit-emoji*
 * 2024-11-06 (wed): Recovering from ^^^ sh1tsh0w :(
-
+* 2024-11-07 (thu)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4787 -- String.format() in `StdDelegatingDeserializer`
