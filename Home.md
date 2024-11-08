@@ -537,3 +537,5 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4787 -- String.format() in `StdDelegatingDeserializer`
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/681 -- Minor XML test stability fix
     * Merged https://github.com/FasterXML/jackson-databind/pull/4789 -- Enum naming strategy precedence fix
+* 2024-11-08 (fri)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4790 -- another fix for `@JsonAnySetter`
