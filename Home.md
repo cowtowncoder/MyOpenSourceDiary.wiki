@@ -540,3 +540,6 @@ For earlier years you can find entries here:
 * 2024-11-08 (fri)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4790 -- another fix for `@JsonAnySetter`
     * Merged https://github.com/FasterXML/jackson-core/pull/1356 -- `JsonGenerator.writeTypePrefix()` improvement
+* 2024-11-09 (sat)
+    * Marked https://github.com/FasterXML/jackson-databind/issues/4772 fixed
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4791 -- test for ^^^
