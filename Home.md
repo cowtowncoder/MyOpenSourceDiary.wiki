@@ -539,3 +539,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4789 -- Enum naming strategy precedence fix
 * 2024-11-08 (fri)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4790 -- another fix for `@JsonAnySetter`
+    * Merged https://github.com/FasterXML/jackson-core/pull/1356 -- `JsonGenerator.writeTypePrefix()` improvement
