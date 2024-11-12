@@ -546,3 +546,6 @@ For earlier years you can find entries here:
 * 2024-11-11 (mon) -- Veterans' Day
     * Merged https://github.com/FasterXML/jackson-databind/pull/4793 -- tests for yet another regression
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4783 -- Collection deser with merge
+* 2024-11-12 (tue)
+    * Fixed `jackson-datatypes-collections` test failures wrt ^^^ (minor exception message changes)
+    * Merged fix for https://github.com/FasterXML/woodstox/issues/213 -- Woodstox/SAX, initialization
