@@ -543,3 +543,5 @@ For earlier years you can find entries here:
 * 2024-11-09 (sat)
     * Marked https://github.com/FasterXML/jackson-databind/issues/4772 fixed
     * Merged https://github.com/FasterXML/jackson-databind/pull/4791 -- test for ^^^
+* 2024-11-11 (mon) -- Veterans' Day
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4793 -- tests for yet another regression
