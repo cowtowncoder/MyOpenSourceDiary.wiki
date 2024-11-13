@@ -549,3 +549,4 @@ For earlier years you can find entries here:
 * 2024-11-12 (tue)
     * Fixed `jackson-datatypes-collections` test failures wrt ^^^ (minor exception message changes)
     * Merged fix for https://github.com/FasterXML/woodstox/issues/213 -- Woodstox/SAX, initialization
+    * Created and merged https://github.com/FasterXML/jackson-databind/pull/4799 -- Fix for 2 databind 2.18.x bugs 
