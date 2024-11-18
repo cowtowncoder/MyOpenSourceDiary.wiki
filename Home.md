@@ -550,5 +550,7 @@ For earlier years you can find entries here:
     * Fixed `jackson-datatypes-collections` test failures wrt ^^^ (minor exception message changes)
     * Merged fix for https://github.com/FasterXML/woodstox/issues/213 -- Woodstox/SAX, initialization
     * Created and merged https://github.com/FasterXML/jackson-databind/pull/4799 -- Fix for 2 databind 2.18.x bugs 
-* 2024-11-14 (thu) Merged fix for https://github.com/FasterXML/jackson-core/issues/1359 -- Surrogate pair feature bug
-* 2024-11-17 (sun) Merged fix for https://github.com/FasterXML/jackson-modules-java8/issues/308 -- `OffsetDateTime.MIN`
+* 2024-11-14 (thu): Merged fix for https://github.com/FasterXML/jackson-core/issues/1359 -- Surrogate pair feature bug
+* 2024-11-17 (sun)
+    * Merged fix for https://github.com/FasterXML/jackson-modules-java8/issues/308 -- `OffsetDateTime.MIN`
+    * Merged https://github.com/FasterXML/jackson-core/pull/1362 -- fix for `JsonPointer`, "orphan" tildes
