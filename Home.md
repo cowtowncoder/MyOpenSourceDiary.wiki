@@ -554,5 +554,10 @@ For earlier years you can find entries here:
 * 2024-11-17 (sun)
     * Merged fix for https://github.com/FasterXML/jackson-modules-java8/issues/308 -- `OffsetDateTime.MIN`
     * Merged https://github.com/FasterXML/jackson-core/pull/1362 -- fix for `JsonPointer`, "orphan" tildes
-* 2024-11-19 (tue)
+* 2024-11-19 (tue):
     * Merged https://github.com/FasterXML/jackson-modules-java8/pull/329 -- Test to verify issue \#124 fixed
+    * Presentation at SeaJUG -- Jackson History etc
+* 2024-11-20 (wed): POWER OUTAGE 
+* 2024-11-22 (fri): Beaujolais Nouveau party!!!
+* 2024-11-23 (sat):
+    * Created PR https://github.com/FasterXML/jackson-modules-base/pull/257 for failing test
