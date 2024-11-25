@@ -562,3 +562,4 @@ For earlier years you can find entries here:
 * 2024-11-23 (sat): Created PR https://github.com/FasterXML/jackson-modules-base/pull/257 for failing test
 * 2024-11-24 (sun):
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4807 -- EnumFactory, Object value (for XML module)
+    * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/682 -- Add test for actual fix
