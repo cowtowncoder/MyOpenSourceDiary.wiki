@@ -559,5 +559,6 @@ For earlier years you can find entries here:
     * Presentation at SeaJUG -- Jackson History etc
 * 2024-11-20 (wed): POWER OUTAGE 
 * 2024-11-22 (fri): Beaujolais Nouveau party!!!
-* 2024-11-23 (sat):
-    * Created PR https://github.com/FasterXML/jackson-modules-base/pull/257 for failing test
+* 2024-11-23 (sat): Created PR https://github.com/FasterXML/jackson-modules-base/pull/257 for failing test
+* 2024-11-24 (sun):
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/4807 -- EnumFactory, Object value (for XML module)
