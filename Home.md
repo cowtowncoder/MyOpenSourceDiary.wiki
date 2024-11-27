@@ -554,16 +554,19 @@ For earlier years you can find entries here:
 * 2024-11-17 (sun)
     * Merged fix for https://github.com/FasterXML/jackson-modules-java8/issues/308 -- `OffsetDateTime.MIN`
     * Merged https://github.com/FasterXML/jackson-core/pull/1362 -- fix for `JsonPointer`, "orphan" tildes
-* 2024-11-19 (tue):
+* 2024-11-19 (tue)
     * Merged https://github.com/FasterXML/jackson-modules-java8/pull/329 -- Test to verify issue \#124 fixed
     * Presentation at SeaJUG -- Jackson History etc
 * 2024-11-20 (wed): POWER OUTAGE 
 * 2024-11-22 (fri): Beaujolais Nouveau party!!!
 * 2024-11-23 (sat): Created PR https://github.com/FasterXML/jackson-modules-base/pull/257 for failing test
-* 2024-11-24 (sun):
+* 2024-11-24 (sun)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4807 -- EnumFactory, Object value (for XML module)
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/682 -- Add test for actual fix
-* 2024-11-26 (tue):
+* 2024-11-26 (tue)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4810 -- `@JsonCreator` mode auto-detection
     * Fixed https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/36 -- Jakarta-RS, ObjectMapper subtype narrowing for config
     * Fixed https://github.com/FasterXML/jackson-jaxrs-providers/issues/200 -- Same as ^^^ but for JAX-RS
+* 2024-11-27 (wed)
+    * Merged https://github.com/FasterXML/woodstox/pull/221 -- StringBuffer -> StringBuilder
+    * Merged https://github.com/FasterXML/woodstox/pull/223 -- `SymbolTable` streamlining
