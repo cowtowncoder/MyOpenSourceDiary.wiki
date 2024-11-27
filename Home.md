@@ -563,3 +563,5 @@ For earlier years you can find entries here:
 * 2024-11-24 (sun):
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4807 -- EnumFactory, Object value (for XML module)
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/682 -- Add test for actual fix
+* 2024-11-26 (tue):
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/4810 -- `@JsonCreator` mode auto-detection
