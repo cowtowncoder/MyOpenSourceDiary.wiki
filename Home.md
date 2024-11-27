@@ -566,3 +566,4 @@ For earlier years you can find entries here:
 * 2024-11-26 (tue):
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4810 -- `@JsonCreator` mode auto-detection
     * Fixed https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/36 -- Jakarta-RS, ObjectMapper subtype narrowing for config
+    * Fixed https://github.com/FasterXML/jackson-jaxrs-providers/issues/200 -- Same as ^^^ but for JAX-RS
