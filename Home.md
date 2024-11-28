@@ -570,3 +570,4 @@ For earlier years you can find entries here:
 * 2024-11-27 (wed)
     * Merged https://github.com/FasterXML/woodstox/pull/221 -- StringBuffer -> StringBuilder
     * Merged https://github.com/FasterXML/woodstox/pull/223 -- `SymbolTable` streamlining
+    * Jackson 2.18.2 release!!!
