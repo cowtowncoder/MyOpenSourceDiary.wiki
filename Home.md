@@ -574,3 +574,4 @@ For earlier years you can find entries here:
 * 2024-11-29 (fri)
     * Implemented https://github.com/FasterXML/jackson-databind/issues/3043 -- rename `SerializerProvider` as `SerializationContext`
         * BIG pile of cascading downstream changes
+    * Did https://github.com/FasterXML/jackson-dataformats-binary/issues/522 -- Avro read/write feature refactoring
