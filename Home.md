@@ -581,3 +581,4 @@ For earlier years you can find entries here:
         * https://github.com/FasterXML/jackson-dataformats-binary/issues/526 -- Ion read/write feature refactoring
         * https://github.com/FasterXML/jackson-dataformats-binary/issues/528 -- Smile read/write feature refactoring
         * https://github.com/FasterXML/jackson-dataformat-xml/issues/687 -- XML read/write feature refactoring
+        * https://github.com/FasterXML/jackson-dataformats-text/issues/512 -- YAML read/write feature refactoring
