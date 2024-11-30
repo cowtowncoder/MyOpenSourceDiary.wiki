@@ -577,6 +577,7 @@ For earlier years you can find entries here:
     * JSTEP-8 work:
         * https://github.com/FasterXML/jackson-dataformats-binary/issues/522 -- Avro read/write feature refactoring
         * https://github.com/FasterXML/jackson-dataformats-binary/issues/524 -- CBOR write feature refactoring
+        * https://github.com/FasterXML/jackson-dataformats-text/issues/510 -- CSV read/write feature refactoring
         * https://github.com/FasterXML/jackson-dataformats-binary/issues/526 -- Ion read/write feature refactoring
         * https://github.com/FasterXML/jackson-dataformats-binary/issues/528 -- Smile read/write feature refactoring
         * https://github.com/FasterXML/jackson-dataformat-xml/issues/687 -- XML read/write feature refactoring
