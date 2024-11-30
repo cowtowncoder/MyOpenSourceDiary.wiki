@@ -577,3 +577,4 @@ For earlier years you can find entries here:
     * Implemented https://github.com/FasterXML/jackson-dataformats-binary/issues/522 -- Avro read/write feature refactoring
     * Implemented https://github.com/FasterXML/jackson-dataformats-binary/issues/524 -- CBOR write feature refactoring
     * Implemented https://github.com/FasterXML/jackson-dataformats-binary/issues/526 -- Ion read/write feature refactoring
+    * Implemented https://github.com/FasterXML/jackson-dataformats-binary/issues/528 -- Smile read/write feature refactoring
