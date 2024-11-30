@@ -572,8 +572,6 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/woodstox/pull/223 -- `SymbolTable` streamlining
     * Jackson 2.18.2 release!!!
 * 2024-11-29 (fri)
-    * Implemented https://github.com/FasterXML/jackson-databind/issues/3043 -- rename `SerializerProvider` as `SerializationContext`
-        * BIG pile of cascading downstream changes
     * JSTEP-8 work:
         * https://github.com/FasterXML/jackson-dataformats-binary/issues/522 -- Avro read/write feature refactoring
         * https://github.com/FasterXML/jackson-dataformats-binary/issues/524 -- CBOR write feature refactoring
@@ -582,3 +580,7 @@ For earlier years you can find entries here:
         * https://github.com/FasterXML/jackson-dataformats-binary/issues/528 -- Smile read/write feature refactoring
         * https://github.com/FasterXML/jackson-dataformat-xml/issues/687 -- XML read/write feature refactoring
         * https://github.com/FasterXML/jackson-dataformats-text/issues/512 -- YAML read/write feature refactoring
+    * JSTEP-6 work:
+        * Implemented https://github.com/FasterXML/jackson-databind/issues/3043 -- rename `SerializerProvider` as `SerializationContext`
+            * BIG pile of cascading downstream changes
+        * Implemented https://github.com/FasterXML/jackson-core/issues/1364 -- `JsonLocation` to `TokenStreamLocation`
