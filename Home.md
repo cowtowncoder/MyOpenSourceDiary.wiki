@@ -571,3 +571,6 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/woodstox/pull/221 -- StringBuffer -> StringBuilder
     * Merged https://github.com/FasterXML/woodstox/pull/223 -- `SymbolTable` streamlining
     * Jackson 2.18.2 release!!!
+* 2024-11-29 (fri)
+    * Implemented https://github.com/FasterXML/jackson-databind/issues/3043 -- rename `SerializerProvider` as `SerializationContext`
+        * BIG pile of cascading downstream changes
