@@ -584,3 +584,5 @@ For earlier years you can find entries here:
         * Implemented https://github.com/FasterXML/jackson-databind/issues/3043 -- rename `SerializerProvider` as `SerializationContext`
             * BIG pile of cascading downstream changes
         * Implemented https://github.com/FasterXML/jackson-core/issues/1364 -- `JsonLocation` to `TokenStreamLocation`
+* 2024-11-30 (sat)
+    * Implemented https://github.com/FasterXML/jackson-databind/issues/3070 -- Default `SerializationFeature.FAIL_ON_EMPTY_BEANS` to false
