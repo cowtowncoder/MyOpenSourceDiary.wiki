@@ -587,3 +587,8 @@ For earlier years you can find entries here:
 * 2024-11-30 (sat)
     * Implemented https://github.com/FasterXML/jackson-databind/issues/3070 -- Default `SerializationFeature.FAIL_ON_EMPTY_BEANS` to false
     * Implemented https://github.com/FasterXML/jackson-databind/issues/4818 -- Rename `AnnotationIntrospector.findDefaultCreator()`
+
+### December
+
+* 2024-12-01 (sun)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4823 -- Failing test
