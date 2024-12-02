@@ -592,3 +592,4 @@ For earlier years you can find entries here:
 
 * 2024-12-01 (sun)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4823 -- Failing test
+    * Merged https://github.com/FasterXML/jackson-annotations/pull/268 -- Jackson annotations 3.0 to Java 8
