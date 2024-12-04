@@ -593,3 +593,6 @@ For earlier years you can find entries here:
 * 2024-12-01 (sun)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4823 -- Failing test
     * Merged https://github.com/FasterXML/jackson-annotations/pull/268 -- Jackson annotations 3.0 to Java 8
+* 2024-12-03 (tue): Completed https://github.com/FasterXML/jackson-databind/issues/4820 -- JDK baseline to JDK 17 for all components
+* 2024-12-04 (wed)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4830 -- JDK 11 tests to master branch
