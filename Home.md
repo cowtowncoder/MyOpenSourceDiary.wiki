@@ -596,3 +596,4 @@ For earlier years you can find entries here:
 * 2024-12-03 (tue): Completed https://github.com/FasterXML/jackson-databind/issues/4820 -- JDK baseline to JDK 17 for all components
 * 2024-12-04 (wed)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4830 -- JDK 11 tests to master branch
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/1829 -- `JsonNode.deepCopy()` co-variant return type
