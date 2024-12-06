@@ -599,3 +599,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/1829 -- `JsonNode.deepCopy()` co-variant return type
 * 2024-12-05 (thu)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4833 -- failing ("tofix") test
+    * Merged fix for https://github.com/FasterXML/jackson-modules-java8/issues/333 -- ZoneId writing
