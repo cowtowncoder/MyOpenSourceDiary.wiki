@@ -602,3 +602,5 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-modules-java8/issues/333 -- ZoneId writing
     * Fixed https://github.com/FasterXML/jackson-jaxrs-providers/issues/123 -- JAXB Annotations dep to optional
     * Implemented https://github.com/FasterXML/jackson-databind/issues/2382: Support `AutoCloseable` with `SerializationFeature.CLOSE_CLOSEABLE`
+* 2024-12-06 (fri)
+    * Merged https://github.com/FasterXML/jackson-modules-base/pull/263 -- complete Afterburner fix wrt [databind#3561]
