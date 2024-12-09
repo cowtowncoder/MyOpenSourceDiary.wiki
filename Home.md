@@ -605,5 +605,6 @@ For earlier years you can find entries here:
 * 2024-12-06 (fri): Merged https://github.com/FasterXML/jackson-modules-base/pull/263 -- complete Afterburner fix wrt [databind#3561]
 * 2024-12-07 (sat): Finnish Independence Day celebration
 * 2024-12-08 (sun):
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/2593 -- Java 9 doesn't deserialize properly
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4835 -- simplify Record metadata access
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4840 -- Increase min Android SDK to 34 for Jackson 3.0
