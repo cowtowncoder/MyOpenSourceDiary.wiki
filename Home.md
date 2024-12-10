@@ -608,3 +608,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/2593 -- Java 9 doesn't deserialize properly
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4835 -- simplify Record metadata access
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4840 -- Increase min Android SDK to 34 for Jackson 3.0
+* 2024-12-10 (tue):
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4827 -- Exception sub-class deserialization
