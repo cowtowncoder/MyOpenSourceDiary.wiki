@@ -611,3 +611,4 @@ For earlier years you can find entries here:
 * 2024-12-10 (tue):
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4827 -- Exception sub-class deserialization
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/694 -- XML Record/JDK17 test refactoring
+    * Fixed https://github.com/cowtowncoder/java-uuid-generator/issues/122 -- UUID RFC-9562 update
