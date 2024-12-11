@@ -610,3 +610,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4840 -- Increase min Android SDK to 34 for Jackson 3.0
 * 2024-12-10 (tue):
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4827 -- Exception sub-class deserialization
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/694 -- XML Record/JDK17 test refactoring
