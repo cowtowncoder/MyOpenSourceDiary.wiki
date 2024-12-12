@@ -604,11 +604,13 @@ For earlier years you can find entries here:
     * Implemented https://github.com/FasterXML/jackson-databind/issues/2382: Support `AutoCloseable` with `SerializationFeature.CLOSE_CLOSEABLE`
 * 2024-12-06 (fri): Merged https://github.com/FasterXML/jackson-modules-base/pull/263 -- complete Afterburner fix wrt [databind#3561]
 * 2024-12-07 (sat): Finnish Independence Day celebration
-* 2024-12-08 (sun):
+* 2024-12-08 (sun)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/2593 -- Java 9 doesn't deserialize properly
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4835 -- simplify Record metadata access
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4840 -- Increase min Android SDK to 34 for Jackson 3.0
-* 2024-12-10 (tue):
+* 2024-12-10 (tue)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4827 -- Exception sub-class deserialization
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/694 -- XML Record/JDK17 test refactoring
     * Fixed https://github.com/cowtowncoder/java-uuid-generator/issues/122 -- UUID RFC-9562 update
+* 2024-12-11 (wed)
+    * Merged https://github.com/FasterXML/jackson-jr/pull/179 -- Jackson 3.0/JDK 17 clean up
