@@ -614,3 +614,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/cowtowncoder/java-uuid-generator/issues/122 -- UUID RFC-9562 update
 * 2024-12-11 (wed)
     * Merged https://github.com/FasterXML/jackson-jr/pull/179 -- Jackson 3.0/JDK 17 clean up
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4844 -- Null, unwrapped-single-elem
