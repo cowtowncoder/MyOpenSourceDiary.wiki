@@ -618,3 +618,4 @@ For earlier years you can find entries here:
 * 2024-12-12 - 12-15: mini-vacation to Washington, DC!
 * 2024-12-16 (mon)
     * Merged https://github.com/FasterXML/jackson-module-jsonSchema/pull/162 -- JSON Schema/jakarta, bad module-info
+    * Merged https://github.com/FasterXML/jackson-modules-java8/pull/336 -- Date/time deser performance optimization
