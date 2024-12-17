@@ -615,3 +615,6 @@ For earlier years you can find entries here:
 * 2024-12-11 (wed)
     * Merged https://github.com/FasterXML/jackson-jr/pull/179 -- Jackson 3.0/JDK 17 clean up
     * Merged https://github.com/FasterXML/jackson-databind/pull/4844 -- Null, unwrapped-single-elem
+* 2024-12-12 - 12-15: mini-vacation to Washington, DC!
+* 2024-12-16 (mon)
+    * Merged https://github.com/FasterXML/jackson-module-jsonSchema/pull/162 -- JSON Schema/jakarta, bad module-info
