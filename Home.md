@@ -622,3 +622,5 @@ For earlier years you can find entries here:
 * 2024-12-18 (wed): Merged https://github.com/FasterXML/jackson-databind/pull/4857 -- Fix for `EnumSet` polymorphic handling.
 * 2024-12-20 (fri)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4860 -- Constructor detection, prefer-properties-based
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/502 -- YAML custom parser/factory overload
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4862 -- fix for: Avoid type pollution in `StringCollectionDeserializer`
