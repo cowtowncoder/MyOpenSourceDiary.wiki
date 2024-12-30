@@ -632,3 +632,4 @@ For earlier years you can find entries here:
 * 2024-12-29 (sun):
     * Merged https://github.com/FasterXML/jackson-core/pull/1371 -- jackson-core test changes
     * Merged https://github.com/FasterXML/jackson-databind/pull/4872 -- `JsonNode.asOptional()`
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4866 -- `JsonNode.optional(String / int)`
