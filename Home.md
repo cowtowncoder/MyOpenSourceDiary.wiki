@@ -631,3 +631,4 @@ For earlier years you can find entries here:
 * 2024-12-27 (fri): Fixed https://github.com/FasterXML/jackson-databind/issues/4869 -- rename `JsonNode.elements()` as `JsonNode.values()`
 * 2024-12-29 (sun):
     * Merged https://github.com/FasterXML/jackson-core/pull/1371 -- jackson-core test changes
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4872 -- `JsonNode.asOptional()`
