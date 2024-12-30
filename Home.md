@@ -629,3 +629,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/536 -- Avro Logical Type support for `java.util.UUID`
     * Moved https://github.com/FasterXML/jackson-dataformats-binary/issues/75 test from `failing` to non-failing
 * 2024-12-27 (fri): Fixed https://github.com/FasterXML/jackson-databind/issues/4869 -- rename `JsonNode.elements()` as `JsonNode.values()`
+* 2024-12-29 (sun):
+    * Merged https://github.com/FasterXML/jackson-core/pull/1371 -- jackson-core test changes
