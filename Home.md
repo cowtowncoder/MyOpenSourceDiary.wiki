@@ -635,3 +635,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4866 -- `JsonNode.optional(String / int)`
 * 2024-12-30 (mon(:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4865 -- `JsonNode.valueSpliterator()` etc
+    * Fixed https://github.com/FasterXML/jackson-core/issues/1373 -- `TreeNode.propertyNames()` return type
