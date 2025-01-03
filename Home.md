@@ -15,4 +15,5 @@ For earlier years you can find entries here:
 
 ### January
 
-* 2024-01-02 (thu): 
+* 2024-01-02 (thu)
+    * Implemented https://github.com/FasterXML/jackson-core/issues/1378 -- `JsonParser.getText()` to `.getString()` (etc)
