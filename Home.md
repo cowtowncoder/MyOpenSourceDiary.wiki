@@ -19,3 +19,4 @@ For earlier years you can find entries here:
 * 2024-01-03 (fri): Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/541 -- `SmileParser.getValueAsString()`
 * 2024-01-04 (sat)
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/542 -- fix for Avro Decimal type (de)serialization, schema generation
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4882 -- Remove "spliterator" methods recently added (turn out not useful without iterators)
