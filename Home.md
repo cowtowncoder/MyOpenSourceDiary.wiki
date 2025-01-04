@@ -16,5 +16,6 @@ For earlier years you can find entries here:
 ### January
 
 * 2024-01-02 (thu): Implemented https://github.com/FasterXML/jackson-core/issues/1378 -- `JsonParser.getText()` to `.getString()` (etc)
-* 2024-01-03 (fri)
-    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/541 -- `SmileParser.getValueAsString()`
+* 2024-01-03 (fri): Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/541 -- `SmileParser.getValueAsString()`
+* 2024-01-04 (sat)
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/542 -- fix for Avro Decimal type (de)serialization, schema generation
