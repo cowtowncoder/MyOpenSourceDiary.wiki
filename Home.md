@@ -20,3 +20,4 @@ For earlier years you can find entries here:
 * 2024-01-04 (sat)
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/542 -- fix for Avro Decimal type (de)serialization, schema generation
     * Merged https://github.com/FasterXML/jackson-databind/pull/4882 -- Remove "spliterator" methods recently added (turn out not useful without iterators)
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/544 -- Enabled Avro Logical Type support by default in 3.0.
