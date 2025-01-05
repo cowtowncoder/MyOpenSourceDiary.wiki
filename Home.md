@@ -22,3 +22,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4882 -- Remove "spliterator" methods recently added (turn out not useful without iterators)
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/544 -- Enabled Avro Logical Type support by default in 3.0.
     * Merged https://github.com/FasterXML/jackson-jaxrs-providers/pull/205 -- JAX-RS, pretty-printer configuration
+    * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/31 -- CSV, trimming in Header row
