@@ -27,3 +27,5 @@ For earlier years you can find entries here:
 * 2024-01-06 (mon)
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/539 -- Avro 1.11.4 upgrade
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4858 -- default for `DeserializationFeature.FAIL_ON_NULL_FOR_PRIMITIVES`
+* 2024-01-07 (tue)
+    * Implemented https://github.com/FasterXML/jackson-databind/issues/3522 -- Serialize `ByteArrayOutputStream` (3.0)
