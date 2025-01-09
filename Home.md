@@ -31,3 +31,4 @@ For earlier years you can find entries here:
 * 2024-01-08 (wed)
     * Follow-up on https://github.com/FasterXML/jackson-databind/issues/4858 -- missed actual default change to `FAIL_ON_NULL_FOR_PRIMITIVES`
     * Start https://github.com/FasterXML/jackson-core/pull/1381 -- `module-info.java` for jackson-core
+    * Start on https://github.com/FasterXML/jackson-databind/issues/4891 -- `module-info` for jackson-databind
