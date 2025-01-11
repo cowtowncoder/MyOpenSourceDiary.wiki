@@ -37,3 +37,4 @@ For earlier years you can find entries here:
     * Merged a few test PRs by Joo-Hyuk
     * Fixed https://github.com/FasterXML/jackson-annotations/issues/272 -- jackson-annotations to JDK 17
     * Fixed https://github.com/FasterXML/jackson-annotations/issues/274 -- jackson-annotations use `module-info.java`
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/4891 -- jackson-databind, `module-info.java`
