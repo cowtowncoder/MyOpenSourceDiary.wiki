@@ -40,7 +40,9 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4891 -- jackson-databind, `module-info.java`
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/701 -- jackson-dataformat-xml, `module-info.java`
     * Merged https://github.com/FasterXML/jackson-core/pull/1386 -- jackson-core test-jar
-    * Merged multiple PRs like https://github.com/FasterXML/jackson-dataformats-text/pull/527 -- TOML tests to JUnit5
-
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/527 -- TOML tests to JUnit5
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/528 -- YAML tests to JUnit5
 * 2024-01-12 (sun)
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/526 -- Properties tests to JUnit5
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/525 -- CSV tests to JUnit5
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/551 -- Ion tests to JUnit5
