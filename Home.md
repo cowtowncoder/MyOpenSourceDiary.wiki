@@ -33,7 +33,7 @@ For earlier years you can find entries here:
     * Start https://github.com/FasterXML/jackson-core/pull/1381 -- `module-info.java` for jackson-core
     * Start on https://github.com/FasterXML/jackson-databind/issues/4891 -- `module-info` for jackson-databind
 * 2024-01-10 (fri): Completed https://github.com/FasterXML/jackson-core/pull/1381 -- `module-info.java` for `jackson-core`
-* 2024-01-11 (sat):
+* 2024-01-11 (sat)
     * Merged a few test PRs by Joo-Hyuk
     * Fixed https://github.com/FasterXML/jackson-annotations/issues/272 -- jackson-annotations to JDK 17
     * Fixed https://github.com/FasterXML/jackson-annotations/issues/274 -- jackson-annotations use `module-info.java`
@@ -41,3 +41,6 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/701 -- jackson-dataformat-xml, `module-info.java`
     * Merged https://github.com/FasterXML/jackson-core/pull/1386 -- jackson-core test-jar
     * Merged multiple PRs like https://github.com/FasterXML/jackson-dataformats-text/pull/527 -- TOML tests to JUnit5
+
+* 2024-01-12 (sun)
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/526 -- Properties tests to JUnit5
