@@ -47,3 +47,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/525 -- CSV tests to JUnit5
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/551 -- Ion tests to JUnit5
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/552 -- Protobuf tests to JUnit5
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/549 -- Avro tests to JUnit5
