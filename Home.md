@@ -48,3 +48,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/551 -- Ion tests to JUnit5
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/552 -- Protobuf tests to JUnit5
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/549 -- Avro tests to JUnit5
+* 2024-01-13 (mon)
+    * Mark https://github.com/FasterXML/jackson-core/issues/1385 as fixed -- create separate `core-test-support` artifact for test code reuse
