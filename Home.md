@@ -55,4 +55,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/556 -- "failing" to "tofix" tests
 * 2024-01-14 - 2024-01-23:
     * Worked on `JSTEP-11` (module-info.java) and merging `JSTEP-10` (JUnit5) PRs -- but forgot to update here
-
+* 2024-01-24 (fri)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/4896 -- Enum with `JsonProperty("")`
