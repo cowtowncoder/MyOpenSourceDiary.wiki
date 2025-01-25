@@ -53,3 +53,6 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/550 -- CBOR tests to JUnit5
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/553 -- Smile tests to JUnit5
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/556 -- "failing" to "tofix" tests
+* 2024-01-14 - 2024-01-23:
+    * Worked on `JSTEP-11` (module-info.java) and merging `JSTEP-10` (JUnit5) PRs -- but forgot to update here
+
