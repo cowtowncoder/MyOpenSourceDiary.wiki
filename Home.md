@@ -59,3 +59,4 @@ For earlier years you can find entries here:
 * 2024-01-25 (sat)
     * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/54 -- JUnit5 for datatypes-misc
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4908 -- `@JsonCreator` vs `@ConstructorProperties`
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/4922 -- `@JsonMerge` with custom Maps
