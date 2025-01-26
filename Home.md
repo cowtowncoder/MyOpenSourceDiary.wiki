@@ -61,3 +61,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4908 -- `@JsonCreator` vs `@ConstructorProperties`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4922 -- `@JsonMerge` with custom Maps
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4878 -- NPE on `StdConvertingSerializer`, `Map`
+* 2024-01-26 (sun)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4444 -- custom Map key deser
