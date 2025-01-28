@@ -64,3 +64,6 @@ For earlier years you can find entries here:
 * 2024-01-26 (sun)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4444 -- custom Map key deser
     * Merged https://github.com/FasterXML/jackson-core/pull/1391 -- fix for "sticky" number parsing
+* 2024-01-27 (mon)
+    * Merge Dependabot upgrades to Codecov plug-in versions
+    * Work on https://github.com/FasterXML/jackson-modules-java8/issues/339 -- Java 8 modules to JUnit5 conversion
