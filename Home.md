@@ -69,3 +69,4 @@ For earlier years you can find entries here:
     * Work on https://github.com/FasterXML/jackson-modules-java8/issues/339 -- Java 8 modules to JUnit5 conversion
 * 2025-01-28 (tue)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4932 -- Conversion of `MissingNode` throws
+    * Merged fix for https://github.com/FasterXML/jackson-modules-java8/issues/337 -- Period, bad offset for negative values
