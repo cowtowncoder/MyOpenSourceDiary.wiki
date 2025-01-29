@@ -15,25 +15,25 @@ For earlier years you can find entries here:
 
 ### January
 
-* 2024-01-02 (thu): Implemented https://github.com/FasterXML/jackson-core/issues/1378 -- `JsonParser.getText()` to `.getString()` (etc)
-* 2024-01-03 (fri): Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/541 -- `SmileParser.getValueAsString()`
-* 2024-01-04 (sat)
+* 2025-01-02 (thu): Implemented https://github.com/FasterXML/jackson-core/issues/1378 -- `JsonParser.getText()` to `.getString()` (etc)
+* 2025-01-03 (fri): Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/541 -- `SmileParser.getValueAsString()`
+* 2025-01-04 (sat)
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/542 -- fix for Avro Decimal type (de)serialization, schema generation
     * Merged https://github.com/FasterXML/jackson-databind/pull/4882 -- Remove "spliterator" methods recently added (turn out not useful without iterators)
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/544 -- Enabled Avro Logical Type support by default in 3.0.
     * Merged https://github.com/FasterXML/jackson-jaxrs-providers/pull/205 -- JAX-RS, pretty-printer configuration
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/31 -- CSV, trimming in Header row
-* 2024-01-05 (sun) Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/422 -- Avro Schema generation, Enums, invalid chars
-* 2024-01-06 (mon)
+* 2025-01-05 (sun) Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/422 -- Avro Schema generation, Enums, invalid chars
+* 2025-01-06 (mon)
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/539 -- Avro 1.11.4 upgrade
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4858 -- default for `DeserializationFeature.FAIL_ON_NULL_FOR_PRIMITIVES`
-* 2024-01-07 (tue): Implemented https://github.com/FasterXML/jackson-databind/issues/3522 -- Serialize `ByteArrayOutputStream` (3.0)
-* 2024-01-08 (wed)
+* 2025-01-07 (tue): Implemented https://github.com/FasterXML/jackson-databind/issues/3522 -- Serialize `ByteArrayOutputStream` (3.0)
+* 2025-01-08 (wed)
     * Follow-up on https://github.com/FasterXML/jackson-databind/issues/4858 -- missed actual default change to `FAIL_ON_NULL_FOR_PRIMITIVES`
     * Start https://github.com/FasterXML/jackson-core/pull/1381 -- `module-info.java` for jackson-core
     * Start on https://github.com/FasterXML/jackson-databind/issues/4891 -- `module-info` for jackson-databind
-* 2024-01-10 (fri): Completed https://github.com/FasterXML/jackson-core/pull/1381 -- `module-info.java` for `jackson-core`
-* 2024-01-11 (sat)
+* 2025-01-10 (fri): Completed https://github.com/FasterXML/jackson-core/pull/1381 -- `module-info.java` for `jackson-core`
+* 2025-01-11 (sat)
     * Merged a few test PRs by Joo-Hyuk
     * Fixed https://github.com/FasterXML/jackson-annotations/issues/272 -- jackson-annotations to JDK 17
     * Fixed https://github.com/FasterXML/jackson-annotations/issues/274 -- jackson-annotations use `module-info.java`
@@ -42,28 +42,30 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-core/pull/1386 -- jackson-core test-jar
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/527 -- TOML tests to JUnit5
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/528 -- YAML tests to JUnit5
-* 2024-01-12 (sun)
+* 2025-01-12 (sun)
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/526 -- Properties tests to JUnit5
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/525 -- CSV tests to JUnit5
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/551 -- Ion tests to JUnit5
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/552 -- Protobuf tests to JUnit5
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/549 -- Avro tests to JUnit5
-* 2024-01-13 (mon)
+* 2025-01-13 (mon)
     * Mark https://github.com/FasterXML/jackson-core/issues/1385 as fixed -- create separate `core-test-support` artifact for test code reuse
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/550 -- CBOR tests to JUnit5
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/553 -- Smile tests to JUnit5
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/556 -- "failing" to "tofix" tests
-* 2024-01-14 - 2024-01-23:
+* 2025-01-14 - 2024-01-23:
     * Worked on `JSTEP-11` (module-info.java) and merging `JSTEP-10` (JUnit5) PRs -- but forgot to update here
-* 2024-01-24 (fri): Fixed https://github.com/FasterXML/jackson-databind/issues/4896 -- Enum with `JsonProperty("")`
-* 2024-01-25 (sat)
+* 2025-01-24 (fri): Fixed https://github.com/FasterXML/jackson-databind/issues/4896 -- Enum with `JsonProperty("")`
+* 2025-01-25 (sat)
     * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/54 -- JUnit5 for datatypes-misc
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4908 -- `@JsonCreator` vs `@ConstructorProperties`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4922 -- `@JsonMerge` with custom Maps
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4878 -- NPE on `StdConvertingSerializer`, `Map`
-* 2024-01-26 (sun)
+* 2025-01-26 (sun)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4444 -- custom Map key deser
     * Merged https://github.com/FasterXML/jackson-core/pull/1391 -- fix for "sticky" number parsing
-* 2024-01-27 (mon)
+* 2025-01-27 (mon)
     * Merge Dependabot upgrades to Codecov plug-in versions
     * Work on https://github.com/FasterXML/jackson-modules-java8/issues/339 -- Java 8 modules to JUnit5 conversion
+* 2025-01-28 (tue)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/4932 -- Conversion of `MissingNode` throws
