@@ -70,3 +70,5 @@ For earlier years you can find entries here:
 * 2025-01-28 (tue)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4932 -- Conversion of `MissingNode` throws
     * Merged fix for https://github.com/FasterXML/jackson-modules-java8/issues/337 -- Period, bad offset for negative values
+* 2025-01-29 (wed)
+    * FINALLY merged https://github.com/FasterXML/jackson-databind/pull/4902/ -- `DeserializationFeature.FAIL_ON_TRAILING_TOKENS` enabled in 3.0
