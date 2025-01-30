@@ -72,3 +72,4 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-modules-java8/issues/337 -- Period, bad offset for negative values
 * 2025-01-29 (wed)
     * FINALLY merged https://github.com/FasterXML/jackson-databind/pull/4902/ -- `DeserializationFeature.FAIL_ON_TRAILING_TOKENS` enabled in 3.0
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4942 -- revert use of shared "jackson-core" test-jar due to problems
