@@ -75,3 +75,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4942 -- revert use of shared "jackson-core" test-jar due to problems
 * 2025-01-30 (thu)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4934 -- `null` handling for `DeserializationContext.readXxx()` calls
+    * Wrote https://github.com/FasterXML/jackson-future-ideas/discussions/80 -- "Path to Jackson 3.0.0-rc1"
