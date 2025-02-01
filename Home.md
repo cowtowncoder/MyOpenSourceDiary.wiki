@@ -76,3 +76,5 @@ For earlier years you can find entries here:
 * 2025-01-30 (thu)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4934 -- `null` handling for `DeserializationContext.readXxx()` calls
     * Wrote https://github.com/FasterXML/jackson-future-ideas/discussions/80 -- "Path to Jackson 3.0.0-rc1"
+* 2025-01-31 (fri)
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/561 -- extra `END_OBJECT` for Protobuf (found via "fail on trailing tokens" default change)
