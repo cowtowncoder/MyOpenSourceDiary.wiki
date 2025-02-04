@@ -86,3 +86,4 @@ For earlier years you can find entries here:
 * 2025-02-02 (sun) Completed https://github.com/FasterXML/jackson-jr/issues/184 -- JUnit5 for jackson-jr
 * 2025-02-03 (mon)
     * Merged https://github.com/FasterXML/jackson-jr/pull/187 -- jackson-jr 3.0 to use `module-info.java` directly
+    * Merged https://github.com/FasterXML/jackson-modules-base/pull/282 -- Fix incorrect SPI wrt Services
