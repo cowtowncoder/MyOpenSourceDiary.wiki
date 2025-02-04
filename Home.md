@@ -87,3 +87,4 @@ For earlier years you can find entries here:
 * 2025-02-03 (mon)
     * Merged https://github.com/FasterXML/jackson-jr/pull/187 -- jackson-jr 3.0 to use `module-info.java` directly
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/282 -- Fix incorrect SPI wrt Services
+    * Fixed https://github.com/FasterXML/jackson-modules-base/issues/284 -- Remove shading of Afterburner from 3.0
