@@ -80,3 +80,8 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/561 -- extra `END_OBJECT` for Protobuf (found via "fail on trailing tokens" default change)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4944 -- Disable `WRITE_DURATIONS_AS_TIMESTAMPS` by default
     * Fixed https://github.com/FasterXML/jackson-core/issues/1394 -- bad error for unmatch end Array or end Object
+
+### February
+
+* 2025-02-03 (mon)
+    * Merged https://github.com/FasterXML/jackson-jr/pull/187 -- jackson-jr 3.0 to use `module-info.java` directly
