@@ -88,3 +88,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-jr/pull/187 -- jackson-jr 3.0 to use `module-info.java` directly
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/282 -- Fix incorrect SPI wrt Services
     * Fixed https://github.com/FasterXML/jackson-modules-base/issues/284 -- Remove shading of Afterburner from 3.0
+* 2025-02-04 (tue)
+    * Merged https://github.com/FasterXML/woodstox/pull/221 -- Woodstox name char perf optimization
