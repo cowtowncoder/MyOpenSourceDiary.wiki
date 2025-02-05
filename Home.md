@@ -91,3 +91,4 @@ For earlier years you can find entries here:
 * 2025-02-04 (tue)
     * Merged https://github.com/FasterXML/woodstox/pull/221 -- Woodstox name char perf optimization
     * Merged https://github.com/FasterXML/jackson-core/pull/1400 -- Continuation of Number state problems pre-2.19
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4845 -- Change `SerializationFeature.WRITE_DATES_AS_TIMESTAMPS` default to `false` in 3.0
