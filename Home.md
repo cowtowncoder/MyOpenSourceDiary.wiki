@@ -90,3 +90,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-modules-base/issues/284 -- Remove shading of Afterburner from 3.0
 * 2025-02-04 (tue)
     * Merged https://github.com/FasterXML/woodstox/pull/221 -- Woodstox name char perf optimization
+    * Merged https://github.com/FasterXML/jackson-core/pull/1400 -- Continuation of Number state problems pre-2.19
