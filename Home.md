@@ -96,3 +96,4 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1398 -- UTF-8 Surrogates, custom char escaping
     * Fixed https://github.com/FasterXML/jackson-modules-java8/issues/355 -- Java 8 date/time: Year serialization as number
     * Fixed test failures of https://github.com/FasterXML/jackson-modules-java8/ for `master` (3.0) after defaults changes
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- Smile `float` encoding MSBs
