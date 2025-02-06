@@ -94,3 +94,5 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4845 -- Change `SerializationFeature.WRITE_DATES_AS_TIMESTAMPS` default to `false` in 3.0
 * 2025-02-05 (wed)
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1398 -- UTF-8 Surrogates, custom char escaping
+    * Fixed https://github.com/FasterXML/jackson-modules-java8/issues/355 -- Java 8 date/time: Year serialization as number
+    * Fixed test failures of https://github.com/FasterXML/jackson-modules-java8/ for `master` (3.0) after defaults changes
