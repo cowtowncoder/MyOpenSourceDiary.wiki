@@ -101,3 +101,5 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-modules-java8/issues/342: Lenient deserialization of `LocalDate`, `LocalDateTime` is not time-zone aware
     * Fixed https://github.com/FasterXML/jackson-core/issues/1401 -- Rename `TreeNode.isContainerNode()` as `isContainer()` (3.0)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4956 -- Rename `JsonNode.isContainerNode()`
+* 2025-02-07 (fri)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4953 -- add `ObjectMapper.clearCaches()`
