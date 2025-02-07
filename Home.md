@@ -99,3 +99,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/300 -- Smile `float` encoding MSBs
 * 2025-02-06 (thu)
     * Merged fix for https://github.com/FasterXML/jackson-modules-java8/issues/342: Lenient deserialization of `LocalDate`, `LocalDateTime` is not time-zone aware
+    * Fixed https://github.com/FasterXML/jackson-core/issues/1401 -- Rename `TreeNode.isContainerNode()` as `isContainer()` (3.0)
