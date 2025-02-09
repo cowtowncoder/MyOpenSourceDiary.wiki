@@ -104,3 +104,4 @@ For earlier years you can find entries here:
 * 2025-02-07 (fri): Merged fix for https://github.com/FasterXML/jackson-databind/issues/4953 -- add `ObjectMapper.clearCaches()`
 * 2025-02-08 (sat)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4959 -- fix deser for `ThreadGroup`
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/4963 -- `Map.Entry` as POJO serialization (JDK types) on JDK 17
