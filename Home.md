@@ -105,3 +105,4 @@ For earlier years you can find entries here:
 * 2025-02-08 (sat)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4959 -- fix deser for `ThreadGroup`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4963 -- `Map.Entry` as POJO serialization (JDK types) on JDK 17
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4388 -- Allow using `@JsonPropertyOrder` with "any" (`@JsonAnyGetter`)  properties
