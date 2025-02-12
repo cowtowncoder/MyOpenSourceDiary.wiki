@@ -109,5 +109,6 @@ For earlier years you can find entries here:
 * 2025-02-09 (sun)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4965 -- move now-passing tests from "tofix"
     * Fix https://github.com/FasterXML/jackson-databind/issues/4961 -- `@JsonAnyGetter` and `JsonFormat.Shape.ARRAY` for POJOs
-* 2025-02-10 (mon)
-    * Fixed https://github.com/FasterXML/jackson-databind/issues/4955 -- Add remove-methods for `ArrayNode`, `ObjectNode`
+* 2025-02-10 (mon) Fixed https://github.com/FasterXML/jackson-databind/issues/4955 -- Add remove-methods for `ArrayNode`, `ObjectNode`
+* 2025-02-11 (tue)
+    * Fixed issues with https://github.com/FasterXML/jackson-dataformats-binary/pull/565 -- CBOR/Smile test for numbers
