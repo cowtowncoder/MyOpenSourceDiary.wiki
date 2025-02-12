@@ -112,3 +112,4 @@ For earlier years you can find entries here:
 * 2025-02-10 (mon) Fixed https://github.com/FasterXML/jackson-databind/issues/4955 -- Add remove-methods for `ArrayNode`, `ObjectNode`
 * 2025-02-11 (tue)
     * Fixed issues with https://github.com/FasterXML/jackson-dataformats-binary/pull/565 -- CBOR/Smile test for numbers
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/388 -- Avro, Enum default value for Schema
