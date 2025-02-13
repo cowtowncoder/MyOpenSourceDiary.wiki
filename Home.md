@@ -113,3 +113,6 @@ For earlier years you can find entries here:
 * 2025-02-11 (tue)
     * Fixed issues with https://github.com/FasterXML/jackson-dataformats-binary/pull/565 -- CBOR/Smile test for numbers
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/388 -- Avro, Enum default value for Schema
+* 2025-02-13 (thu)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4972 -- fix JaCoCo for JDK 17
+    * Merged https://github.com/FasterXML/jackson-databind/pull/4973 -- remove deprecated, unused `UntypedObjectDeserializer.Vanilla`
