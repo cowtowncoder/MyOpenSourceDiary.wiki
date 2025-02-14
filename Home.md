@@ -116,3 +116,5 @@ For earlier years you can find entries here:
 * 2025-02-13 (thu)
     * Merged https://github.com/FasterXML/jackson-databind/pull/4972 -- fix JaCoCo for JDK 17
     * Merged https://github.com/FasterXML/jackson-databind/pull/4973 -- remove deprecated, unused `UntypedObjectDeserializer.Vanilla`
+* 2025-02-14 (fri)
+    * Merged fix fox https://github.com/FasterXML/jackson-databind/issues/4771 -- `QName` (de)serialization as Object
