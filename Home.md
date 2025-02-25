@@ -119,3 +119,4 @@ For earlier years you can find entries here:
 * 2025-02-14 (fri) Merged fix fox https://github.com/FasterXML/jackson-databind/issues/4771 -- `QName` (de)serialization as Object
 * 2025-02-24:
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/537 -- SnakeYAML 2.4
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4920 -- Abstract types' Creator properties skipped
