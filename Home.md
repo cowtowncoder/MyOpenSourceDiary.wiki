@@ -117,6 +117,8 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/4972 -- fix JaCoCo for JDK 17
     * Merged https://github.com/FasterXML/jackson-databind/pull/4973 -- remove deprecated, unused `UntypedObjectDeserializer.Vanilla`
 * 2025-02-14 (fri) Merged fix fox https://github.com/FasterXML/jackson-databind/issues/4771 -- `QName` (de)serialization as Object
-* 2025-02-24:
+* 2025-02-24 (mon):
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/537 -- SnakeYAML 2.4
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4920 -- Abstract types' Creator properties skipped
+* 2025-02-26 (wed):
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/4992 -- Rename `JsonNodeFactory.textNode()` as `.stringNode()`
