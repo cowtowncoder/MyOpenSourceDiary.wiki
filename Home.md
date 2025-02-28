@@ -133,3 +133,12 @@ For earlier years you can find entries here:
         * https://github.com/FasterXML/jackson-dataformats-binary/pull/566
         * https://github.com/FasterXML/jackson-dataformats-text/pull/547
         * https://github.com/FasterXML/jackson-dataformat-xml/pull/722
+        * https://github.com/FasterXML/jackson-modules-java8/pull/361
+        * https://github.com/FasterXML/jackson-module-jsonSchema/pull/164
+        * https://github.com/FasterXML/jackson-datatypes-collections/pull/181
+        * https://github.com/FasterXML/jackson-datatypes-misc/pull/55
+        * https://github.com/FasterXML/jackson-datatype-joda/pull/158
+        * https://github.com/FasterXML/jackson-datatype-hibernate/pull/182
+        * https://github.com/FasterXML/jackson-module-kotlin/pull/918
+        * https://github.com/FasterXML/jackson-jaxrs-providers/pull/211
+        * https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/48
