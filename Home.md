@@ -120,5 +120,7 @@ For earlier years you can find entries here:
 * 2025-02-24 (mon):
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/537 -- SnakeYAML 2.4
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4920 -- Abstract types' Creator properties skipped
-* 2025-02-26 (wed):
-    * Fixed https://github.com/FasterXML/jackson-databind/issues/4992 -- Rename `JsonNodeFactory.textNode()` as `.stringNode()`
+* 2025-02-26 (wed): Fixed https://github.com/FasterXML/jackson-databind/issues/4992 -- Rename `JsonNodeFactory.textNode()` as `.stringNode()`
+* 2025-02-28 (fri):
+    * Merged fix for https://github.com/FasterXML/jackson-datatype-hibernate/issues/180 -- Hibernate JUnit5 upgrade
+    * Merged https://github.com/FasterXML/jackson-datatype-hibernate/pull/179 -- Update Hibernate deps to later/-st (fix tests)
