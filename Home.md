@@ -130,3 +130,6 @@ For earlier years you can find entries here:
         * https://github.com/FasterXML/jackson-databind/pull/4998
         * https://github.com/FasterXML/jackson-jr/pull/190
         * https://github.com/FasterXML/jackson-modules-base/pull/287
+        * https://github.com/FasterXML/jackson-dataformats-binary/pull/566
+        * https://github.com/FasterXML/jackson-dataformats-text/pull/547
+        * https://github.com/FasterXML/jackson-dataformat-xml/pull/722
