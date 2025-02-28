@@ -127,3 +127,6 @@ For earlier years you can find entries here:
     * GMM update PRs:
         * https://github.com/FasterXML/jackson-annotations/pull/281
         * https://github.com/FasterXML/jackson-core/pull/1407/
+        * https://github.com/FasterXML/jackson-databind/pull/4998
+        * https://github.com/FasterXML/jackson-jr/pull/190
+        * https://github.com/FasterXML/jackson-modules-base/pull/287
