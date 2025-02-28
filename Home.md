@@ -124,3 +124,6 @@ For earlier years you can find entries here:
 * 2025-02-28 (fri):
     * Merged fix for https://github.com/FasterXML/jackson-datatype-hibernate/issues/180 -- Hibernate JUnit5 upgrade
     * Merged https://github.com/FasterXML/jackson-datatype-hibernate/pull/179 -- Update Hibernate deps to later/-st (fix tests)
+    * GMM update PRs:
+        * https://github.com/FasterXML/jackson-annotations/pull/281
+        * https://github.com/FasterXML/jackson-core/pull/1407/
