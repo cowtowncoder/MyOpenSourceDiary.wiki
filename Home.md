@@ -142,3 +142,8 @@ For earlier years you can find entries here:
         * https://github.com/FasterXML/jackson-module-kotlin/pull/918
         * https://github.com/FasterXML/jackson-jaxrs-providers/pull/211
         * https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/48
+
+### March
+
+* 2025-03-03 (mon):
+    * Completed https://github.com/FasterXML/jackson-databind/issues/4958 -- `JsonNode.intValue()` etc
