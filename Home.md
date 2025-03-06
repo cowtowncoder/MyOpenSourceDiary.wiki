@@ -149,4 +149,8 @@ For earlier years you can find entries here:
 * 2025-03-04 (tue)
     * Merged https://github.com/FasterXML/jackson-modules-java8/pull/362 -- `InstantDeserializer`, pre-1970 times
 * 2025-03-05 (wed)
-    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/726 -- Change XML write config defaults for `XmlWriteFeature.UNWRAP_ROOT_OBJECT_NODE`
+    * XML defaults changes:
+        * https://github.com/FasterXML/jackson-dataformat-xml/pull/726 -- Change XML write config defaults for `XmlWriteFeature.UNWRAP_ROOT_OBJECT_NODE`
+        * https://github.com/FasterXML/jackson-dataformat-xml/issues/727 -- Change XmlWriteFeature.WRITE_NULLS_AS_XSI_NIL default to true
+        * https://github.com/FasterXML/jackson-dataformat-xml/issues/728 -- Change XmlWriteFeature.AUTO_DETECT_XSI_TYPE default to true
+        * https://github.com/FasterXML/jackson-dataformat-xml/issues/729 -- Change XmlWriteFeature.WRITE_XML_SCHEMA_CONFORMING_FLOATS default to true
