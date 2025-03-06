@@ -155,3 +155,5 @@ For earlier years you can find entries here:
         * https://github.com/FasterXML/jackson-dataformat-xml/issues/728 -- Change XmlWriteFeature.AUTO_DETECT_XSI_TYPE default to true
         * https://github.com/FasterXML/jackson-dataformat-xml/issues/729 -- Change XmlWriteFeature.WRITE_XML_SCHEMA_CONFORMING_FLOATS default to true
     * Merged https://github.com/FasterXML/jackson-core/pull/1411 -- `JsonFactory.builderWithJackson2Defaults()`
+* 2025-03-06 (thu)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5004 -- `JsonMapper.builder()` with Jackson 2.x defaults
