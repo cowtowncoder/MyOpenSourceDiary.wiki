@@ -148,3 +148,5 @@ For earlier years you can find entries here:
 * 2025-03-03 (mon): Completed https://github.com/FasterXML/jackson-databind/issues/4958 -- `JsonNode.intValue()` etc
 * 2025-03-04 (tue)
     * Merged https://github.com/FasterXML/jackson-modules-java8/pull/362 -- `InstantDeserializer`, pre-1970 times
+* 2025-03-05 (wed)
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/726 -- Change XML write config defaults for `XmlWriteFeature.UNWRAP_ROOT_OBJECT_NODE`
