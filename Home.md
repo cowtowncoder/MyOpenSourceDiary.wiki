@@ -158,3 +158,4 @@ For earlier years you can find entries here:
 * 2025-03-06 (thu)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5004 -- `JsonMapper.builder()` with Jackson 2.x defaults
     * Merged fix for https://github.com/FasterXML/jackson-dataformat-xml/issues/732 -- Change `XmlReadFeature.AUTO_DETECT_XSI_TYPE` default to `true`
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/731 -- https://github.com/FasterXML/jackson-dataformat-xml/pull/731
