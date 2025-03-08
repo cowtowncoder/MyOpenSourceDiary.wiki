@@ -162,3 +162,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/5007 -- Add/Change `JsonNode.stringValue()`
 * 2025-03-07 (fri)
     * Jackson `3.0.0-rc1` released !!!
+    * Merged fix for https://github.com/FasterXML/jackson-modules-base/issues/285 -- BlackBird, Groovy script
