@@ -160,3 +160,5 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-dataformat-xml/issues/732 -- Change `XmlReadFeature.AUTO_DETECT_XSI_TYPE` default to `true`
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/731 -- https://github.com/FasterXML/jackson-dataformat-xml/pull/731
     * Merged https://github.com/FasterXML/jackson-databind/pull/5007 -- Add/Change `JsonNode.stringValue()`
+* 2025-03-07 (fri)
+    * Jackson `3.0.0-rc1` released !!!
