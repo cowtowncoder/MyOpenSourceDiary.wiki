@@ -163,5 +163,6 @@ For earlier years you can find entries here:
 * 2025-03-07 (fri)
     * Jackson `3.0.0-rc1` released !!!
     * Merged fix for https://github.com/FasterXML/jackson-modules-base/issues/285 -- BlackBird, Groovy script
-* 2025-03-08 (sat)
-    * Merged https://github.com/FasterXML/jackson-modules-base/pull/292 -- fix to BlackBird, Groovy script test
+* 2025-03-08 (sat) Merged https://github.com/FasterXML/jackson-modules-base/pull/292 -- fix to BlackBird, Groovy script test
+* 2025-03-11 (tue)
+    * Merged https://github.com/FasterXML/jackson-modules-base/pull/291 -- Paranamer 2.8.3
