@@ -167,3 +167,5 @@ For earlier years you can find entries here:
 * 2025-03-11 (tue)
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/291 -- Paranamer 2.8.3
     * Merged https://github.com/FasterXML/jackson-annotations/pull/285 -- Added `@JsonProperty.isRequired`
+* 2025-03-12 (wed)
+    * Fix https://github.com/FasterXML/jackson-databind/issues/4650 -- Primitive array deser from String value
