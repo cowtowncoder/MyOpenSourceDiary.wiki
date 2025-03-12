@@ -166,3 +166,4 @@ For earlier years you can find entries here:
 * 2025-03-08 (sat) Merged https://github.com/FasterXML/jackson-modules-base/pull/292 -- fix to BlackBird, Groovy script test
 * 2025-03-11 (tue)
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/291 -- Paranamer 2.8.3
+    * Merged https://github.com/FasterXML/jackson-annotations/pull/285 -- Added `@JsonProperty.isRequired`
