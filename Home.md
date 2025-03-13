@@ -169,3 +169,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-annotations/pull/285 -- Added `@JsonProperty.isRequired`
 * 2025-03-12 (wed)
     * Fix https://github.com/FasterXML/jackson-databind/issues/4650 -- Primitive array deser from String value
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4915 -- Access Attributes from `Converter`
