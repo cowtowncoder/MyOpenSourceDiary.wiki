@@ -172,3 +172,4 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4915 -- Access Attributes from `Converter`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5006 -- `MapperFeature` to allow `java.util.Optional` ser/deser without module
 * 2025-03-13 (thu) Merged https://github.com/FasterXML/jackson-databind/pull/4979 -- Default enum for `@JsonCreator`
+* 2025-03-14 (fri) Merged https://github.com/FasterXML/jackson-databind/pull/4948 -- Allow `null`s from `@JsonCreator`
