@@ -178,3 +178,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-bom/pull/90 -- Fix for Woodstox version dep via bom.
 * 2025-03-18 (tue)
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/741 -- Remove Woodstox version from XML module (now via bom)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1413 -- tests for Async parser location (failing)
