@@ -183,6 +183,6 @@ For earlier years you can find entries here:
     * Work on https://github.com/FasterXML/jackson-integration-tests -- trying to make `main` work, almost succeeding (fixing 2.19 too)
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/570 -- Incorrect long overflow for Ion
     * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/48 -- Two new "misc datatype" Modules -- `javax-money` and `moneta`
-* 2025-03-21 (fri)
-    * https://github.com/FasterXML/jackson-databind/pull/5042 -- Improve `JsonNode.asBoolean()`, `JsonNode.asString()`
-
+* 2025-03-21 (fri) https://github.com/FasterXML/jackson-databind/pull/5042 -- Improve `JsonNode.asBoolean()`, `JsonNode.asString()`
+* 2025-03-25 (tue)
+    * Finally complete https://github.com/FasterXML/jackson-databind/issues/5003 -- Extend, improve set of `JsonNode.asXxx()` methods for number types
