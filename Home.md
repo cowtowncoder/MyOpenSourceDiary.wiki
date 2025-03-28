@@ -187,3 +187,4 @@ For earlier years you can find entries here:
 * 2025-03-25 (tue) Finally completed https://github.com/FasterXML/jackson-databind/issues/5003 -- Extend, improve set of `JsonNode.asXxx()` methods for number types
 * 2025-03-27 (thu)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5052 -- Minor bug in first-char-based name validator
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/2882 -- Tighter naming rules for getters/setters
