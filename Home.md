@@ -188,3 +188,6 @@ For earlier years you can find entries here:
 * 2025-03-27 (thu)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5052 -- Minor bug in first-char-based name validator
     * Fixed https://github.com/FasterXML/jackson-databind/issues/2882 -- Tighter naming rules for getters/setters
+* 2025-03-28 (fri): 3.0.0-rc2 Release!
+* 2025-03-29 (sat)
+    * Merged fix for https://github.com/FasterXML/jackson-datatype-joda/issues/160 -- Joda `Days` serialization
