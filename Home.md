@@ -191,3 +191,4 @@ For earlier years you can find entries here:
 * 2025-03-28 (fri): 3.0.0-rc2 Release!
 * 2025-03-29 (sat)
     * Merged fix for https://github.com/FasterXML/jackson-datatype-joda/issues/160 -- Joda `Days` serialization
+    * Merged fix for https://github.com/FasterXML/jackson-modules-java8/issues/364 -- `Month` deser from "12" failing
