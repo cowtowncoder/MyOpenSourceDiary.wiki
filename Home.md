@@ -192,6 +192,9 @@ For earlier years you can find entries here:
 * 2025-03-29 (sat)
     * Merged fix for https://github.com/FasterXML/jackson-datatype-joda/issues/160 -- Joda `Days` serialization
     * Merged fix for https://github.com/FasterXML/jackson-modules-java8/issues/364 -- `Month` deser from "12" failing
+* 2025-03-30 (sun)
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/633 -- Allow skipping `RS` CTRL-CHAR to support JSON Text Sequences
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/554 -- CsvSchema immutability
     * Merged https://github.com/FasterXML/jackson-databind/pull/5027 -- Allow limiting sub-classes wrt type ids
+* 2025-03-31 (mon)
+    * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/164 -- Yet more Day/Week/etc Serializers
