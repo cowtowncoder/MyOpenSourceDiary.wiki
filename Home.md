@@ -193,4 +193,4 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-datatype-joda/issues/160 -- Joda `Days` serialization
     * Merged fix for https://github.com/FasterXML/jackson-modules-java8/issues/364 -- `Month` deser from "12" failing
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/633 -- Allow skipping `RS` CTRL-CHAR to support JSON Text Sequences
-
+    * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/554 -- CsvSchema immutability
