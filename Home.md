@@ -198,3 +198,8 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/5027 -- Allow limiting sub-classes wrt type ids
 * 2025-03-31 (mon)
     * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/164 -- Yet more Day/Week/etc Serializers
+
+### April
+
+* 2025-04-01 (tue)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4801 -- `JsonNodeFeature.USE_BIG_DECIMAL_FOR_FLOATS`
