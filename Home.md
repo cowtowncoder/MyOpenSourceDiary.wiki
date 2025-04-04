@@ -201,5 +201,6 @@ For earlier years you can find entries here:
 
 ### April
 
-* 2025-04-01 (tue)
-    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4801 -- `JsonNodeFeature.USE_BIG_DECIMAL_FOR_FLOATS`
+* 2025-04-01 (tue): Merged fix for https://github.com/FasterXML/jackson-databind/issues/4801 -- `JsonNodeFeature.USE_BIG_DECIMAL_FOR_FLOATS`
+* 2025-04-04 (fri)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5032 -- move JSR-310 (Java Time) module into `jackson-databind`
