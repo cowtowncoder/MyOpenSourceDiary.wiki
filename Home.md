@@ -203,5 +203,6 @@ For earlier years you can find entries here:
 
 * 2025-04-01 (tue): Merged fix for https://github.com/FasterXML/jackson-databind/issues/4801 -- `JsonNodeFeature.USE_BIG_DECIMAL_FOR_FLOATS`
 * 2025-04-04 (fri): Merged https://github.com/FasterXML/jackson-databind/pull/5032 -- move JSR-310 (Java Time) module into `jackson-databind`
-* 2025-04-05 (sat)
-    * Merged https://github.com/FasterXML/jackson-databind/pull/5069 -- copy-constructor for `MappingIterator`
+* 2025-04-05 (sat): Merged https://github.com/FasterXML/jackson-databind/pull/5069 -- copy-constructor for `MappingIterator`
+* 2025-05-05 (sun):
+    * Merged https://github.com/FasterXML/jackson-module-kotlin/pull/938 -- Fix Kotlin module 3.0 wrt Java Time module
