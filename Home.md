@@ -206,3 +206,4 @@ For earlier years you can find entries here:
 * 2025-04-05 (sat): Merged https://github.com/FasterXML/jackson-databind/pull/5069 -- copy-constructor for `MappingIterator`
 * 2025-05-05 (sun):
     * Merged https://github.com/FasterXML/jackson-module-kotlin/pull/938 -- Fix Kotlin module 3.0 wrt Java Time module
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5049 -- Records, `@JsonCreator`, property rename
