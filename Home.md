@@ -208,4 +208,6 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-module-kotlin/pull/938 -- Fix Kotlin module 3.0 wrt Java Time module
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5049 -- Records, `@JsonCreator`, property rename
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/568 -- CBOR ASCII Decoding perf improvement
-    * Merged https://github.com/FasterXML/jackson-databind/pull/5046 -- use `MethodHandle`s instead of Reflection API
+    * (REVERTED) Merged https://github.com/FasterXML/jackson-databind/pull/5046 -- use `MethodHandle`s instead of Reflection API
+* 2025-05-06 (mon)
+    * Reverted ^^^ https://github.com/FasterXML/jackson-databind/pull/5046 -- use `MethodHandle`s instead of Reflection
