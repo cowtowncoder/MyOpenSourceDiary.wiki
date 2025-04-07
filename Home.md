@@ -212,3 +212,4 @@ For earlier years you can find entries here:
 * 2025-05-06 (mon)
     * Reverted ^^^ https://github.com/FasterXML/jackson-databind/pull/5046 -- use `MethodHandle`s instead of Reflection
     * Merged https://github.com/FasterXML/oss-parent/pull/196/ -- jacoco-plugin version update
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5063 -- `SimpleModule` with "unknown version"
