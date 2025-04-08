@@ -214,3 +214,6 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/oss-parent/pull/196/ -- jacoco-plugin version update
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5063 -- `SimpleModule` with "unknown version"
     * Merged https://github.com/FasterXML/jackson-core/pull/1417 -- fix for infinite loop with Async parser
+    * Jackson 2.19.0-rc2 released! (rc1 release failed due to fat fingering, not noticing error)
+* 2025-05-06 (tue)
+    * Completed "master"->"3.x" part of https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-12
