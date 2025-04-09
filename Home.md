@@ -218,3 +218,5 @@ For earlier years you can find entries here:
 * 2025-05-06 (tue)
     * Completed "master"->"3.x" part of https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-12
     * Fix https://github.com/FasterXML/jackson-databind/issues/5065 -- defaults for "One-based Month [de]serializer"
+* 2025-05-07 (wed)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/3343 -- make `BeanPropertyWriter.get()` non-final
