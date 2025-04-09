@@ -217,3 +217,4 @@ For earlier years you can find entries here:
     * Jackson 2.19.0-rc2 released! (rc1 release failed due to fat fingering, not noticing error)
 * 2025-05-06 (tue)
     * Completed "master"->"3.x" part of https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-12
+    * Fix https://github.com/FasterXML/jackson-databind/issues/5065 -- defaults for "One-based Month [de]serializer"
