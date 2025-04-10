@@ -223,3 +223,5 @@ For earlier years you can find entries here:
     * Resolved https://github.com/FasterXML/jackson-databind/issues/2135 -- `@JsonCreator` usage question
     * Resolved https://github.com/FasterXML/jackson-databind/issues/3210 -- another `@JsonCreator` usage question
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5066 -- `SerializationFeature`, date/time, to `DateTimeFeature`
+* 2025-05-08 (thu)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5067 -- `DeserializationFeature`, date/time, to `DateTimeFeature`
