@@ -221,3 +221,4 @@ For earlier years you can find entries here:
 * 2025-05-07 (wed)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3343 -- make `BeanPropertyWriter.get()` non-final
     * Resolved https://github.com/FasterXML/jackson-databind/issues/2135 -- `@JsonCreator` usage question
+    * Resolved https://github.com/FasterXML/jackson-databind/issues/3210 -- another `@JsonCreator` usage question
