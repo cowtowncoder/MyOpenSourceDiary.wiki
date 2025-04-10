@@ -222,3 +222,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3343 -- make `BeanPropertyWriter.get()` non-final
     * Resolved https://github.com/FasterXML/jackson-databind/issues/2135 -- `@JsonCreator` usage question
     * Resolved https://github.com/FasterXML/jackson-databind/issues/3210 -- another `@JsonCreator` usage question
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5066 -- `SerializationFeature`, date/time, to `DateTimeFeature`
