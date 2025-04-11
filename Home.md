@@ -229,3 +229,5 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4628 -- Record, `@JsonCreator`, `@JsonIgnore`
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4603 -- No unwrapping of root cause
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5080 -- SerializationFeature to EnumFeature
+* 2025-05-09 (fri)
+    * Merged https://github.com/FasterXML/jackson-modules-base/pull/295 -- Minor clean up for Afterburner in 3.0
