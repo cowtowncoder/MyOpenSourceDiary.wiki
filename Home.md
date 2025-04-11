@@ -227,3 +227,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5067 -- `DeserializationFeature`, date/time, to `DateTimeFeature`
     * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/57 -- Use `module-info` for `jackson-datatype-javax-money`
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4628 -- Record, `@JsonCreator`, `@JsonIgnore`
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4603 -- No unwrapping of root cause
