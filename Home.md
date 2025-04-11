@@ -231,3 +231,4 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5080 -- SerializationFeature to EnumFeature
 * 2025-05-09 (fri)
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/295 -- Minor clean up for Afterburner in 3.0
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5088 -- DeserializationFeature to EnumFeature
