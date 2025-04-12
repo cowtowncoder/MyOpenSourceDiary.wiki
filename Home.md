@@ -233,3 +233,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/295 -- Minor clean up for Afterburner in 3.0
     * Merged https://github.com/FasterXML/jackson-databind/pull/5088 -- DeserializationFeature to EnumFeature
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/571 -- IonValue, nulls
+    * Completed https://github.com/FasterXML/jackson-module-kotlin/pull/888 -- Kotlin module to use `module-info.java` (JPMS)
