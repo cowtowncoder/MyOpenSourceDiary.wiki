@@ -234,3 +234,7 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/5088 -- DeserializationFeature to EnumFeature
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/571 -- IonValue, nulls
     * Completed https://github.com/FasterXML/jackson-module-kotlin/pull/888 -- Kotlin module to use `module-info.java` (JPMS)
+* 2025-05-13 (sun): Released 3.0.0-rc3!
+* 2025-05-14 (mon):
+    * Completed https://github.com/FasterXML/jackson-databind/issues/5093 -- Lazy `BeanDescription` access for serializers
+
