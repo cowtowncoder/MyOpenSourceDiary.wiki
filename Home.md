@@ -204,37 +204,38 @@ For earlier years you can find entries here:
 * 2025-04-01 (tue): Merged fix for https://github.com/FasterXML/jackson-databind/issues/4801 -- `JsonNodeFeature.USE_BIG_DECIMAL_FOR_FLOATS`
 * 2025-04-04 (fri): Merged https://github.com/FasterXML/jackson-databind/pull/5032 -- move JSR-310 (Java Time) module into `jackson-databind`
 * 2025-04-05 (sat): Merged https://github.com/FasterXML/jackson-databind/pull/5069 -- copy-constructor for `MappingIterator`
-* 2025-05-05 (sun):
+* 2025-04-05 (sun):
     * Merged https://github.com/FasterXML/jackson-module-kotlin/pull/938 -- Fix Kotlin module 3.0 wrt Java Time module
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5049 -- Records, `@JsonCreator`, property rename
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/568 -- CBOR ASCII Decoding perf improvement
     * (REVERTED) Merged https://github.com/FasterXML/jackson-databind/pull/5046 -- use `MethodHandle`s instead of Reflection API
-* 2025-05-06 (mon)
+* 2025-04-06 (mon)
     * Reverted ^^^ https://github.com/FasterXML/jackson-databind/pull/5046 -- use `MethodHandle`s instead of Reflection
     * Merged https://github.com/FasterXML/oss-parent/pull/196/ -- jacoco-plugin version update
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5063 -- `SimpleModule` with "unknown version"
     * Merged https://github.com/FasterXML/jackson-core/pull/1417 -- fix for infinite loop with Async parser
     * Jackson 2.19.0-rc2 released! (rc1 release failed due to fat fingering, not noticing error)
-* 2025-05-06 (tue)
+* 2025-04-06 (tue)
     * Completed "master"->"3.x" part of https://github.com/FasterXML/jackson-future-ideas/wiki/JSTEP-12
     * Fix https://github.com/FasterXML/jackson-databind/issues/5065 -- defaults for "One-based Month [de]serializer"
-* 2025-05-07 (wed)
+* 2025-04-07 (wed)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3343 -- make `BeanPropertyWriter.get()` non-final
     * Resolved https://github.com/FasterXML/jackson-databind/issues/2135 -- `@JsonCreator` usage question
     * Resolved https://github.com/FasterXML/jackson-databind/issues/3210 -- another `@JsonCreator` usage question
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5066 -- `SerializationFeature`, date/time, to `DateTimeFeature`
-* 2025-05-08 (thu)
+* 2025-04-08 (thu)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5067 -- `DeserializationFeature`, date/time, to `DateTimeFeature`
     * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/57 -- Use `module-info` for `jackson-datatype-javax-money`
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4628 -- Record, `@JsonCreator`, `@JsonIgnore`
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4603 -- No unwrapping of root cause
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5080 -- SerializationFeature to EnumFeature
-* 2025-05-09 (fri)
+* 2025-04-09 (fri)
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/295 -- Minor clean up for Afterburner in 3.0
     * Merged https://github.com/FasterXML/jackson-databind/pull/5088 -- DeserializationFeature to EnumFeature
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/571 -- IonValue, nulls
     * Completed https://github.com/FasterXML/jackson-module-kotlin/pull/888 -- Kotlin module to use `module-info.java` (JPMS)
-* 2025-05-13 (sun): Released 3.0.0-rc3!
-* 2025-05-14 (mon):
-    * Completed https://github.com/FasterXML/jackson-databind/issues/5093 -- Lazy `BeanDescription` access for serializers
-
+* 2025-04-13 (sun): Released 3.0.0-rc3!
+* 2025-04-14 (mon): Completed https://github.com/FasterXML/jackson-databind/issues/5093 -- Lazy `BeanDescription` access for serializers
+    * ... and fixed downstream problems
+* 2025-04-15 (tue)
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/745 -- XML declaration with "standalone='yes'"
