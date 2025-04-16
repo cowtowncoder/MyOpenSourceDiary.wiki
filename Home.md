@@ -239,3 +239,5 @@ For earlier years you can find entries here:
     * ... and fixed downstream problems
 * 2025-04-15 (tue)
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/745 -- XML declaration with "standalone='yes'"
+    * Implemented https://github.com/FasterXML/jackson-databind/issues/5094 -- Lazy `BeanDescription` for deserializers
+         * and downstream module changes too
