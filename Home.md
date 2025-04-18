@@ -241,5 +241,6 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/745 -- XML declaration with "standalone='yes'"
     * Implemented https://github.com/FasterXML/jackson-databind/issues/5094 -- Lazy `BeanDescription` for deserializers
          * and downstream module changes too
-* 2024-04-16 (wed)
-    * Merged passing test for https://github.com/FasterXML/jackson-dataformat-xml/issues/508 -- marker as fixed in 2.19 (but probably worked in 2.18.x at least)
+* 2025-04-16 (wed) Merged passing test for https://github.com/FasterXML/jackson-dataformat-xml/issues/508 -- marker as fixed in 2.19 (but probably worked in 2.18.x at least)
+* 2025-04-18 (fri)
+    * Wrote https://github.com/FasterXML/smile-format-specification/issues/21 -- Update spec wrt Skipped Refs
