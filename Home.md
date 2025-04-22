@@ -245,3 +245,4 @@ For earlier years you can find entries here:
 * 2025-04-18 (fri): Wrote https://github.com/FasterXML/smile-format-specification/issues/21 -- Update spec wrt Skipped Refs
 * 2025-04-21 (mon)
     * Blog post: https://medium.com/@cowtowncoder/waiting-for-jackson-2-19-0-e2af6bbad369
+    * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/714 -- XML root null, trailing token(s)
