@@ -246,3 +246,5 @@ For earlier years you can find entries here:
 * 2025-04-21 (mon)
     * Blog post: https://medium.com/@cowtowncoder/waiting-for-jackson-2-19-0-e2af6bbad369
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/714 -- XML root null, trailing token(s)
+* 2025-04-22 (tue)
+    * Merged fix https://github.com/FasterXML/jackson-databind/pull/5099 -- Regression for deprecated `ObjectNode.with()`
