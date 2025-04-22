@@ -248,3 +248,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/714 -- XML root null, trailing token(s)
 * 2025-04-22 (tue)
     * Merged fix https://github.com/FasterXML/jackson-databind/pull/5099 -- Regression for deprecated `ObjectNode.with()`
+    * Answered https://github.com/FasterXML/jackson-databind/issues/5100 -- Access to `JsonLocation.rawContent()`
