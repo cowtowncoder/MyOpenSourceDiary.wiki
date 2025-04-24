@@ -249,3 +249,5 @@ For earlier years you can find entries here:
 * 2025-04-22 (tue)
     * Merged fix https://github.com/FasterXML/jackson-databind/pull/5099 -- Regression for deprecated `ObjectNode.with()`
     * Answered https://github.com/FasterXML/jackson-databind/issues/5100 -- Access to `JsonLocation.rawContent()`
+* 2025-04-24 (thu)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1423 -- make `JsonReadContext` non-final
