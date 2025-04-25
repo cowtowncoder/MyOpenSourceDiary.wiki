@@ -252,3 +252,6 @@ For earlier years you can find entries here:
 * 2025-04-24 (thu)
     * Merged https://github.com/FasterXML/jackson-core/pull/1423 -- make `JsonReadContext` non-final
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4533 -- `MapperFeature` to control failure for Java 8 date/time ser/deser without handlers
+    * Jackson 2.19.0 release!!!
+* 2025-04-25 (fri)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5110 -- missing `ObjectMapper.createNonBlockingByteBufferParser()`
