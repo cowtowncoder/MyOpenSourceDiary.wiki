@@ -255,3 +255,4 @@ For earlier years you can find entries here:
     * Jackson 2.19.0 release!!!
 * 2025-04-25 (fri)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5110 -- missing `ObjectMapper.createNonBlockingByteBufferParser()`
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5112 -- missing `ObjectMapper.findAndAddModules(ClassLoader)` variant
