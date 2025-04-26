@@ -258,3 +258,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5112 -- missing `ObjectMapper.findAndAddModules(ClassLoader)` variant
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4136 -- remove deprecated `PropertyNamingStrategy` impls
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5111 -- Add `TokenBuffer` taking methods in `ObjectMapper`, `ObjectReader`
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5103 -- Pass `size` to `writeStartObject()` of `ObjectNode`
