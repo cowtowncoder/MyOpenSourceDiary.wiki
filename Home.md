@@ -256,3 +256,4 @@ For earlier years you can find entries here:
 * 2025-04-25 (fri)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5110 -- missing `ObjectMapper.createNonBlockingByteBufferParser()`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5112 -- missing `ObjectMapper.findAndAddModules(ClassLoader)` variant
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/4136 -- remove deprecated `PropertyNamingStrategy` impls
