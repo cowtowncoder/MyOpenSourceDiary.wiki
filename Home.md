@@ -259,3 +259,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4136 -- remove deprecated `PropertyNamingStrategy` impls
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5111 -- Add `TokenBuffer` taking methods in `ObjectMapper`, `ObjectReader`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5103 -- Pass `size` to `writeStartObject()` of `ObjectNode`
+* 2025-04-27 (sun)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5124 -- Refactor `Month[De]Serializer` to not be based on Enum[De]Serializer
