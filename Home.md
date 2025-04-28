@@ -263,3 +263,7 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/5124 -- Refactor `Month[De]Serializer` to not be based on Enum[De]Serializer
 * 2025-04-28 (mon)
     * Fixed https://github.com/FasterXML/jackson-core/issues/1425 -- JsonPointer crash on 2.19.0
+    * JSTEP-14 (SBOM generation work)
+         * https://github.com/FasterXML/jackson-bom/pull/96
+         * https://github.com/FasterXML/jackson-annotations/pull/290
+         * https://github.com/FasterXML/jackson-core/pull/1427
