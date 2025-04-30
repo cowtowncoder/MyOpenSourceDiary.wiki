@@ -270,3 +270,4 @@ For earlier years you can find entries here:
          * https://github.com/FasterXML/jackson-databind/pull/5129
 * 2025-04-29 (tye)
     * More JSTEP-14 work; modules-base, dataformats
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/431 -- CBOR encoding of negative `BigInteger`s.
