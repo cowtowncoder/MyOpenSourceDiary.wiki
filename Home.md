@@ -275,3 +275,8 @@ For earlier years you can find entries here:
     * Performance benchmarking to be able to merge https://github.com/FasterXML/jackson-databind/pull/4885 -- `DEFAULT_VIEW_INCLUSION` default to `false`
     * Find and fix https://github.com/FasterXML/jackson-dataformats-binary/issues/584 -- Protobuf, missing END_OBJECT
     * https://github.com/FasterXML/jackson-modules-java8/pull/368 -- JSTEP-14: SBOM generation
+
+### May
+
+* 2025-05-01 (thu)
+    * JSTEP-14: f.ex, https://github.com/FasterXML/jackson-datatype-hibernate/pull/183
