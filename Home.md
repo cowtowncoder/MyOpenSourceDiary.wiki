@@ -268,6 +268,9 @@ For earlier years you can find entries here:
          * https://github.com/FasterXML/jackson-annotations/pull/290
          * https://github.com/FasterXML/jackson-core/pull/1427
          * https://github.com/FasterXML/jackson-databind/pull/5129
-* 2025-04-29 (tye)
+* 2025-04-29 (tue)
     * More JSTEP-14 work; modules-base, dataformats
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/431 -- CBOR encoding of negative `BigInteger`s.
+* 2025-04-30 (wed)
+    * Performance benchmarking to be able to merge https://github.com/FasterXML/jackson-databind/pull/4885 -- `DEFAULT_VIEW_INCLUSION` default to `false`
+    * Find and fix https://github.com/FasterXML/jackson-dataformats-binary/issues/584 -- Protobuf, missing END_OBJECT
