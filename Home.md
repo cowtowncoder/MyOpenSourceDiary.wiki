@@ -281,3 +281,4 @@ For earlier years you can find entries here:
 * 2025-05-01 (thu) JSTEP-14: f.ex, https://github.com/FasterXML/jackson-datatype-hibernate/pull/183
 * 2025-05-02 (fri)
     * JSTEP-14: f.ex https://github.com/FasterXML/jackson-module-kotlin/pull/977
+    * Merged https://github.com/FasterXML/jackson-annotations/pull/291 -- `@JacksonInject.optional`
