@@ -286,3 +286,4 @@ For earlier years you can find entries here:
 * 2025-05-05 (mon)
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/137 -- expose "undefined" as `JsonToken.VALUE_EMBEDDED_OBJECT`
     * Merged fix for https://github.com/FasterXML/jackson-datatype-joda/issues/98 -- JsonFormat.timezone getting overwritten
+    * Merged https://github.com/FasterXML/jackson-modules-java8/pull/369 -- Additional tests
