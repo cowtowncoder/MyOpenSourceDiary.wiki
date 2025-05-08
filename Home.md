@@ -289,4 +289,7 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-modules-java8/pull/369 -- Additional tests
 * 2025-05-06 (tue)
     * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/169 -- DateTime serialization, TZ
+    * Jackson 2.18.4 release!
+* 2025-05-08 (thu)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5138 -- 3.0, `JsonNode.asFloat()`, `.asShort()`
 
