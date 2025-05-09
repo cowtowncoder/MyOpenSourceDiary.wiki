@@ -292,4 +292,4 @@ For earlier years you can find entries here:
     * Jackson 2.18.4 release!
 * 2025-05-08 (thu)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5138 -- 3.0, `JsonNode.asFloat()`, `.asShort()`
-
+    * Fixed https://github.com/FasterXML/jackson-module-scala/pull/729 -- Scala module wrt databind change for `ClassIntrospector`
