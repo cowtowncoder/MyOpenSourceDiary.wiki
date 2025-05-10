@@ -293,6 +293,8 @@ For earlier years you can find entries here:
 * 2025-05-08 (thu)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5138 -- 3.0, `JsonNode.asFloat()`, `.asShort()`
     * Fixed https://github.com/FasterXML/jackson-module-scala/pull/729 -- Scala module wrt databind change for `ClassIntrospector`
-* 2025-05-09 (fri):
+* 2025-05-09 (fri)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5090 -- Big MethodHandle PR!
     * Merged https://github.com/FasterXML/jackson-databind/pull/5131 -- `@JacksonInject.optional` PR
+* 2025-05-10 (sat)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5153 -- `POJONode` number coercion improvements
