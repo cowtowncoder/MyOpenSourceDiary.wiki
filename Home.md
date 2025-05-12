@@ -300,4 +300,7 @@ For earlier years you can find entries here:
     * Jackson 3.0.0-rc4 release!
     * Merged https://github.com/FasterXML/jackson-databind/pull/5153 -- `POJONode` number coercion improvements
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/590 -- CBOR Simple value exposure
-    * Fixed https://github.com/FasterXML/jackson-databind/issues/5151 -- new annotation for failed `@JacksonInject`
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5151 -- new annotation for failed `@JacksonInject`. 
+    * Blog post about RC4: https://cowtowncoder.medium.com/jackson-3-0-0-rc4-2e6b50bae398
+* 2025-05-12 (mon)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5158 -- Add "optional" variants -- shortValueOpt(), floatValueOpt(), asShortOpt(), asFloatOpt()
