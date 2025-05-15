@@ -305,3 +305,5 @@ For earlier years you can find entries here:
 * 2025-05-12 (mon)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5158 -- Add "optional" variants -- shortValueOpt(), floatValueOpt(), asShortOpt(), asFloatOpt()
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/582 -- Defaults for BigInt encode/decode
+* 2025-05-15 (thu)
+    * Fixed https://github.com/FasterXML/jackson-bom/issues/99 -- Remove managed Woodstox/stax2-api deps
