@@ -307,3 +307,4 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/582 -- Defaults for BigInt encode/decode
 * 2025-05-15 (thu)
     * Fixed https://github.com/FasterXML/jackson-bom/issues/99 -- Remove managed Woodstox/stax2-api deps
+    * Merged https://github.com/FasterXML/jackson-bom/pull/102 -- fix for Woodstox/stax2-api prop names
