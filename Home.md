@@ -311,3 +311,4 @@ For earlier years you can find entries here:
 * 2025-05-17 (sat)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4656 -- `DeserializationProblemHandler` cast
     * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/172 -- Sync with changes from ^^^
+    * Merged https://github.com/FasterXML/jackson-modules-java8/pull/370 -- Sync with changes from ^^^
