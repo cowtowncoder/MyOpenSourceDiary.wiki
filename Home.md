@@ -316,3 +316,4 @@ For earlier years you can find entries here:
 * 2025-05-20 (tue)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5169 -- `Serializers` missing callbacks
     * Merged https://github.com/FasterXML/jackson-databind/pull/5166 -- tests for "iPhone" problem
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/4907 -- Reduce/eliminate introspection for "java.*" types
