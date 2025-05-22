@@ -317,3 +317,6 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5169 -- `Serializers` missing callbacks
     * Merged https://github.com/FasterXML/jackson-databind/pull/5166 -- tests for "iPhone" problem
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4907 -- Reduce/eliminate introspection for "java.*" types
+* 2025-05-22 (thu)
+    * 3.0.0-rc5 release!!!
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/593 -- Fix for Avro#589 -- should add base type in union
