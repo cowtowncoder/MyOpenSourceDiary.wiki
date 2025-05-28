@@ -320,3 +320,6 @@ For earlier years you can find entries here:
 * 2025-05-22 (thu)
     * 3.0.0-rc5 release!!!
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/593 -- Fix for Avro#589 -- should add base type in union
+* 2025-05-27 (tue)
+    * Complete 2.x conversion of CI to new Sonatype Central Portal publishing
+    * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/185 -- Guava ImmutableList, ACCEPT_SINGLE_AS_ARRAY
