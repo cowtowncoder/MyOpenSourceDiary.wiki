@@ -325,3 +325,4 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/185 -- Guava ImmutableList, ACCEPT_SINGLE_AS_ARRAY
 * 2025-05-28 (wed)
     * Merged https://github.com/FasterXML/woodstox/pull/229 -- switch Woodstox to Sonatype Central Portal publishing
+    * Woodstox 7.1.1 release! (via Sonatype Central Portal)
