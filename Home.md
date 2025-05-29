@@ -326,3 +326,4 @@ For earlier years you can find entries here:
 * 2025-05-28 (wed)
     * Merged https://github.com/FasterXML/woodstox/pull/229 -- switch Woodstox to Sonatype Central Portal publishing
     * Woodstox 7.1.1 release! (via Sonatype Central Portal)
+    * Merged https://github.com/cowtowncoder/java-uuid-generator/pull/131 -- switch JUG to Sonatype Central Portal publishing
