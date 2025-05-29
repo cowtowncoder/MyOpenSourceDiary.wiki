@@ -328,3 +328,5 @@ For earlier years you can find entries here:
     * Woodstox 7.1.1 release! (via Sonatype Central Portal)
     * Merged https://github.com/cowtowncoder/java-uuid-generator/pull/131 -- switch JUG to Sonatype Central Portal publishing
     * Fixed https://github.com/FasterXML/jackson-core/issues/1433 -- Javadocs for `JsonParser.getNumberType()`
+* 2025-05-29 (thu)
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/595 -- CBOR, Smile tests wrt core#1433 (see above)
