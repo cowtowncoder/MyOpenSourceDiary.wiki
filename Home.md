@@ -323,3 +323,5 @@ For earlier years you can find entries here:
 * 2025-05-27 (tue)
     * Complete 2.x conversion of CI to new Sonatype Central Portal publishing
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/185 -- Guava ImmutableList, ACCEPT_SINGLE_AS_ARRAY
+* 2025-05-28 (wed)
+    * Merged https://github.com/FasterXML/woodstox/pull/229 -- switch Woodstox to Sonatype Central Portal publishing
