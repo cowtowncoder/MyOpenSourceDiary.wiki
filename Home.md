@@ -330,3 +330,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-core/issues/1433 -- Javadocs for `JsonParser.getNumberType()`
 * 2025-05-29 (thu)
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/595 -- CBOR, Smile tests wrt core#1433 (see above)
+    * Fixed https://github.com/FasterXML/jackson-core/issues/1434 -- `JsonParser.getNumberType()` to return `null` for non-Number in 3.0
