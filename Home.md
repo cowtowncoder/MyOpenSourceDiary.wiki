@@ -331,3 +331,5 @@ For earlier years you can find entries here:
 * 2025-05-29 (thu)
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/595 -- CBOR, Smile tests wrt core#1433 (see above)
     * Fixed https://github.com/FasterXML/jackson-core/issues/1434 -- `JsonParser.getNumberType()` to return `null` for non-Number in 3.0
+* 2025-03-30 (fri)
+    * Fixed https://github.com/FasterXML/jackson-core/issues/1438 -- `ParserBase.close()` needs to clear `_currToken`
