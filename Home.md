@@ -335,3 +335,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-core/issues/1438 -- `ParserBase.close()` needs to clear `_currToken`
     * Implemented https://github.com/FasterXML/jackson-databind/issues/5179 -- Current token via `MismatchedInputException`
     * Implemented https://github.com/FasterXML/jackson-core/pull/1442 -- Add StreamReadFeature.CLEAR_CURRENT_TOKEN_ON_CLOSE 
+* 2025-03-31 (sat)
+    * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/564 -- CsvParser, getNumberValue() not failing for non-number tokens
