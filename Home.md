@@ -331,9 +331,15 @@ For earlier years you can find entries here:
 * 2025-05-29 (thu)
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/595 -- CBOR, Smile tests wrt core#1433 (see above)
     * Fixed https://github.com/FasterXML/jackson-core/issues/1434 -- `JsonParser.getNumberType()` to return `null` for non-Number in 3.0
-* 2025-03-30 (fri)
+* 2025-05-30 (fri)
     * Fixed https://github.com/FasterXML/jackson-core/issues/1438 -- `ParserBase.close()` needs to clear `_currToken`
     * Implemented https://github.com/FasterXML/jackson-databind/issues/5179 -- Current token via `MismatchedInputException`
     * Implemented https://github.com/FasterXML/jackson-core/pull/1442 -- Add StreamReadFeature.CLEAR_CURRENT_TOKEN_ON_CLOSE 
-* 2025-03-31 (sat)
+* 2025-05-31 (sat)
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/564 -- CsvParser, getNumberValue() not failing for non-number tokens
+
+### June
+
+* 2025-06-01 (sun): Merged https://github.com/FasterXML/jackson-dataformats-text/pull/566 -- Fix JavaPropertiesParser wrt getNumberType(), close()
+* 2025-06-02 (mon)
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/567 -- Fix YAMLParser.getNumberType(), close()
