@@ -347,3 +347,4 @@ For earlier years you can find entries here:
     * Completed https://github.com/FasterXML/jackson-core/issues/1420 -- document all `jackson-core` Features in Wiki.
     * Added test for https://github.com/FasterXML/jackson-dataformats-binary/issues/599 (exception on skipped StringRef)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5183 -- test for Record, `@JsonUnwrapped`
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5185 -- test for Record, `@JsonIgnore` on getter method
