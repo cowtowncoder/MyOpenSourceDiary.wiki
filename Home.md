@@ -341,5 +341,6 @@ For earlier years you can find entries here:
 ### June
 
 * 2025-06-01 (sun): Merged https://github.com/FasterXML/jackson-dataformats-text/pull/566 -- Fix JavaPropertiesParser wrt getNumberType(), close()
-* 2025-06-02 (mon)
-    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/567 -- Fix YAMLParser.getNumberType(), close()
+* 2025-06-02 (mon): Merged https://github.com/FasterXML/jackson-dataformats-text/pull/567 -- Fix YAMLParser.getNumberType(), close()
+* 2025-06-09 (mon):
+    * Merged https://github.com/FasterXML/jackson-core/pull/1447 -- fix for [jackson-core#1446], `FastDoubleParser` vs Android
