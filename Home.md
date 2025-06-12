@@ -342,11 +342,12 @@ For earlier years you can find entries here:
 
 * 2025-06-01 (sun): Merged https://github.com/FasterXML/jackson-dataformats-text/pull/566 -- Fix JavaPropertiesParser wrt getNumberType(), close()
 * 2025-06-02 (mon): Merged https://github.com/FasterXML/jackson-dataformats-text/pull/567 -- Fix YAMLParser.getNumberType(), close()
-* 2025-06-09 (mon):
+* 2025-06-09 (mon)
     * Merged https://github.com/FasterXML/jackson-core/pull/1447 -- fix for [jackson-core#1446], `FastDoubleParser` vs Android
     * Completed https://github.com/FasterXML/jackson-core/issues/1420 -- document all `jackson-core` Features in Wiki.
     * Added test for https://github.com/FasterXML/jackson-dataformats-binary/issues/599 (exception on skipped StringRef)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5183 -- test for Record, `@JsonUnwrapped`
     * Merged https://github.com/FasterXML/jackson-databind/pull/5185 -- test for Record, `@JsonIgnore` on getter method
-* 2025-06-10 (tue)
-    * Released `jackson-core` 2.18.4.1 micro-patch: https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.18.4.1
+* 2025-06-10 (tue): Released `jackson-core` 2.18.4.1 micro-patch: https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.18.4.1
+* 2025-06-11 (wed)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1448 -- FastDoubleParser 2.0.1 update
