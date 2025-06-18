@@ -349,5 +349,10 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/5183 -- test for Record, `@JsonUnwrapped`
     * Merged https://github.com/FasterXML/jackson-databind/pull/5185 -- test for Record, `@JsonIgnore` on getter method
 * 2025-06-10 (tue): Released `jackson-core` 2.18.4.1 micro-patch: https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.18.4.1
-* 2025-06-11 (wed)
-    * Merged https://github.com/FasterXML/jackson-core/pull/1448 -- FastDoubleParser 2.0.1 update
+* 2025-06-11 (wed): Merged https://github.com/FasterXML/jackson-core/pull/1448 -- FastDoubleParser 2.0.1 update
+* 2025-06-17 (tue): Merged https://github.com/FasterXML/jackson-databind/pull/5195 -- ClassUtil.isRecord() rewrite
+* 2025-06-18 - 2025-06-30: VACATION!
+
+### July
+
+* 2025-07-07: ...
