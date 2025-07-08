@@ -356,4 +356,5 @@ For earlier years you can find entries here:
 
 ### July
 
-* 2025-07-07: ...
+* 2025-07-07:
+    * Updated https://github.com/FasterXML/jackson-core/pull/943 description with filed CVE-2025-52999 
