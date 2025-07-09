@@ -361,3 +361,5 @@ For earlier years you can find entries here:
     * Updated https://github.com/FasterXML/jackson-core/pull/943 description with filed CVE-2025-52999 
     * Fixed https://github.com/FasterXML/jackson-jr/pull/199 -- jackson-jr, deser `long[]`
     * Merged Dependabot PRs for https://github.com/FasterXML/oss-parent/, re-build, released (for Central Portal publishing plug-in updates)
+* 2025-07-09 (wed)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5215 -- `@JsonAnyGetter` serialization order change
