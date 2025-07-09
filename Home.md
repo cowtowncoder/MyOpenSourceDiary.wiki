@@ -363,3 +363,4 @@ For earlier years you can find entries here:
     * Merged Dependabot PRs for https://github.com/FasterXML/oss-parent/, re-build, released (for Central Portal publishing plug-in updates)
 * 2025-07-09 (wed)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5215 -- `@JsonAnyGetter` serialization order change
+    * Merged https://github.com/FasterXML/jackson-datatype-hibernate/pull/186 -- Hibernate 6 fixes
