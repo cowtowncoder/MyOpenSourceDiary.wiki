@@ -364,3 +364,4 @@ For earlier years you can find entries here:
 * 2025-07-09 (wed)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5215 -- `@JsonAnyGetter` serialization order change
     * Merged https://github.com/FasterXML/jackson-datatype-hibernate/pull/186 -- Hibernate 6 fixes
+    * Merged https://github.com/FasterXML/jackson-datatype-hibernate/pull/185 -- Hibernate 7 support
