@@ -366,3 +366,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-datatype-hibernate/pull/186 -- Hibernate 6 fixes
     * Merged https://github.com/FasterXML/jackson-datatype-hibernate/pull/185 -- Hibernate 7 support
     * Merged https://github.com/FasterXML/jackson-databind/pull/5202 -- `JsonSetter.contentNulls` ignored for `Object[]`, `String[]` and `Collection<String>`
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5220 -- fix custom Throwable serialization issue
