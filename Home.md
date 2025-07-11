@@ -368,4 +368,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/5202 -- `JsonSetter.contentNulls` ignored for `Object[]`, `String[]` and `Collection<String>`
     * Merged https://github.com/FasterXML/jackson-databind/pull/5220 -- fix custom Throwable serialization issue
 * 2025-07-10 (thu)
-    * Merged https://github.com/FasterXML/jackson-annotations/pull/295 -- drop patch number from `jackson-annotations` release
+    * Merged https://github.com/FasterXML/jackson-annotations/pull/295 -- Drop patch number from `jackson-annotations` release
+    * Merged https://github.com/FasterXML/jackson-annotations/pull/297 -- Drop Java 6 compatibility
