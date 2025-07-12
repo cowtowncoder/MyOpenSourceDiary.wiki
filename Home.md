@@ -372,3 +372,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-annotations/pull/297 -- Drop Java 6 compatibility
 * 2025-07-11 (fri)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5198/ -- test for custom `BigDecimal`
+    * Merged https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/55 -- fix for PrettyPrinter statefulness problem
