@@ -376,3 +376,5 @@ For earlier years you can find entries here:
 * 2025-07-14 (mon)
     * Fixed https://github.com/FasterXML/jackson-annotations/issues/293 -- Error message for ObjectId collision
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/603/ -- CBOR, write unsigned numbers
+* 2025-07-15 (tue)
+    * Merged https://github.com/FasterXML/jackson-bom/pull/106 -- Gradle Module Metadata (gmm) plug-in upgrade
