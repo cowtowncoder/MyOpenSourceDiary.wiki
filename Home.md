@@ -375,3 +375,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/55 -- fix for PrettyPrinter statefulness problem
 * 2025-07-14 (mon)
     * Fixed https://github.com/FasterXML/jackson-annotations/issues/293 -- Error message for ObjectId collision
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/603/ -- CBOR, write unsigned numbers
