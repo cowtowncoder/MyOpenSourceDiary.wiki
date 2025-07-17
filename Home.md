@@ -379,3 +379,4 @@ For earlier years you can find entries here:
 * 2025-07-15 (tue)
     * Merged https://github.com/FasterXML/jackson-bom/pull/106 -- Gradle Module Metadata (gmm) plug-in upgrade
     * Merged fix for https://github.com/FasterXML/jackson-dataformat-xml/issues/768 -- FromXmlParser extension point
+* 2025-07-16 (wed): Fixed https://github.com/FasterXML/jackson-databind/issues/5225 -- UUID to tree, 3.x, NPE
