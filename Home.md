@@ -380,3 +380,6 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-bom/pull/106 -- Gradle Module Metadata (gmm) plug-in upgrade
     * Merged fix for https://github.com/FasterXML/jackson-dataformat-xml/issues/768 -- FromXmlParser extension point
 * 2025-07-16 (wed): Fixed https://github.com/FasterXML/jackson-databind/issues/5225 -- UUID to tree, 3.x, NPE
+* 2025-07-17 (thu):
+    * [#158](../../jackson-datatypes-collections/issues/158): Increase minimum supported Guava from 20.x to 22.x for Jackson 2.20
+
