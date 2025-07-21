@@ -382,4 +382,8 @@ For earlier years you can find entries here:
 * 2025-07-16 (wed): Fixed https://github.com/FasterXML/jackson-databind/issues/5225 -- UUID to tree, 3.x, NPE
 * 2025-07-17 (thu):
     * [#158](../../jackson-datatypes-collections/issues/158): Increase minimum supported Guava from 20.x to 22.x for Jackson 2.20
-
+* 2025-07-18 (fri):
+    * Released Jackson 2.19.2
+    * Released Jackson 3.0.0-rc6
+* 2025-07-21 (mon)
+    * Merged https://github.com/FasterXML/jackson-bom/pull/108 -- drop Scala 2.11 support from Jackson 3.x
