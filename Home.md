@@ -386,5 +386,6 @@ For earlier years you can find entries here:
     * Released Jackson 2.19.2
     * Released Jackson 3.0.0-rc6
 * 2025-07-21 (mon): Merged https://github.com/FasterXML/jackson-bom/pull/108 -- drop Scala 2.11 support from Jackson 3.x
-* 2025-07-24 (thu)
-    * Merged https://github.com/FasterXML/jackson-core/pull/1456 -- revert of default for `JsonWriteFeature.ESCAPE_FORWARD_SLASHES`
+* 2025-07-24 (thu): Merged https://github.com/FasterXML/jackson-core/pull/1456 -- revert of default for `JsonWriteFeature.ESCAPE_FORWARD_SLASHES`
+* 2025-07-25 (fri): Merged https://github.com/FasterXML/jackson-databind/pull/5235 -- Fix `MethodHandle` problem with varargs.
+
