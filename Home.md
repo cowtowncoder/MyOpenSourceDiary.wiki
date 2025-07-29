@@ -390,5 +390,6 @@ For earlier years you can find entries here:
 * 2025-07-25 (fri)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5235 -- Fix `MethodHandle` problem with varargs.
     * Fixed https://github.com/FasterXML/jackson-modules-java8/issues/372 -- `java.util.Optional` deser fails
-* 2025-07-26 (sat)
-    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5152 -- "iPhone" properties support
+* 2025-07-26 (sat): Merged fix for https://github.com/FasterXML/jackson-databind/issues/5152 -- "iPhone" properties support
+* 2025-07-29 (tue)
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/569 -- snakeyaml-engine 2.10 upgrade
