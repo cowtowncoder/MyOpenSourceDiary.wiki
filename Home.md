@@ -396,3 +396,4 @@ For earlier years you can find entries here:
 
 ### August
 
+* 2025-08-04 (mon): Jackson 2.20.0-rc1 release
