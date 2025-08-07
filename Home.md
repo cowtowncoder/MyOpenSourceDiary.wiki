@@ -398,3 +398,5 @@ For earlier years you can find entries here:
 
 * 2025-08-04 (mon): Jackson 2.20.0-rc1 release
 * 2025-08-06 (wed): Merged https://github.com/FasterXML/jackson-databind/pull/5249 -- "Packed Binary Vector" support
+* 2025-08-07 (thu)
+    * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/497 -- YAML part (CSV fixed earlier), wrt UTF-8 decoding
