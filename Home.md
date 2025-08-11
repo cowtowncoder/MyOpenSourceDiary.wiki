@@ -402,4 +402,5 @@ For earlier years you can find entries here:
 * 2025-08-08 (fri): Jackson 3.0.0-rc7 release
 * 2025-08-11 (mon):
     * Merged https://github.com/FasterXML/jackson-core/pull/1460 -- Completed botched change of `JsonWriteFeature.ESCAPE_FORWARD_SLASHES`
-    * Merged https://github.com/FasterXML/jackson-jr/pull/202 -- sync with changes from ^^^ wrt `jackson-jr` tests
+        * Merged https://github.com/FasterXML/jackson-jr/pull/202 -- sync with changes from ^^^ wrt `jackson-jr` tests
+        * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/72 -- sync with changes from ^^^ wrt JSONP/JSR-353 tests
