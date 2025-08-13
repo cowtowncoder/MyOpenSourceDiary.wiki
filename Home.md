@@ -404,3 +404,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-core/pull/1460 -- Completed botched change of `JsonWriteFeature.ESCAPE_FORWARD_SLASHES`
         * Merged https://github.com/FasterXML/jackson-jr/pull/202 -- sync with changes from ^^^ wrt `jackson-jr` tests
         * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/72 -- sync with changes from ^^^ wrt JSONP/JSR-353 tests
+* 2025-08-12 (tue): Fix https://github.com/FasterXML/jackson-databind/issues/5237 -- Custom Map, `@JsonMerge`
