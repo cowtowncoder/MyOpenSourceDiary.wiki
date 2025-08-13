@@ -407,3 +407,5 @@ For earlier years you can find entries here:
 * 2025-08-12 (tue)
     * Fix https://github.com/FasterXML/jackson-databind/issues/5237 -- Custom Map, `@JsonMerge`
     * Fix https://github.com/FasterXML/jackson-databind/issues/2692 -- Setterless properties
+* 2025-08-13 (wed)
+    * Jackson 3.0.0-rc8 release
