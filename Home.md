@@ -400,8 +400,10 @@ For earlier years you can find entries here:
 * 2025-08-06 (wed): Merged https://github.com/FasterXML/jackson-databind/pull/5249 -- "Packed Binary Vector" support
 * 2025-08-07 (thu): Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/497 -- YAML part (CSV fixed earlier), wrt UTF-8 decoding
 * 2025-08-08 (fri): Jackson 3.0.0-rc7 release
-* 2025-08-11 (mon):
+* 2025-08-11 (mon)
     * Merged https://github.com/FasterXML/jackson-core/pull/1460 -- Completed botched change of `JsonWriteFeature.ESCAPE_FORWARD_SLASHES`
         * Merged https://github.com/FasterXML/jackson-jr/pull/202 -- sync with changes from ^^^ wrt `jackson-jr` tests
         * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/72 -- sync with changes from ^^^ wrt JSONP/JSR-353 tests
-* 2025-08-12 (tue): Fix https://github.com/FasterXML/jackson-databind/issues/5237 -- Custom Map, `@JsonMerge`
+* 2025-08-12 (tue)
+    * Fix https://github.com/FasterXML/jackson-databind/issues/5237 -- Custom Map, `@JsonMerge`
+    * Fix https://github.com/FasterXML/jackson-databind/issues/2692 -- Setterless properties
