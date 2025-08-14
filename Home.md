@@ -410,3 +410,4 @@ For earlier years you can find entries here:
 * 2025-08-13 (wed)
     * Jackson 3.0.0-rc8 release
     * Merged https://github.com/FasterXML/jackson-core/pull/1464 -- deprecate `JsonFactory.createParser(URL)`
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5257 -- databind changes for ^^^
