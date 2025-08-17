@@ -413,3 +413,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5257 -- databind changes for ^^^
 * 2025-08-17 (sun)
     * Fixed https://github.com/FasterXML/jackson-jr/issues/196 -- serialization of `float[]`, `double[]`
+    * Merged https://github.com/FasterXML/jackson-jr/pull/201 -- Java time support extension
