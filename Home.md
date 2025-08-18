@@ -414,3 +414,5 @@ For earlier years you can find entries here:
 * 2025-08-17 (sun)
     * Fixed https://github.com/FasterXML/jackson-jr/issues/196 -- serialization of `float[]`, `double[]`
     * Merged https://github.com/FasterXML/jackson-jr/pull/201 -- Java time support extension
+* 2025-08-18 (mon)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5239/ -- Fix `@JsonIdentityInfo`, Records
