@@ -419,3 +419,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/5264 -- remove `ObjectMapper`, `ObjectReader` URL-taking methods
     * Merged https://github.com/FasterXML/jackson-core/pull/1466 -- remove `JsonFactory.createParser(URL)` (see ^^^)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5265 -- getAllAnnotations() replacement
+    * Merged https://github.com/FasterXML/jackson-jr/pull/205 -- `byte[]` from Array, error
