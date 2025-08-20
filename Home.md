@@ -417,3 +417,4 @@ For earlier years you can find entries here:
 * 2025-08-18 (mon): Merged https://github.com/FasterXML/jackson-databind/pull/5239/ -- Fix `@JsonIdentityInfo`, Records
 * 2025-08-19 (tue)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5264 -- remove `ObjectMapper`, `ObjectReader` URL-taking methods
+    * Merged https://github.com/FasterXML/jackson-core/pull/1466 -- remove `JsonFactory.createParser(URL)` (see ^^^)
