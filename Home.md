@@ -427,3 +427,4 @@ For earlier years you can find entries here:
 * 2025-08-22 (fri)
     * Merged https://github.com/FasterXML/smile-format-specification/pull/27 -- Add ref to Flink as Smile format user
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5272 -- Replace `ObjectMapper.getRegisteredModuleIds()` (2.x) with `ObjectMapper.getRegisteredModules()` (3.0)
+    * Merged https://github.com/FasterXML/jackson-annotations/pull/303 -- use `Objects.equals()`
