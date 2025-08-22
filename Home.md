@@ -423,3 +423,4 @@ For earlier years you can find entries here:
 * 2025-08-20 (wed): Fixed https://github.com/FasterXML/jackson-databind/issues/4310 -- `@ConstructorProperties`, implicit names
 * 2025-08-21 (thu)
     * Implemented https://github.com/FasterXML/jackson-databind/issues/5270 -- doc issue for removal of `ObjectMapper.setSerializationInclusion()`
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5224 -- `@JacksonInject` applied twice (Ctor vs Field)
