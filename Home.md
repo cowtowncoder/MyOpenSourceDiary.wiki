@@ -430,3 +430,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-annotations/pull/303 -- use `Objects.equals()`
 * 2025-08-26 (tue)
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/608 -- add Smile/FP-encoding tests
+    * Fix for https://github.com/FasterXML/smile-format-specification/issues/28 -- Smile spec, float encoding
