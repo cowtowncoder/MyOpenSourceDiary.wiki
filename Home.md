@@ -438,3 +438,5 @@ For earlier years you can find entries here:
 * 2025-09-02 (tue): Merged https://github.com/FasterXML/jackson-databind/pull/5286 -- failing test
 * 2025-09-05 (fri)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5288 -- Fix 5287, `JsonNode.stringValue()` for JSON null
+    * Update READMEs wrt `jackson-annotations` versioning scheme
+    * 3.0.0-rc9 release!
