@@ -448,4 +448,5 @@ For earlier years you can find entries here:
         * https://github.com/FasterXML/woodstox/pull/235
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5045 -- No-params Creator vs Default creator
         * Also follow-up: https://github.com/FasterXML/jackson-databind/issues/5302
-
+* 2025-09-09 (tue)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5306 -- fixes to `ObjectMapper.registeredModules()` (see databind\#5272) for details
