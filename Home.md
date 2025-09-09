@@ -440,3 +440,9 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/5288 -- Fix 5287, `JsonNode.stringValue()` for JSON null
     * Update READMEs wrt `jackson-annotations` versioning scheme
     * 3.0.0-rc9 release!
+* 2025-09-08 (mon)
+    * Dependabot galore -- CodeCov action
+        * https://github.com/FasterXML/jackson-dataformats-binary/pull/612
+        * https://github.com/FasterXML/jackson-dataformats-text/pull/576
+        * https://github.com/FasterXML/jackson-dataformat-xml/pull/774
+        * https://github.com/FasterXML/woodstox/pull/235
