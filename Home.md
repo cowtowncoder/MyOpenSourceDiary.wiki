@@ -447,3 +447,5 @@ For earlier years you can find entries here:
         * https://github.com/FasterXML/jackson-dataformat-xml/pull/774
         * https://github.com/FasterXML/woodstox/pull/235
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5045 -- No-params Creator vs Default creator
+        * Also follow-up: https://github.com/FasterXML/jackson-databind/issues/5302
+
