@@ -450,3 +450,5 @@ For earlier years you can find entries here:
         * Also follow-up: https://github.com/FasterXML/jackson-databind/issues/5302
 * 2025-09-09 (tue)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5306 -- fixes to `ObjectMapper.registeredModules()` (see databind\#5272) for details
+* 2025-09-10 (wed)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5310 -- Fix to fractional-Double-to-Integer fail exception message
