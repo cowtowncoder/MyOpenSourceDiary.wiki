@@ -448,7 +448,7 @@ For earlier years you can find entries here:
         * https://github.com/FasterXML/woodstox/pull/235
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5045 -- No-params Creator vs Default creator
         * Also follow-up: https://github.com/FasterXML/jackson-databind/issues/5302
-* 2025-09-09 (tue)
-    * Merged https://github.com/FasterXML/jackson-databind/pull/5306 -- fixes to `ObjectMapper.registeredModules()` (see databind\#5272) for details
-* 2025-09-10 (wed)
-    * Merged https://github.com/FasterXML/jackson-databind/pull/5310 -- Fix to fractional-Double-to-Integer fail exception message
+* 2025-09-09 (tue): Merged https://github.com/FasterXML/jackson-databind/pull/5306 -- fixes to `ObjectMapper.registeredModules()` (see databind\#5272) for details
+* 2025-09-10 (wed): Merged https://github.com/FasterXML/jackson-databind/pull/5310 -- Fix to fractional-Double-to-Integer fail exception message
+* 2025-09-11 (thu)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5292 -- iPhone props via Constructor parameters
