@@ -452,3 +452,4 @@ For earlier years you can find entries here:
 * 2025-09-10 (wed): Merged https://github.com/FasterXML/jackson-databind/pull/5310 -- Fix to fractional-Double-to-Integer fail exception message
 * 2025-09-11 (thu)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5292 -- iPhone props via Constructor parameters
+    * Merged https://github.com/FasterXML/jackson-parent/pull/19 -- moditect 1.3.0.Final
