@@ -454,3 +454,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5292 -- iPhone props via Constructor parameters
     * Merged https://github.com/FasterXML/jackson-parent/pull/19 -- moditect 1.3.0.Final
 * 2025-09-14 (sun): Merged fix for https://github.com/FasterXML/jackson-databind/issues/5313 -- `getConverter()` -> public
+* 2025-09-15 (mon):
+    * Merge fix for https://github.com/FasterXML/jackson-databind/issues/5314 -- add `MapperFeature.DETECT_PARAMETER_NAMES` for backwards compatibility
