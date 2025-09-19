@@ -459,3 +459,4 @@ For earlier years you can find entries here:
 * 2025-09-17 (wed): Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/776 -- test for `@JacksonXmlText`
 * 2025-09-19 (fri)
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1473 -- UTF-8 Surrogate buffer boundary fix
+    * Merged fix for https://github.com/FasterXML/jackson-databind/pull/5308 -- Fix for auto-detecting Properties-based Creators
