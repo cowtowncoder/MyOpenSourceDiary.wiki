@@ -457,3 +457,5 @@ For earlier years you can find entries here:
 * 2025-09-15 (mon): Merge fix for https://github.com/FasterXML/jackson-databind/issues/5314 -- add `MapperFeature.DETECT_PARAMETER_NAMES` for backwards compatibility
 * 2025-09-16 (tue): Merged https://github.com/FasterXML/jackson-core/pull/1470/ -- `JsonGenerator.copyCurrentStructureExact()`
 * 2025-09-17 (wed): Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/776 -- test for `@JacksonXmlText`
+* 2025-09-19 (fri)
+    * Merged fix for https://github.com/FasterXML/jackson-core/issues/1473 -- UTF-8 Surrogate buffer boundary fix
