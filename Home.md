@@ -460,3 +460,6 @@ For earlier years you can find entries here:
 * 2025-09-19 (fri)
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1473 -- UTF-8 Surrogate buffer boundary fix
     * Merged fix for https://github.com/FasterXML/jackson-databind/pull/5308 -- Fix for auto-detecting Properties-based Creators
+    * 3.0.0-rc10 release!
+* 2025-09-20 (sat)
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/601 -- Avro Schema deterministic order
