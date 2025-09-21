@@ -461,5 +461,5 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1473 -- UTF-8 Surrogate buffer boundary fix
     * Merged fix for https://github.com/FasterXML/jackson-databind/pull/5308 -- Fix for auto-detecting Properties-based Creators
     * 3.0.0-rc10 release!
-* 2025-09-20 (sat)
-    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/601 -- Avro Schema deterministic order
+* 2025-09-20 (sat): Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/601 -- Avro Schema deterministic order
+* 2025-09-21 (sun): Merged https://github.com/FasterXML/jackson-integration-tests/pull/33 -- fix for 2.x GradleTest
