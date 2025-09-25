@@ -469,3 +469,5 @@ For earlier years you can find entries here:
 * 2025-09-24 (wed)
     * Merged https://github.com/FasterXML/jackson-core/pull/1475 -- CI to JDK 25
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5319 -- Float coercion with `TreeTraversingParser`
+* 2025-09-25 (thu)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5324 -- NPE for UUID serialization in 3.0
