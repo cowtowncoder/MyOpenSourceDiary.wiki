@@ -466,4 +466,6 @@ For earlier years you can find entries here:
 * 2025-09-22 (mon)
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/615 -- backported fix to 2.19 (of 601 from saturday)
     * Merged https://github.com/FasterXML/jackson-jr/pull/208 -- `double[]` reading
-* 2025-09-24 (wed): Merged https://github.com/FasterXML/jackson-core/pull/1475 -- CI to JDK 25
+* 2025-09-24 (wed)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1475 -- CI to JDK 25
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5319 -- Float coercion with `TreeTraversingParser`
