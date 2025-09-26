@@ -473,5 +473,6 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/5324 -- NPE for UUID serialization in 3.0
     * Fix https://github.com/FasterXML/jackson-annotations/issues/316 -- Make `JsonFormat.Value` serializable
 * 2025-09-25 (fri)
-    * `compress-lzf` (ning/): update to Sonatype Central publish; release 1.1.3
-    * `java-uuid-generator`: release 5.1.1
+    * `compress-lzf` (ning/): update to Sonatype Central publish; release 1.1.3 (via Sonatype Central)
+    * `java-uuid-generator`: release 5.1.1 (via Sonatype Central)
+    * `java-classmate`: release 1.7.1 (via Sonatype Central)
