@@ -474,4 +474,4 @@ For earlier years you can find entries here:
     * Fix https://github.com/FasterXML/jackson-annotations/issues/316 -- Make `JsonFormat.Value` serializable
 * 2025-09-25 (fri)
     * `compress-lzf` (ning/): update to Sonatype Central publish; release 1.1.3
-    * `java-uuid-generator`: release 6.1.1
+    * `java-uuid-generator`: release 5.1.1
