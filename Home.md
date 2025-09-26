@@ -471,3 +471,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5319 -- Float coercion with `TreeTraversingParser`
 * 2025-09-25 (thu)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5324 -- NPE for UUID serialization in 3.0
+    * Fix https://github.com/FasterXML/jackson-annotations/issues/316 -- Make `JsonFormat.Value` serializable
