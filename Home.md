@@ -472,8 +472,10 @@ For earlier years you can find entries here:
 * 2025-09-25 (thu)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5324 -- NPE for UUID serialization in 3.0
     * Fix https://github.com/FasterXML/jackson-annotations/issues/316 -- Make `JsonFormat.Value` serializable
-* 2025-09-25 (fri)
+* 2025-09-26 (fri)
     * `aalto-xml`: release 1.3.4 (via Sonatype Central)
     * `compress-lzf` (ning/): update to Sonatype Central publish; release 1.1.3 (via Sonatype Central)
     * `java-classmate`: release 1.7.1 (via Sonatype Central)
     * `java-uuid-generator`: release 5.1.1 (via Sonatype Central)
+* 2025-09-27 (sat)
+    * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/199 -- support for Sorted Eclipse Collection maps
