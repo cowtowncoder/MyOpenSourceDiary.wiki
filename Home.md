@@ -480,3 +480,5 @@ For earlier years you can find entries here:
 * 2025-09-27 (sat): Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/199 -- support for Sorted Eclipse Collection maps
 * 2025-09-29 (mon):
     * `oss-parent` v72 release; related upgrades
+    * Minor work on `compress-lzf`:
+        * https://github.com/ning/compress/pull/62 -- version to 1.2.x
