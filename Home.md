@@ -477,5 +477,6 @@ For earlier years you can find entries here:
     * `compress-lzf` (ning/): update to Sonatype Central publish; release 1.1.3 (via Sonatype Central)
     * `java-classmate`: release 1.7.1 (via Sonatype Central)
     * `java-uuid-generator`: release 5.1.1 (via Sonatype Central)
-* 2025-09-27 (sat)
-    * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/199 -- support for Sorted Eclipse Collection maps
+* 2025-09-27 (sat): Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/199 -- support for Sorted Eclipse Collection maps
+* 2025-09-29 (mon):
+    * `oss-parent` v72 release; related upgrades
