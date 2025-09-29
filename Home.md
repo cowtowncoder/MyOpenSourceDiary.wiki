@@ -481,4 +481,6 @@ For earlier years you can find entries here:
 * 2025-09-29 (mon):
     * `oss-parent` v72 release; related upgrades
     * Minor work on `compress-lzf`:
-        * https://github.com/ning/compress/pull/62 -- version to 1.2.x
+        * Did https://github.com/ning/compress/pull/62 -- version to 1.2.x
+        * Merged https://github.com/ning/compress/pull/60 -- JUnit5 conversion
+        * Merged https://github.com/ning/compress/pull/61 -- No sub-classing of codec
