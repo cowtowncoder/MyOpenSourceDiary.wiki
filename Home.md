@@ -484,3 +484,4 @@ For earlier years you can find entries here:
         * Did https://github.com/ning/compress/pull/62 -- version to 1.2.x
         * Merged https://github.com/ning/compress/pull/60 -- JUnit5 conversion
         * Merged https://github.com/ning/compress/pull/61 -- No sub-classing of codec
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/617 -- important CBOR regression fix
