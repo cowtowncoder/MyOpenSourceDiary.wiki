@@ -487,3 +487,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/617 -- important CBOR regression fix
 * 2025-09-30 (tue)
     * Merged https://github.com/FasterXML/jackson/pull/295 -- Jackson 3 Migration Guide, start
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5328 -- Undeprecate SerializationFeature.WRITE_EMPTY_JSON_ARRAYS
