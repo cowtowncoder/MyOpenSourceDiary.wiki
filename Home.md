@@ -492,3 +492,5 @@ For earlier years you can find entries here:
 ### October
 
 * 2025-10-02 (thu): Merged https://github.com/FasterXML/jackson-databind/pull/5327 -- test for [databind#5312]
+* 2025-10-03 (fri)
+    * Implemented https://github.com/FasterXML/jackson-core/issues/1480 -- JsonGenerator.getPrettyPrinter()
