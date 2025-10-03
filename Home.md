@@ -488,3 +488,7 @@ For earlier years you can find entries here:
 * 2025-09-30 (tue)
     * Merged https://github.com/FasterXML/jackson/pull/295 -- Jackson 3 Migration Guide, start
     * Merged https://github.com/FasterXML/jackson-databind/pull/5328 -- Undeprecate SerializationFeature.WRITE_EMPTY_JSON_ARRAYS
+
+### October
+
+* 2025-10-02 (thu): Merged https://github.com/FasterXML/jackson-databind/pull/5327 -- test for [databind#5312]
