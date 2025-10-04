@@ -494,3 +494,5 @@ For earlier years you can find entries here:
 * 2025-10-02 (thu): Merged https://github.com/FasterXML/jackson-databind/pull/5327 -- test for [databind#5312]
 * 2025-10-03 (fri)
     * Implemented https://github.com/FasterXML/jackson-core/issues/1480 -- JsonGenerator.getPrettyPrinter()
+    * Jackson 3.0.0 GA Release! (https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.0)
+    * Work on https://github.com/FasterXML/jackson/blob/main/jackson3/MIGRATING_TO_JACKSON_3.md
