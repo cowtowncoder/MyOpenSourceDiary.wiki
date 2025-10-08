@@ -499,3 +499,4 @@ For earlier years you can find entries here:
 * 2025-10-06 (mon): Merged https://github.com/ning/compress/pull/54 -- add bounds check for Unsafe encoders
 * 2025-10-08 (wed)
     * Merged https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/57 -- Jakarta-RS Providers 3.0 class names
+    * Merged https://github.com/FasterXML/jackson-jaxrs-providers/pull/220 -- JAX-RS Providers 3.0 class names
