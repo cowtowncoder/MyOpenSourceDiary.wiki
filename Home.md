@@ -496,3 +496,6 @@ For earlier years you can find entries here:
     * Implemented https://github.com/FasterXML/jackson-core/issues/1480 -- JsonGenerator.getPrettyPrinter()
     * Jackson 3.0.0 GA Release! (https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.0)
     * Work on https://github.com/FasterXML/jackson/blob/main/jackson3/MIGRATING_TO_JACKSON_3.md
+* 2025-10-06 (mon): Merged https://github.com/ning/compress/pull/54 -- add bounds check for Unsafe encoders
+* 2025-10-08 (wed)
+    * Merged https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/57 -- Jakarta-RS Providers 3.0 class names
