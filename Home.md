@@ -500,3 +500,5 @@ For earlier years you can find entries here:
 * 2025-10-08 (wed)
     * Merged https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/57 -- Jakarta-RS Providers 3.0 class names
     * Merged https://github.com/FasterXML/jackson-jaxrs-providers/pull/220 -- JAX-RS Providers 3.0 class names
+* 2025-10-10 (fri)
+    * Merged https://github.com/FasterXML/oss-parent/pull/218 -- Add `version.plugin.failsafe`; released v73
