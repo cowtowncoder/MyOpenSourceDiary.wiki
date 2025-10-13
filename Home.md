@@ -502,3 +502,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-jaxrs-providers/pull/220 -- JAX-RS Providers 3.0 class names
 * 2025-10-10 (fri): Merged https://github.com/FasterXML/oss-parent/pull/218 -- Add `version.plugin.failsafe`; released v73
 * 2025-10-11 (sat): Merged https://github.com/FasterXML/jackson-databind/pull/5341 -- Fix for JsonNode to short/byte coercion
+* 2025-10-12 (sun): Fixed https://github.com/FasterXML/jackson-databind/issues/5344 -- EOF for `JsonParser.readValueAs()`
