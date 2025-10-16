@@ -504,4 +504,7 @@ For earlier years you can find entries here:
 * 2025-10-11 (sat): Merged https://github.com/FasterXML/jackson-databind/pull/5341 -- Fix for JsonNode to short/byte coercion
 * 2025-10-12 (sun): Fixed https://github.com/FasterXML/jackson-databind/issues/5344 -- EOF for `JsonParser.readValueAs()`
 * 2025-10-14 (tue): Merged https://github.com/FasterXML/jackson-databind/pull/5348 -- flaky `@JsonAnyGetter` tests
-* 2025-10-15 (wed): Merged https://github.com/FasterXML/jackson-databind/pull/5346 -- failing tests for [databind#5342]
+* 2025-10-15 (wed)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5346 -- failing tests for [databind#5342]
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5349 -- Fix [databind#5335], Optional behavior change
+* 2025-10-16 (thu): Merged  https://github.com/FasterXML/jackson-datatypes-collections/pull/202 -- minor pre-PR Guava type modifier change
