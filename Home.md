@@ -512,3 +512,4 @@ For earlier years you can find entries here:
 * 2025-10-20 (mon): Merged https://github.com/FasterXML/jackson-jr/pull/207 -- fix for Record-with-annotations deser issues
 * 2025-10-21 (tue)
     * https://github.com/FasterXML/jackson-databind/pull/5360 -- Test repro for [databind#5355]
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5359 -- test flakiness fix
