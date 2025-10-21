@@ -509,5 +509,6 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/5349 -- Fix [databind#5335], Optional behavior change
 * 2025-10-16 (thu): Merged  https://github.com/FasterXML/jackson-datatypes-collections/pull/202 -- minor pre-PR Guava type modifier change
 * 2025-10-19 (sun): Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/195 -- Guava RangeMaps
-* 2025-10-20 (mon):
-    * Merged https://github.com/FasterXML/jackson-jr/pull/207 -- fix for Record-with-annotations deser issues
+* 2025-10-20 (mon): Merged https://github.com/FasterXML/jackson-jr/pull/207 -- fix for Record-with-annotations deser issues
+* 2025-10-21 (tue)
+    * https://github.com/FasterXML/jackson-databind/pull/5360 -- Test repro for [databind#5355]
