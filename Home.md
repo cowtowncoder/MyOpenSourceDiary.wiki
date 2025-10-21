@@ -513,3 +513,4 @@ For earlier years you can find entries here:
 * 2025-10-21 (tue)
     * https://github.com/FasterXML/jackson-databind/pull/5360 -- Test repro for [databind#5355]
     * Merged https://github.com/FasterXML/jackson-databind/pull/5359 -- test flakiness fix
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5357 -- fix for [databind#5354] CGLIB filtering
