@@ -514,3 +514,5 @@ For earlier years you can find entries here:
     * https://github.com/FasterXML/jackson-databind/pull/5360 -- Test repro for [databind#5355]
     * Merged https://github.com/FasterXML/jackson-databind/pull/5359 -- test flakiness fix
     * Merged https://github.com/FasterXML/jackson-databind/pull/5357 -- fix for [databind#5354] CGLIB filtering
+* 2025-10-22 (wed)
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/619 -- CBORMapper.isEnabled(CBORReadFeature) (etc)
