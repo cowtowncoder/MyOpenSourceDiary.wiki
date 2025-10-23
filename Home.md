@@ -517,3 +517,4 @@ For earlier years you can find entries here:
 * 2025-10-22 (wed)
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/619 -- CBORMapper.isEnabled(CBORReadFeature) (etc)
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/780 -- XmlMapper.isEnabled(...)
+    * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/581 -- CsvMapper.isEnabled(...) (etc)
