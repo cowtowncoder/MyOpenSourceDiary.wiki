@@ -520,3 +520,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/581 -- CsvMapper.isEnabled(...) (etc)
 * 2025-10-24 (fri)
     * Added test for https://github.com/FasterXML/jackson-modules-base/issues/314 -- Afterburner 3.0 fail
+    * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/76 -- Joda-Money, `@JodaMoney` overrides
