@@ -521,5 +521,6 @@ For earlier years you can find entries here:
 * 2025-10-24 (fri)
     * Added test for https://github.com/FasterXML/jackson-modules-base/issues/314 -- Afterburner 3.0 fail
     * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/76 -- Joda-Money, `@JodaMoney` overrides
-* 2024-10-25 (sat)
-    * Implemented https://github.com/FasterXML/jackson-databind/issues/5350 -- configurable "null or absent" for `java.util.Optional`
+* 2024-10-25 (sat): Implemented https://github.com/FasterXML/jackson-databind/issues/5350 -- configurable "null or absent" for `java.util.Optional`
+* 2024-10-26 (sun)
+    * Fixed https://github.com/FasterXML/jackson-jr/issues/210 -- `boolean[]`, `short[]`, `float[]` deser support -- with Claude Code
