@@ -527,3 +527,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/598 -- protobuf state -- with Claude Code
 * 2025-10-27 (mon)
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/599 -- CBOR string-re skip -- with Claude Code
+    * Fixed https://github.com/FasterXML/jackson-modules-base/issues/317 -- ByteBuddy dep update
