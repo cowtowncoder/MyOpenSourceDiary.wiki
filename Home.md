@@ -524,3 +524,4 @@ For earlier years you can find entries here:
 * 2024-10-25 (sat): Implemented https://github.com/FasterXML/jackson-databind/issues/5350 -- configurable "null or absent" for `java.util.Optional`
 * 2024-10-26 (sun)
     * Fixed https://github.com/FasterXML/jackson-jr/issues/210 -- `boolean[]`, `short[]`, `float[]` deser support -- with Claude Code
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/598 -- protobuf state -- with Claude Code
