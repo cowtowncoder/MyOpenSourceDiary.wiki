@@ -529,3 +529,7 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/599 -- CBOR string-re skip -- with Claude Code
     * Fixed https://github.com/FasterXML/jackson-modules-base/issues/317 -- ByteBuddy dep update
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/114 -- XmlMapper, strict-dup-detection
+* 2025-10-28 (tue): Jackson 2.18.5 release
+* 2025-10-29 (wed): Jackson 2.19.3 release
+* 2025-10-30 (thu):
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/629 -- IonObjectMapper throws IOException
