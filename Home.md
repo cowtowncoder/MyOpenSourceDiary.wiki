@@ -540,5 +540,7 @@ For earlier years you can find entries here:
 * 2025-10-31 (fri) -- Halloween!
     * Fixed https://github.com/FasterXML/jackson-core/issues/1491 -- PropertyNameMatcher -- with Claude
          * PR: https://github.com/FasterXML/jackson-core/pull/1492
-    * Fixed https://github.com/FasterXML/jackson-modules-base/issues/316 -- MrBean, byte-buddy-shading -- with Claude
+    * Fixed https://github.com/FasterXML/jackson-modules-base/issues/316 -- MrBean, fix byte-buddy-shading -- with Claude
          * PR: https://github.com/FasterXML/jackson-modules-base/pull/321
+    * Fixed https://github.com/FasterXML/jackson-modules-base/issues/320 -- MrBean, remove byte-buddy-shading -- with Claude
+         * PR: https://github.com/FasterXML/jackson-modules-base/pull/322
