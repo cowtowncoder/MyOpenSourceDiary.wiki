@@ -537,3 +537,6 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/629 -- IonObjectMapper throws IOException
     * Fixed https://github.com/FasterXML/jackson-core/issues/1180 -- JsonLocation -- with Claude
          * PR: https://github.com/FasterXML/jackson-core/pull/1490
+* 2025-10-31 (fri) -- Halloween!
+    * Fixed https://github.com/FasterXML/jackson-core/issues/1491 -- PropertyNameMatcher -- with Claude
+         * PR: https://github.com/FasterXML/jackson-core/pull/1492
