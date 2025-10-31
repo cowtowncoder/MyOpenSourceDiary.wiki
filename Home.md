@@ -532,4 +532,7 @@ For earlier years you can find entries here:
 * 2025-10-28 (tue): Jackson 2.18.5 release
 * 2025-10-29 (wed): Jackson 2.19.3 release
 * 2025-10-30 (thu):
+    * Jackson 2.20.1 release
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/629 -- IonObjectMapper throws IOException
+    * Fixed https://github.com/FasterXML/jackson-core/issues/1180 -- JsonLocation -- with Claude
+         * PR: https://github.com/FasterXML/jackson-core/pull/1490
