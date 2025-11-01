@@ -544,3 +544,8 @@ For earlier years you can find entries here:
          * PR: https://github.com/FasterXML/jackson-modules-base/pull/321
     * Fixed https://github.com/FasterXML/jackson-modules-base/issues/320 -- MrBean, remove byte-buddy-shading -- with Claude
          * PR: https://github.com/FasterXML/jackson-modules-base/pull/322
+
+### November
+
+* 2025-11-01 (sat)
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/628 -- pom.xml deps to jackson-core
