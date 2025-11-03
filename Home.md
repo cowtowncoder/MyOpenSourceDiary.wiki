@@ -553,3 +553,4 @@ For earlier years you can find entries here:
         * PR: https://github.com/FasterXML/jackson-core/pull/1494
     * Fixed https://github.com/FasterXML/jackson-core/issues/708 -- FilteringDelegate, empty array -- with Claude
         * PR: https://github.com/FasterXML/jackson-core/pull/1495
+    * Merged https://github.com/FasterXML/jackson-core/pull/1497 -- add failing tests for [core#1418]
