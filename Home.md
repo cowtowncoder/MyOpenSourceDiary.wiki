@@ -551,3 +551,5 @@ For earlier years you can find entries here:
 * 2025-11-02 (sun):
     * Fixed https://github.com/FasterXML/jackson-core/issues/363 -- UTF-8 surrogate chars, should fail -- with Claude
         * PR: https://github.com/FasterXML/jackson-core/pull/1494
+    * Fixed https://github.com/FasterXML/jackson-core/issues/708 -- FilteringDelegate, empty array -- with Claude
+        * PR: https://github.com/FasterXML/jackson-core/pull/1495
