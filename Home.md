@@ -558,3 +558,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-core/issues/1498 -- FDP Shading def -- with Claude
         * PR: https://github.com/FasterXML/jackson-core/pull/1501
     * Merged https://github.com/FasterXML/jackson-core/pull/1500 -- Fix for UTF-8 surrogate writing -- with Claude
+* 2025-11-04 (tue)
+    * Merged https://github.com/FasterXML/jackson-datatype-hibernate/pull/190 -- Hibernate 3.x versions!
