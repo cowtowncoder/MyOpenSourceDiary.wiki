@@ -548,9 +548,11 @@ For earlier years you can find entries here:
 ### November
 
 * 2025-11-01 (sat): Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/628 -- pom.xml deps to jackson-core
-* 2025-11-02 (sun):
+* 2025-11-02 (sun)
     * Fixed https://github.com/FasterXML/jackson-core/issues/363 -- UTF-8 surrogate chars, should fail -- with Claude
         * PR: https://github.com/FasterXML/jackson-core/pull/1494
     * Fixed https://github.com/FasterXML/jackson-core/issues/708 -- FilteringDelegate, empty array -- with Claude
         * PR: https://github.com/FasterXML/jackson-core/pull/1495
     * Merged https://github.com/FasterXML/jackson-core/pull/1497 -- add failing tests for [core#1418]
+* 2025-11-03 (mon)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1500 -- Fix for UTF-8 surrogate writing -- with Claude
