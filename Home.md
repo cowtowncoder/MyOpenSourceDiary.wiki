@@ -562,3 +562,4 @@ For earlier years you can find entries here:
 * 2025-11-05 (wed)
     * Merged https://github.com/FasterXML/jackson-bom/issues/114 -- hibernate 3.x versions added
     * Updated Hib5-jakarta/Hib6/Hib7 to full JPMS
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5203 -- EnumSet deserialization, `null`s
