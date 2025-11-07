@@ -568,3 +568,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-core/issues/1506 -- Async parser, root spaces
     * Fixed https://github.com/FasterXML/jackson-core/issues/784 -- Leading plus sign -- with Claude
         * PR: https://github.com/FasterXML/jackson-core/pull/1508
+* 2025-11-07 (fri)
+    * Merged https://github.com/FasterXML/jackson-datatype-hibernate/pull/196 -- Hibernate 3.x, SPI file rename
