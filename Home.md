@@ -563,3 +563,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-bom/issues/114 -- hibernate 3.x versions added
     * Updated Hib5-jakarta/Hib6/Hib7 to full JPMS
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5203 -- EnumSet deserialization, `null`s
+* 2025-11-06 (thu)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1503 -- IT for [core#1498] (shading of FDP)
