@@ -566,3 +566,5 @@ For earlier years you can find entries here:
 * 2025-11-06 (thu)
     * Merged https://github.com/FasterXML/jackson-core/pull/1503 -- IT for [core#1498] (shading of FDP)
     * Fixed https://github.com/FasterXML/jackson-core/issues/1506 -- Async parser, root spaces
+    * Fixed https://github.com/FasterXML/jackson-core/issues/784 -- Leading plus sign -- with Claude
+        * PR: https://github.com/FasterXML/jackson-core/pull/1508
