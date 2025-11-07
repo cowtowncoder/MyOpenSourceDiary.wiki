@@ -565,3 +565,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5203 -- EnumSet deserialization, `null`s
 * 2025-11-06 (thu)
     * Merged https://github.com/FasterXML/jackson-core/pull/1503 -- IT for [core#1498] (shading of FDP)
+    * Fixed https://github.com/FasterXML/jackson-core/issues/1506 -- Async parser, root spaces
