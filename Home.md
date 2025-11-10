@@ -572,3 +572,5 @@ For earlier years you can find entries here:
     * Jackson 3.0.2 release!!!
     * Merged https://github.com/FasterXML/jackson-datatype-hibernate/pull/196 -- Hibernate 3.x, SPI file rename
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/635 -- avro 1.11.5 upgrade
+* 2025-11-09 (sun)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5385 -- deprecated method removal
