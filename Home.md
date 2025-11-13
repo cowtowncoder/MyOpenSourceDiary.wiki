@@ -576,7 +576,7 @@ For earlier years you can find entries here:
 * 2025-11-11 (tue)
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/10 -- CSV, arrays, nulls -- with Claude
         * PR: https://github.com/FasterXML/jackson-dataformats-text/pull/585
-    * YAML -- Empty Doc as Empty Object -- with Claude
-        * PR: 
+    * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/154 -- Empty Doc as Empty Object -- with Claude
+        * PR: https://github.com/FasterXML/jackson-dataformats-text/pull/587
 * 2025-11-12 (wed)
     * Merged fix for https://github.com/FasterXML/jackson-annotations/issues/320 -- `@JsonFormat.radix`
