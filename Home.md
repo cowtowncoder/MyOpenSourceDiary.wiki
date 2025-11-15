@@ -580,5 +580,7 @@ For earlier years you can find entries here:
         * PR: https://github.com/FasterXML/jackson-dataformats-text/pull/587
 * 2025-11-12 (wed)
     * Merged fix for https://github.com/FasterXML/jackson-annotations/issues/320 -- `@JsonFormat.radix`
-* 2025-11-13 (thu)
-    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/1381 -- `@JacksonInject`, inject-only/useInput
+* 2025-11-13 (thu): Merged fix for https://github.com/FasterXML/jackson-databind/issues/1381 -- `@JacksonInject`, inject-only/useInput
+* 2025-11-14 (fri):
+    * Post-merge fixing for [databind#1381] ^^^
+    * Marked https://github.com/FasterXML/jackson-databind/issues/2465 as fixed in 3.0.0 (was fixed just not noted)
