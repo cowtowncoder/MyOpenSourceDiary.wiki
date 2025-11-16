@@ -587,3 +587,5 @@ For earlier years you can find entries here:
 * 2025-11-15 (sat)
     * FINALLY fixed https://github.com/FasterXML/jackson-core/issues/1418 -- empty Array filtering -- with Claude
         * PR: https://github.com/FasterXML/jackson-core/pull/1509
+* 2025-11-16 (sun)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5361 -- SBOM publishing
