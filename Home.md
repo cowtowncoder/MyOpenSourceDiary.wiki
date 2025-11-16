@@ -581,6 +581,9 @@ For earlier years you can find entries here:
 * 2025-11-12 (wed)
     * Merged fix for https://github.com/FasterXML/jackson-annotations/issues/320 -- `@JsonFormat.radix`
 * 2025-11-13 (thu): Merged fix for https://github.com/FasterXML/jackson-databind/issues/1381 -- `@JacksonInject`, inject-only/useInput
-* 2025-11-14 (fri):
+* 2025-11-14 (fri)
     * Post-merge fixing for [databind#1381] ^^^
     * Marked https://github.com/FasterXML/jackson-databind/issues/2465 as fixed in 3.0.0 (was fixed just not noted)
+* 2025-11-15 (sat)
+    * FINALLY fixed https://github.com/FasterXML/jackson-core/issues/1418 -- empty Array filtering -- with Claude
+        * PR: https://github.com/FasterXML/jackson-core/pull/1509
