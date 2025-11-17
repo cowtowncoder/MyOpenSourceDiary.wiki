@@ -593,3 +593,5 @@ For earlier years you can find entries here:
         * PR: https://github.com/FasterXML/jackson-modules-java8/pull/378
     * Marked https://github.com/FasterXML/jackson-modules-java8/issues/228 as fixed (usage error)
     * Marked https://github.com/FasterXML/jackson-modules-java8/issues/307 as fixed, update release notes.
+    * Fixed https://github.com/FasterXML/jackson-modules-java8/issues/376 -- custom formatter -- with (heavily-modified) Claude
+        * PR: https://github.com/FasterXML/jackson-modules-java8/pull/379
