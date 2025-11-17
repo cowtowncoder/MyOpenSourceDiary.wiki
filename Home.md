@@ -591,3 +591,4 @@ For earlier years you can find entries here:
 * 2025-11-17 (mon):
     * Fixed https://github.com/FasterXML/jackson-modules-java8/issues/359 -- negative fractions, Instant -- with Claude
         * PR: https://github.com/FasterXML/jackson-modules-java8/pull/378
+    * Mark https://github.com/FasterXML/jackson-modules-java8/issues/307 as fixed, update release notes.
