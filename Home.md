@@ -603,3 +603,4 @@ For earlier years you can find entries here:
         * PR: https://github.com/FasterXML/jackson-databind/pull/5410
 * 2025-11-20 (thu)
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/590 -- Snakeyaml-engine 3.0.1
+    * Marked https://github.com/FasterXML/jackson-dataformats-text/issues/568 as fixed -- Block write for "\n"
