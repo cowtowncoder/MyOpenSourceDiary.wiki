@@ -601,3 +601,5 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5407 -- Jackson 3 `JsonNode#required(java.lang.String)` throws `JsonNodeException` different from JavaDoc
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5398 -- Ignore + Rename -- with Claude
         * PR: https://github.com/FasterXML/jackson-databind/pull/5410
+* 2025-11-20 (thu)
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/590 -- Snakeyaml-engine 3.0.1
