@@ -596,4 +596,6 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-modules-java8/issues/376 -- custom formatter -- with (heavily-modified) Claude
         * PR: https://github.com/FasterXML/jackson-modules-java8/pull/379
 * 2025-11-18 (tue): Merged fix for https://github.com/FasterXML/jackson-databind/issues/5393 -- `@JsonAnyGetter`, schema props
-* 2025-11-19 (wed): Merged https://github.com/FasterXML/jackson-databind/pull/5402 -- Fix for `null` switching for `@JsonCreator` factory method
+* 2025-11-19 (wed)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5402 -- Fix for `null` switching for `@JsonCreator` factory method
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5407 -- Jackson 3 `JsonNode#required(java.lang.String)` throws `JsonNodeException` different from JavaDoc
