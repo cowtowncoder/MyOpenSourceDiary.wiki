@@ -599,3 +599,5 @@ For earlier years you can find entries here:
 * 2025-11-19 (wed)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5402 -- Fix for `null` switching for `@JsonCreator` factory method
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5407 -- Jackson 3 `JsonNode#required(java.lang.String)` throws `JsonNodeException` different from JavaDoc
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5398 -- Ignore + Rename -- with Claude
+        * PR: https://github.com/FasterXML/jackson-databind/pull/5410
