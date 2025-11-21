@@ -605,3 +605,5 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/590 -- Snakeyaml-engine 3.0.1
     * Marked https://github.com/FasterXML/jackson-dataformats-text/issues/568 as fixed -- Block write for "\n"
     * Merged https://github.com/FasterXML/jackson/pull/319 -- Migration Guide update
+* 2025-11-21 (fri) -- Beaujolais Nouveau Party 2025!!!
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5414 -- NPE for `AnnotationMember.annotations()`
