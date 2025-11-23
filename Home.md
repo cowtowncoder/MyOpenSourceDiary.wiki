@@ -608,4 +608,5 @@ For earlier years you can find entries here:
 * 2025-11-21 (fri) -- Beaujolais Nouveau Party 2025!!!
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5414 -- NPE for `AnnotationMember.annotations()`
 * 2025-11-22 (sat)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5413 -- Object Ids with `Object[]`
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5416 -- Proxies/annotations, Jackson 3
