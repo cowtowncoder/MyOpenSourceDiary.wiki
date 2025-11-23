@@ -607,3 +607,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson/pull/319 -- Migration Guide update
 * 2025-11-21 (fri) -- Beaujolais Nouveau Party 2025!!!
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5414 -- NPE for `AnnotationMember.annotations()`
+* 2025-11-22 (sat)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5416 -- Proxies/annotations, Jackson 3
