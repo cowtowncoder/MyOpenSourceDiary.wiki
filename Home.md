@@ -612,3 +612,4 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5416 -- Proxies/annotations, Jackson 3
 * 2025-11-24 (mon)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5425 -- backport of [databind#5413] from above
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/1196 -- Error-collecting reads
