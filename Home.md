@@ -614,3 +614,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/5425 -- backport of [databind#5413] from above
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/1196 -- Error-collecting reads
     * Implemented https://github.com/FasterXML/jackson-databind/issues/1981 -- `ContainerNode.remove(JsonPointer)`
+* 2025-11-25 (tue)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5368 -- `TokenBuffer`, `ObjectMapper.convertValue()`
