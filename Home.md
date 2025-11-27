@@ -618,3 +618,5 @@ For earlier years you can find entries here:
 * 2025-11-26 (wed)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4629 -- Records, `@JsonIgnoreProperties`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5432 -- Jackson, Enums-as-key, `@JsonProperty`
+* 2025-11-27 (thu) -- Thanksgiving & Turkey Trot!
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5438 -- 3.1, Major Enum serialization refactoring
