@@ -621,3 +621,4 @@ For earlier years you can find entries here:
 * 2025-11-27 (thu) -- Thanksgiving & Turkey Trot!
     * Merged https://github.com/FasterXML/jackson-databind/pull/5438 -- 3.1, Major Enum serialization refactoring
     * Merged https://github.com/FasterXML/jackson-core/pull/1512 -- Number-parsing fix for UTF8DataInputJsonParser
+    * Fixed https://github.com/FasterXML/jackson-modules-base/issues/323 -- bring back SPI metadata
