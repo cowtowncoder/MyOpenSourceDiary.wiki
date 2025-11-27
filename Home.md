@@ -617,3 +617,4 @@ For earlier years you can find entries here:
 * 2025-11-25 (tue): Merged fix for https://github.com/FasterXML/jackson-databind/issues/5368 -- `TokenBuffer`, `ObjectMapper.convertValue()`
 * 2025-11-26 (wed)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4629 -- Records, `@JsonIgnoreProperties`
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5432 -- Jackson, Enums-as-key, `@JsonProperty`
