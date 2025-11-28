@@ -622,3 +622,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/5438 -- 3.1, Major Enum serialization refactoring
     * Merged https://github.com/FasterXML/jackson-core/pull/1512 -- Number-parsing fix for UTF8DataInputJsonParser
     * Fixed https://github.com/FasterXML/jackson-modules-base/issues/323 -- bring back SPI metadata
+    * Fixed https://github.com/FasterXML/jackson-datatypes-collections/issues/205 -- bring back SPI metadata
