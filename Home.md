@@ -626,3 +626,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-datatypes-misc/issues/78 -- bring back SPI metadata
 * 2025-11-29 (sat)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5443 -- ObjectMapper.readValue() final removal
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5444 -- fixes 2 `BeanDeserializer` buffering issues
