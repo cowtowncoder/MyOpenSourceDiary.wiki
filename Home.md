@@ -629,5 +629,7 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/5444 -- fixes 2 `BeanDeserializer` buffering issues
 * 2025-11-30 (sun)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5446 -- test improvement for Maps, `@JsonFormat(shape=)`
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5448 -- `BeanDeserializer` clean up
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5449 -- More `BeanDeserializer` clean up
 
 ### December
