@@ -633,3 +633,6 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/5449 -- More `BeanDeserializer` clean up
 
 ### December
+
+* 2025-12-01 (mon)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5456 -- minor config change wrt Jackson 2.x/3.x
