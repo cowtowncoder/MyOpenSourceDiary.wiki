@@ -641,3 +641,5 @@ For earlier years you can find entries here:
 * 2025-12-03 (wed)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5115 -- Record, `@JsonUnwrapped`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5184 -- Record, "getValue()", `@JsonIgnore`
+* 2025-12-04 (thu)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5468 -- Javadoc fixes
