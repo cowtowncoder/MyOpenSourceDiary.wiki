@@ -638,3 +638,5 @@ For earlier years you can find entries here:
 * 2025-12-02 (tue)
     * Merged https://github.com/FasterXML/jackson-core/pull/1514 -- Config for Jackson 2.x settings
     * Merged https://github.com/FasterXML/jackson-databind/pull/5460 -- Fix Kotlin/308 regression
+* 2025-12-03 (wed)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5184 -- Record, "getValue()", `@JsonIgnore`
