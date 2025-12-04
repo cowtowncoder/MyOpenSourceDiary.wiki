@@ -637,3 +637,4 @@ For earlier years you can find entries here:
 * 2025-12-01 (mon): Merged https://github.com/FasterXML/jackson-databind/pull/5456 -- minor config change wrt Jackson 2.x/3.x
 * 2025-12-02 (tue)
     * Merged https://github.com/FasterXML/jackson-core/pull/1514 -- Config for Jackson 2.x settings
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5460 -- Fix Kotlin/308 regression
