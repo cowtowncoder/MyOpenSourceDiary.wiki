@@ -645,3 +645,4 @@ For earlier years you can find entries here:
 * 2025-12-05 (fri):
     * Merged fix for https://github.com/cowtowncoder/java-uuid-generator/issues/124 -- UUID entropy carry-over fix
         * Took almost 1 year to approve, not great
+    * Merged https://github.com/FasterXML/java-classmate/pull/109 -- fix CI wrt JDK 21
