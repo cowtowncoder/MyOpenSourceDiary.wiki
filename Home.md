@@ -644,6 +644,7 @@ For earlier years you can find entries here:
 * 2025-12-04 (thu): Merged https://github.com/FasterXML/jackson-databind/pull/5468 -- Javadoc fixes
 * 2025-12-05 (fri):
     * Merged fix for https://github.com/cowtowncoder/java-uuid-generator/issues/124 -- UUID entropy carry-over fix
-        * Took almost 1 year to approve, not great
+        * Took almost 1 year to approve, not great (better late than never?)
     * Merged https://github.com/FasterXML/java-classmate/pull/109 -- fix CI wrt JDK 21
     * Fixed https://github.com/FasterXML/java-classmate/issues/76 -- make `GenericType` wrapper not `java.lang.reflect.Type`
+    * Merged https://github.com/FasterXML/jackson-annotations/pull/325 -- `@JsonDeserializeAs`, `@JsonSerializeAs`
