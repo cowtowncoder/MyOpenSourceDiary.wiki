@@ -642,9 +642,12 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5115 -- Record, `@JsonUnwrapped`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5184 -- Record, "getValue()", `@JsonIgnore`
 * 2025-12-04 (thu): Merged https://github.com/FasterXML/jackson-databind/pull/5468 -- Javadoc fixes
-* 2025-12-05 (fri):
+* 2025-12-05 (fri)
     * Merged fix for https://github.com/cowtowncoder/java-uuid-generator/issues/124 -- UUID entropy carry-over fix
         * Took almost 1 year to approve, not great (better late than never?)
     * Merged https://github.com/FasterXML/java-classmate/pull/109 -- fix CI wrt JDK 21
     * Fixed https://github.com/FasterXML/java-classmate/issues/76 -- make `GenericType` wrapper not `java.lang.reflect.Type`
     * Merged https://github.com/FasterXML/jackson-annotations/pull/325 -- `@JsonDeserializeAs`, `@JsonSerializeAs`
+* 2025-12-06 (sat): Electric Cookie Run!
+* 2025-12-07 (sun)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/1654 -- "no type info" override
