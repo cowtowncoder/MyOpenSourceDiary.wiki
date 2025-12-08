@@ -651,3 +651,4 @@ For earlier years you can find entries here:
 * 2025-12-06 (sat): Electric Cookie Run!
 * 2025-12-07 (sun)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/1654 -- "no type info" override
+    * Fixed https://github.com/FasterXML/jackson-annotations/issues/326 -- Add `JsonTypeInfo.As.NOTHING`
