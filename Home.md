@@ -657,3 +657,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5481 -- Modules, MapperBuilder, saveState
 * 2025-12-09 (tue)
     * Implemented https://github.com/FasterXML/jackson-databind/issues/5475 -- Support `@JsonDeserializeAs`
+    * Implemented https://github.com/FasterXML/jackson-databind/issues/5476 -- Support `@JsonSerializeAs`
+
