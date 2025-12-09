@@ -648,7 +648,9 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/java-classmate/pull/109 -- fix CI wrt JDK 21
     * Fixed https://github.com/FasterXML/java-classmate/issues/76 -- make `GenericType` wrapper not `java.lang.reflect.Type`
     * Merged https://github.com/FasterXML/jackson-annotations/pull/325 -- `@JsonDeserializeAs`, `@JsonSerializeAs`
-* 2025-12-06 (sat): Electric Cookie Run!
+* 2025-12-06 (sat): Electric Cookie Run! / Finnish Independence Day
 * 2025-12-07 (sun)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/1654 -- "no type info" override
     * Fixed https://github.com/FasterXML/jackson-annotations/issues/326 -- Add `JsonTypeInfo.As.NOTHING`
+* 2025-12-08 (mon)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5482 -- follow up to [databind#1654] fix
