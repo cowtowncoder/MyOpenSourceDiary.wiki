@@ -658,4 +658,4 @@ For earlier years you can find entries here:
 * 2025-12-09 (tue)
     * Implemented https://github.com/FasterXML/jackson-databind/issues/5475 -- Support `@JsonDeserializeAs`
     * Implemented https://github.com/FasterXML/jackson-databind/issues/5476 -- Support `@JsonSerializeAs`
-
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5489 -- Code coverage, badges for 3.x PRs
