@@ -659,3 +659,5 @@ For earlier years you can find entries here:
     * Implemented https://github.com/FasterXML/jackson-databind/issues/5475 -- Support `@JsonDeserializeAs`
     * Implemented https://github.com/FasterXML/jackson-databind/issues/5476 -- Support `@JsonSerializeAs`
     * Merged https://github.com/FasterXML/jackson-databind/pull/5489 -- Code coverage, badges for 3.x PRs
+* 2025-12-11 (thu)
+    * Fixed https://github.com/FasterXML/jackson-core/issues/1517 -- test module opens warning
