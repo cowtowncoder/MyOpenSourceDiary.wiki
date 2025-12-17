@@ -663,5 +663,6 @@ For earlier years you can find entries here:
 * 2025-12-12 (fri)
     * Merged https://github.com/FasterXML/jackson-core/pull/1528 -- TokenStreamFactory, createNonBlocking, signature bug
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5405 -- `Map`, shape override
-* 2025-12-15 (mon)
-    * Merged https://github.com/FasterXML/jackson-databind/pull/5493 -- `DeserializationProblemHandler.handleNullForPrimitives()`
+* 2025-12-15 (mon): Merged https://github.com/FasterXML/jackson-databind/pull/5493 -- `DeserializationProblemHandler.handleNullForPrimitives()`
+* 2025-12-16 (tue)
+    * Merged fix for https://github.com/FasterXML/jackson-dataformat-xml/issues/793 -- XML serialization context init, UUID serialization
