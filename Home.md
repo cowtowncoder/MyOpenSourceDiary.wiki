@@ -670,3 +670,4 @@ For earlier years you can find entries here:
 * 2025-12-17(wed)
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/596 -- port YAMLAnchor factory from 2.x to 3.x
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/479 -- CSV, strict quoting, linefeed.
+    * Merge fix for https://github.com/FasterXML/jackson-databind/issues/2686 -- Builder-based POJOs, back refs
