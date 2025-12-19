@@ -667,8 +667,10 @@ For earlier years you can find entries here:
 * 2025-12-16 (tue)
     * Merged fix for https://github.com/FasterXML/jackson-dataformat-xml/issues/793 -- XML serialization context init, UUID serialization
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/1516 -- Problem with multi-argument Creator with `@JsonBackReference` property
-* 2025-12-17(wed)
+* 2025-12-17 (wed)
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/596 -- port YAMLAnchor factory from 2.x to 3.x
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/479 -- CSV, strict quoting, linefeed.
     * Merge fix for https://github.com/FasterXML/jackson-databind/issues/2686 -- Builder-based POJOs, back refs
     * Fixed https://github.com/FasterXML/jackson-databind/issues/2438 -- Dups via Creator not Setter
+* 2025-12-19 (fri)
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/640 -- CBOR ASCII decode AIOOBE
