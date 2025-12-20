@@ -674,3 +674,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/2438 -- Dups via Creator not Setter
 * 2025-12-19 (fri)
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/640 -- CBOR ASCII decode AIOOBE
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/650 -- `@JsonUnwrapped` vs unknown properties
