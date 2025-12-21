@@ -675,3 +675,5 @@ For earlier years you can find entries here:
 * 2025-12-19 (fri)
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/640 -- CBOR ASCII decode AIOOBE
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/650 -- `@JsonUnwrapped` vs unknown properties
+* 2025-12-20 (sat)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5514 -- minor String optimization (concat instead of `String.format()`
