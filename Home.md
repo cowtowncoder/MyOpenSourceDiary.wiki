@@ -678,4 +678,5 @@ For earlier years you can find entries here:
 * 2025-12-20 (sat)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5514 -- minor String optimization (concat instead of `String.format()`
     * Merged https://github.com/ning/compress/pull/68 -- LZF bounds-checks
-
+* 2025-12-21 (sun)
+    * Merged impl for https://github.com/FasterXML/jackson-databind/issues/221 -- Alt Radix for Strings as number serialization
