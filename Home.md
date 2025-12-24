@@ -682,4 +682,4 @@ For earlier years you can find entries here:
 * 2025-12-22 (mon): Implemented https://github.com/FasterXML/jackson-databind/issues/5519 -- `java.time`, millisecond truncation -- with Claude
 * 2025-12-23 (tue)
     * Fixed https://github.com/FasterXML/java-classmate/issues/53 -- Raw type parameter handling (for `Comparable` f.ex)
-
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5528 -- Tree-backed generator, `writeNumber(String)`
