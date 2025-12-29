@@ -684,5 +684,7 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/java-classmate/issues/53 -- Raw type parameter handling (for `Comparable` f.ex)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5528 -- Tree-backed generator, `writeNumber(String)`
 * 2025-12-27 (sat): Released Java ClassMate 1.7.2 !!! (with 1 fix)
-* 2025-12-28 (sun)
+* 2025-12-28 (sun): My Birthday!
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5369 -- `@JsonInclude` for Collections
+* 2025-12-29 (mon)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5534 -- post-merge fix for ^^^ (wrt backwards-compatibility)
