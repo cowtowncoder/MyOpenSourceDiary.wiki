@@ -690,3 +690,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/5534 -- post-merge fix for ^^^ (wrt backwards-compatibility)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5522 -- `Collection`s, `JsonFormat.Feature` overrides via class annotations
     * Merged https://github.com/FasterXML/jackson-databind/pull/5507 -- defensive handling of missing `_assignGenerator`
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/1497 -- `@JsonUnwrapped`, `null` if no properties matched
