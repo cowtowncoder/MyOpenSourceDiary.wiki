@@ -691,3 +691,5 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5522 -- `Collection`s, `JsonFormat.Feature` overrides via class annotations
     * Merged https://github.com/FasterXML/jackson-databind/pull/5507 -- defensive handling of missing `_assignGenerator`
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/1497 -- `@JsonUnwrapped`, `null` if no properties matched
+* 2025-12-30 (tue)
+    * Merged https://github.com/FasterXML/jackson-modules-java8/pull/381 -- fix to `JavaTimeModule`
