@@ -20,4 +20,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/java-classmate/issues/117 -- SOE for raw recursive types
         * PR with Claude: https://github.com/FasterXML/java-classmate/pull/118
     * ClassMate 1.7.3 release with ^^^
+    * LZF 1.2.0 release
 
