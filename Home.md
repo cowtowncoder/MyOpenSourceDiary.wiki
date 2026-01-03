@@ -21,4 +21,5 @@ For earlier years you can find entries here:
         * PR with Claude: https://github.com/FasterXML/java-classmate/pull/118
     * ClassMate 1.7.3 release with ^^^
     * LZF 1.2.0 release
+* 2026-01-03 (sat):
 
