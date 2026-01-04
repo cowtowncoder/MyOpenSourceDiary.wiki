@@ -24,4 +24,5 @@ For earlier years you can find entries here:
 * 2026-01-03 (sat)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5537 -- `@JsonIdentityInfo`, unwrapped `Collection`s
     * Merged https://github.com/FasterXML/jackson-databind/pull/5541 -- `@JsonIdentityInfo`, unwrapped `Object[]`s
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5542 -- `ObjectReader.readValue()`, unresolved Object Id refs
 
