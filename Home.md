@@ -16,10 +16,12 @@ For earlier years you can find entries here:
 
 ### January
 
-* 2026-01-02 (fri): 
+* 2026-01-02 (fri) 
     * Fixed https://github.com/FasterXML/java-classmate/issues/117 -- SOE for raw recursive types
         * PR with Claude: https://github.com/FasterXML/java-classmate/pull/118
     * ClassMate 1.7.3 release with ^^^
     * LZF 1.2.0 release
-* 2026-01-03 (sat):
+* 2026-01-03 (sat)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5537 -- `@JsonIdentityInfo`, unwrapped `Collection`s
+
 
