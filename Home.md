@@ -23,5 +23,5 @@ For earlier years you can find entries here:
     * LZF 1.2.0 release
 * 2026-01-03 (sat)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5537 -- `@JsonIdentityInfo`, unwrapped `Collection`s
-
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5541 -- `@JsonIdentityInfo`, unwrapped `Object[]`s
 
