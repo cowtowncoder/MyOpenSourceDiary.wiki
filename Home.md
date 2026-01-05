@@ -26,5 +26,6 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/5541 -- `@JsonIdentityInfo`, unwrapped `Object[]`s
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5542 -- `ObjectReader.readValue()`, unresolved Object Id refs
     * Merged https://github.com/FasterXML/jackson-databind/pull/5536 -- `@JsonInclude.content` for Arrays too
-* 2026-01-04 (sun)
-    * Fixed https://github.com/FasterXML/jackson-databind/issues/5188 -- No Managed/Back refs for Record-valued properties
+* 2026-01-04 (sun): Fixed https://github.com/FasterXML/jackson-databind/issues/5188 -- No Managed/Back refs for Record-valued properties
+* 2026-01-05 (mon)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/1419 -- `Map.Entry` deser "as POJO", overrides
