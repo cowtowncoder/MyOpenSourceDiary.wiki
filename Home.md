@@ -29,3 +29,4 @@ For earlier years you can find entries here:
 * 2026-01-04 (sun): Fixed https://github.com/FasterXML/jackson-databind/issues/5188 -- No Managed/Back refs for Record-valued properties
 * 2026-01-05 (mon)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/1419 -- `Map.Entry` deser "as POJO", overrides
+    * Merged fix for https://github.com/FasterXML/jackson-jaxrs-providers/issues/226 -- New Ctors for sub-classes
