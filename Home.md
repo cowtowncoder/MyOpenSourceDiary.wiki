@@ -31,3 +31,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/1419 -- `Map.Entry` deser "as POJO", overrides
     * Merged fix for https://github.com/FasterXML/jackson-jaxrs-providers/issues/226 -- New Ctors for sub-classes
     * Merged https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/63 -- Same as ^^^ but for Jakarta-RS
+* 2026-01-07 (wed)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/1649 -- Map content inclusion
