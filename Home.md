@@ -33,4 +33,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/63 -- Same as ^^^ but for Jakarta-RS
 * 2026-01-07 (wed): Fixed https://github.com/FasterXML/jackson-databind/issues/1649 -- Map content inclusion
 * 2026-01-08 (thu)
-    * Implemented https://github.com/FasterXML/jackson-databind/issues/4708 -- Deduction PM, remove abstract types
+    * Implemented https://github.com/FasterXML/jackson-databind/issues/4708 -- Deduction PM, remove abstract types -- with Claude
+    * Implemented https://github.com/FasterXML/jackson-databind/issues/4277 -- Fail on POJO-as-Array, External-property -- with Claude
