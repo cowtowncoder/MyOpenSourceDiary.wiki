@@ -37,3 +37,4 @@ For earlier years you can find entries here:
     * Implemented https://github.com/FasterXML/jackson-databind/issues/4277 -- Fail on POJO-as-Array, External-property -- with Claude
 * 2026-01-09 (fri)
     * Fix https://github.com/FasterXML/jackson-databind/issues/4118 -- Wildcard type resolution -- with Claude
+    * Implement https://github.com/FasterXML/jackson-databind/issues/4157 -- Records, ignore "getXxx()" methods
