@@ -38,3 +38,9 @@ For earlier years you can find entries here:
 * 2026-01-09 (fri)
     * Fix https://github.com/FasterXML/jackson-databind/issues/4118 -- Wildcard type resolution -- with Claude
     * Implement https://github.com/FasterXML/jackson-databind/issues/4157 -- Records, ignore "getXxx()" methods
+* 2026-01-10 (sat)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/2580 -- 3.0 ext type id regression
+        * also fixes: https://github.com/FasterXML/jackson-databind/issues/1288
+        * also fixes: https://github.com/FasterXML/jackson-databind/issues/4742
+* 2026-01-11 (sun)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/2124 -- `null` for String-value from `[]` with legacy feature
