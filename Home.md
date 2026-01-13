@@ -46,3 +46,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/2124 -- `null` for String-value from `[]` with legacy feature
 * 2026-01-12 (mon)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5570 -- Wrapper type defaulting
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5575 -- Default ser/deser view for Mapper
