@@ -47,3 +47,5 @@ For earlier years you can find entries here:
 * 2026-01-12 (mon)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5570 -- Wrapper type defaulting
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5575 -- Default ser/deser view for Mapper
+* 2026-01-14 (wed)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5558 -- `NullNode`, defaulting
