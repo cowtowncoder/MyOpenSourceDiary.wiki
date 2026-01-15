@@ -49,4 +49,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5575 -- Default ser/deser view for Mapper
 * 2026-01-14 (wed)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5558 -- `NullNode`, defaulting
-    * Implemented https://github.com/FasterXML/jackson-databind/issues/5579 -- https://github.com/FasterXML/jackson-databind/issues/5579
+    * Implemented https://github.com/FasterXML/jackson-databind/issues/5579 -- Add `JsonNode.map()`
+    * Implemented https://github.com/FasterXML/jackson-databind/issues/5581 -- Add `JsonNode.nullAs()`/`.missingAs()`
