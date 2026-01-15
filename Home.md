@@ -58,3 +58,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5485 -- databind match for ^^^
     * Merged https://github.com/FasterXML/jackson-jr/pull/214 -- jackson-jr match for ^^^
     * Merged https://github.com/FasterXML/jackson-module-kotlin/pull/1090 -- Kotlin match for ^^^
+    * Merged https://github.com/FasterXML/jackson-module-scala/pull/791 -- Scala match for ^^^
