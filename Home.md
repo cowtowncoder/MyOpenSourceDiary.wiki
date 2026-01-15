@@ -53,3 +53,5 @@ For earlier years you can find entries here:
     * Implemented https://github.com/FasterXML/jackson-databind/issues/5581 -- Add `JsonNode.nullAs()`/`.missingAs()`
     * Implemented https://github.com/FasterXML/jackson-databind/issues/5583 -- Improve `asXxx()` method impls of `MissingNode`, `POJONode(null)`, to work like `NullNode`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5586 -- `ArrayNode` exception used
+* 2026-01-15 (thu)
+    * Fixed https://github.com/FasterXML/jackson-core/issues/1534 -- Type parameter for `TreeCodec`
