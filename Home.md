@@ -52,3 +52,4 @@ For earlier years you can find entries here:
     * Implemented https://github.com/FasterXML/jackson-databind/issues/5579 -- Add `JsonNode.map()`
     * Implemented https://github.com/FasterXML/jackson-databind/issues/5581 -- Add `JsonNode.nullAs()`/`.missingAs()`
     * Implemented https://github.com/FasterXML/jackson-databind/issues/5583 -- Improve `asXxx()` method impls of `MissingNode`, `POJONode(null)`, to work like `NullNode`
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5586 -- `ArrayNode` exception used
