@@ -59,3 +59,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-jr/pull/214 -- jackson-jr match for ^^^
     * Merged https://github.com/FasterXML/jackson-module-kotlin/pull/1090 -- Kotlin match for ^^^
     * Merged https://github.com/FasterXML/jackson-module-scala/pull/791 -- Scala match for ^^^
+* 2026-01-16 (fri): https://github.com/FasterXML/jackson-databind/issues/5568 -- Test coverage increase
+* 2026-01-17 (sat): Merged https://github.com/FasterXML/jackson-modules-base/pull/229 -- `jackson-module-spi-subtypes` module
