@@ -61,3 +61,6 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-module-scala/pull/791 -- Scala match for ^^^
 * 2026-01-16 (fri): https://github.com/FasterXML/jackson-databind/issues/5568 -- Test coverage increase
 * 2026-01-17 (sat): Merged https://github.com/FasterXML/jackson-modules-base/pull/229 -- `jackson-module-spi-subtypes` module
+* 2026-01-18 (sun): Jackson 2.21.0 release!
+* 2026-01-19 (mon) -- MLK day
+    * Jackson 2.20.2 release
