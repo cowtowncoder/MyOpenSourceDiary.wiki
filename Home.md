@@ -68,3 +68,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/604 -- `CsvParser` mutability
 * 2026-01-20 (tue)
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/579 -- Missing header columns
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/514 -- avro 1.12.1
