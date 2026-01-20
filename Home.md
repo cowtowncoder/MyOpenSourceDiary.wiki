@@ -65,3 +65,4 @@ For earlier years you can find entries here:
 * 2026-01-19 (mon) -- MLK day
     * Jackson 2.20.2 release
     * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/601 -- Reader should allow separating plain `nullValue` and quoted value `"nullValue"`
+    * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/604 -- `CsvParser` mutability
