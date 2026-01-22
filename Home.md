@@ -74,3 +74,4 @@ For earlier years you can find entries here:
 * 2026-01-21 (wed)
     * https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.0.4 release
     * Merged https://github.com/FasterXML/jackson-databind/pull/5595 -- FunctionalScalarDeserializer
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/2617 -- Converter with type annotations
