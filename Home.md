@@ -73,3 +73,4 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-module-jsonSchema/issues/166 -- JSON Schema module for Jackson 3(.1)
 * 2026-01-21 (wed)
     * https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.0.4 release
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5595 -- FunctionalScalarDeserializer
