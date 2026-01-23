@@ -77,3 +77,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/2617 -- Converter with type annotations
 * 2026-01-23 (fri)
     * Fixed https://github.com/FasterXML/jackson-datatypes-collections/issues/211 -- Accept-single-as-array for MultimapDeserializer
+    * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/157 -- Guava ImmutableInt/DoubleArray support for 2.22
