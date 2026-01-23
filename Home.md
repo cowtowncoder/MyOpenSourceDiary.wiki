@@ -75,3 +75,5 @@ For earlier years you can find entries here:
     * https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.0.4 release
     * Merged https://github.com/FasterXML/jackson-databind/pull/5595 -- FunctionalScalarDeserializer
     * Fixed https://github.com/FasterXML/jackson-databind/issues/2617 -- Converter with type annotations
+* 2026-01-23 (fri)
+    * Fixed https://github.com/FasterXML/jackson-datatypes-collections/issues/211 -- Accept-single-as-array for MultimapDeserializer
