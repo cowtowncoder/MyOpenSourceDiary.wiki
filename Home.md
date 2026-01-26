@@ -80,3 +80,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/157 -- Guava ImmutableInt/DoubleArray support for 2.22
     * Merged https://github.com/FasterXML/jackson-jaxrs-providers/pull/162 -- JAX-RS configurable match for empty Content-Type
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/2624 -- Override "withBuilder" with `@JsonDeserializer.builderPrefix`
+* 2026-01-25 (sun)
+    * Implemented https://github.com/FasterXML/jackson-databind/issues/2343 -- `JsonNode.asArray()` etc
