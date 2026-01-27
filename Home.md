@@ -83,3 +83,4 @@ For earlier years you can find entries here:
 * 2026-01-25 (sun): Implemented https://github.com/FasterXML/jackson-databind/issues/2343 -- `JsonNode.asArray()` etc
 * 2026-01-26 (mon)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5616 -- Optional, sub-type, serialization
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/3284 -- Allow changing "Z" back to "+00:00" for java.util.Date serialization
