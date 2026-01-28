@@ -87,3 +87,4 @@ For earlier years you can find entries here:
     * Implemented https://github.com/FasterXML/jackson-core/issues/1538 -- Increase default `StreamReadConstraints.maxStringLength` to 100M (from 20M)
 * 2026-01-27 (tue)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5621 -- fix typo in exception name
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/1391 -- Defaulting typing, block with `@JsonTypeInfo(use = Id.NONE)`
