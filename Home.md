@@ -85,3 +85,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5616 -- Optional, sub-type, serialization
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/3284 -- Allow changing "Z" back to "+00:00" for java.util.Date serialization
     * Implemented https://github.com/FasterXML/jackson-core/issues/1538 -- Increase default `StreamReadConstraints.maxStringLength` to 100M (from 20M)
+* 2026-01-27 (tue)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5621 -- fix typo in exception name
