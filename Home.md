@@ -88,3 +88,8 @@ For earlier years you can find entries here:
 * 2026-01-27 (tue)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5621 -- fix typo in exception name
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/1391 -- Defaulting typing, block with `@JsonTypeInfo(use = Id.NONE)`
+
+### February
+
+* 2026-02-02 (tue)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5631 -- rename `StdDelegatingSerializer` as `StdConvertingSerializer`
