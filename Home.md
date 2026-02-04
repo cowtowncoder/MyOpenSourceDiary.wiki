@@ -93,3 +93,5 @@ For earlier years you can find entries here:
 
 * 2026-02-02 (tue)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5631 -- rename `StdDelegatingSerializer` as `StdConvertingSerializer`
+* 2026-02-03 (wed)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5630 -- add `DelegatingSerializer`
