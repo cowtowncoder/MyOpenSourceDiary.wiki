@@ -96,3 +96,4 @@ For earlier years you can find entries here:
 * 2026-02-03 (wed)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5630 -- add `DelegatingSerializer`
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/3188 -- `MapDeserializer`, null/Enum
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5285 -- Generic type resolution -- with Claude
