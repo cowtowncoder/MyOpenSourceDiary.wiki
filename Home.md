@@ -95,3 +95,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5631 -- rename `StdDelegatingSerializer` as `StdConvertingSerializer`
 * 2026-02-03 (wed)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5630 -- add `DelegatingSerializer`
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/3188 -- `MapDeserializer`, null/Enum
