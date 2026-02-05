@@ -91,9 +91,11 @@ For earlier years you can find entries here:
 
 ### February
 
-* 2026-02-02 (tue)
+* 2026-02-02 (mon)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5631 -- rename `StdDelegatingSerializer` as `StdConvertingSerializer`
-* 2026-02-03 (wed)
+* 2026-02-03 (tue)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5630 -- add `DelegatingSerializer`
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/3188 -- `MapDeserializer`, null/Enum
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5285 -- Generic type resolution -- with Claude
+* 2026-02-04 (wed)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5642 -- java.time error handling
