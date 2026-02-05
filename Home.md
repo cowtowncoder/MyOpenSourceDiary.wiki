@@ -99,3 +99,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5285 -- Generic type resolution -- with Claude
 * 2026-02-04 (wed)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5642 -- java.time error handling
+    * Merge fix for https://github.com/FasterXML/jackson-databind/issues/5223 -- Default Typing, Records
