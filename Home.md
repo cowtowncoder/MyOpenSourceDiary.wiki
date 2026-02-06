@@ -100,3 +100,7 @@ For earlier years you can find entries here:
 * 2026-02-04 (wed)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5642 -- java.time error handling
     * Merge fix for https://github.com/FasterXML/jackson-databind/issues/5223 -- Default Typing, Records
+* 2026-02-05 (thu)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5628 -- backport of Record, `@JsonIgnore` fix from 3.x
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5646 -- ObjectArrayDeserializer, ArrayStoreException
+    
