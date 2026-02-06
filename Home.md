@@ -103,4 +103,5 @@ For earlier years you can find entries here:
 * 2026-02-05 (thu)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5628 -- backport of Record, `@JsonIgnore` fix from 3.x
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5646 -- ObjectArrayDeserializer, ArrayStoreException
-    
+* 2026-02-06 (fri)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5649 -- more `java.time` error handling improvements
