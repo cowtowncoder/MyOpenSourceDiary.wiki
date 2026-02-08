@@ -104,7 +104,9 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/5628 -- backport of Record, `@JsonIgnore` fix from 3.x
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5646 -- ObjectArrayDeserializer, ArrayStoreException
 * 2026-02-06 (fri): Merged https://github.com/FasterXML/jackson-databind/pull/5649 -- more `java.time` error handling improvements
-* 2026-02-07 (sat):
+* 2026-02-07 (sat)
     * Wrote https://medium.com/@cowtowncoder/jackson-2-21-released-ce0b6582ae67 !!!
     * Fixed https://github.com/FasterXML/jackson-core/issues/1541 -- UTF-8 name surrogate fixing
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3786 -- Generic Record, `EXTERNAL_PROPERTY`, "natural" types.
+* 2026-02-08 (sun)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5312 -- Records, NON-DEFAULT
