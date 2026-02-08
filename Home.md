@@ -107,3 +107,4 @@ For earlier years you can find entries here:
 * 2026-02-07 (sat):
     * Wrote https://medium.com/@cowtowncoder/jackson-2-21-released-ce0b6582ae67 !!!
     * Fixed https://github.com/FasterXML/jackson-core/issues/1541 -- UTF-8 name surrogate fixing
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/3786 -- Generic Record, `EXTERNAL_PROPERTY`, "natural" types.
