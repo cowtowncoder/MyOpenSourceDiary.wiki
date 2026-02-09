@@ -110,3 +110,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3786 -- Generic Record, `EXTERNAL_PROPERTY`, "natural" types.
 * 2026-02-08 (sun)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5312 -- Records, NON-DEFAULT
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/429 -- `StackTraceElement` deser, mix-in overrides
