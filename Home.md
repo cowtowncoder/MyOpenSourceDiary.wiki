@@ -113,3 +113,6 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/429 -- `StackTraceElement` deser, mix-in overrides
 * 2026-2-09 (mon)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3079 -- ObjectMapper.updateValue() & Records
+    * Unit test coverage improvements f.ex https://github.com/FasterXML/jackson-databind/pull/5660
+    * Marked https://github.com/FasterXML/jackson-databind/issues/5395 as fixed (add tests)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/4729 -- Records, Object Id
