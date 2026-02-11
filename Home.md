@@ -116,5 +116,6 @@ For earlier years you can find entries here:
     * Unit test coverage improvements f.ex https://github.com/FasterXML/jackson-databind/pull/5660
     * Marked https://github.com/FasterXML/jackson-databind/issues/5395 as fixed (add tests)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/4729 -- Records, Object Id
-* 2026-02-10 (tue)
-    * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/215 -- Guava ImmutableCollection optimization
+* 2026-02-10 (tue): Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/215 -- Guava ImmutableCollection optimization
+* 2026-02-11 (wed)
+    * Merged fix https://github.com/FasterXML/jackson-datatypes-collections/pull/218 -- error message formatting
