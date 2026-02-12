@@ -119,3 +119,4 @@ For earlier years you can find entries here:
 * 2026-02-10 (tue): Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/215 -- Guava ImmutableCollection optimization
 * 2026-02-11 (wed)
     * Merged fix https://github.com/FasterXML/jackson-datatypes-collections/pull/218 -- error message formatting
+    * Fix https://github.com/FasterXML/jackson-databind/issues/3334 -- ArrayList, String, DeserializationProblemHandler
