@@ -122,3 +122,4 @@ For earlier years you can find entries here:
     * Fix https://github.com/FasterXML/jackson-databind/issues/3334 -- ArrayList, String, DeserializationProblemHandler
 * 2026-02-12 (thu)
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/219/ -- fix for Eclipse Collections number-key deserialization
+    * Merged improvement wrt https://github.com/FasterXML/jackson-databind/issues/3304 -- better exception message
