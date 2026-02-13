@@ -125,3 +125,5 @@ For earlier years you can find entries here:
     * Merged improvement wrt https://github.com/FasterXML/jackson-databind/issues/3304 -- better exception message
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/221 -- fix for Guava IAEs
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/new/tatu/3.1/ci-fix-versioning -- CI, Guava version minor bump
+* 2026-02-13 (fri)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5674 -- `ThrowableDeserializer`, "cause", `null` -> NPE
