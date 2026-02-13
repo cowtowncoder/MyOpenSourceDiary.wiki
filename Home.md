@@ -127,3 +127,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/new/tatu/3.1/ci-fix-versioning -- CI, Guava version minor bump
 * 2026-02-13 (fri)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5674 -- `ThrowableDeserializer`, "cause", `null` -> NPE
+        * Backport to 2.21(.1): https://github.com/FasterXML/jackson-databind/pull/5675
