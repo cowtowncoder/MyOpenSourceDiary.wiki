@@ -130,3 +130,5 @@ For earlier years you can find entries here:
         * Backport to 2.21(.1): https://github.com/FasterXML/jackson-databind/pull/5675
     * Major test refactoring for `jackson-databind`.
     * Fix https://github.com/FasterXML/jackson-modules-base/issues/334 -- BlackBird module not `java.io.Serializable`
+* 2026-02-14 (sat)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5685/ -- `StdDelegatingSerializer::isEmpty()` wrong value passed
