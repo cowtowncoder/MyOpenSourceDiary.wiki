@@ -135,3 +135,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5683 -- ObjectMapper.treeToValue()
 * 2026-02-15 (sun)
     * Fixed https://github.com/FasterXML/jackson-datatypes-collections/pull/223 -- Guava `Range` deser
+    * https://github.com/FasterXML/jackson-dataformats-text/pull/610 -- SnakeYAML 2.5 (for 2.21.1)
