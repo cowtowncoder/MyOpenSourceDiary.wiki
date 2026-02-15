@@ -136,3 +136,4 @@ For earlier years you can find entries here:
 * 2026-02-15 (sun)
     * Fixed https://github.com/FasterXML/jackson-datatypes-collections/pull/223 -- Guava `Range` deser
     * https://github.com/FasterXML/jackson-dataformats-text/pull/610 -- SnakeYAML 2.5 (for 2.21.1)
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/611 -- partial generator-side catching of snakeyaml-engine thrown exceptions
