@@ -132,3 +132,4 @@ For earlier years you can find entries here:
     * Fix https://github.com/FasterXML/jackson-modules-base/issues/334 -- BlackBird module not `java.io.Serializable`
 * 2026-02-14 (sat)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5685/ -- `StdDelegatingSerializer::isEmpty()` wrong value passed
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5683 -- ObjectMapper.treeToValue()
