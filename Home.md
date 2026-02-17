@@ -139,3 +139,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/611 -- partial generator-side catching of snakeyaml-engine thrown exceptions
 * 2026-02-16 (mon)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5691 -- improvement to `ByteBufferBackedInputStream.read()` input validation
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/609 -- YAML exception handling
