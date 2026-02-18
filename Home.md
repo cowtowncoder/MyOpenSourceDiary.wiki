@@ -143,3 +143,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/608 -- UTF-8 surrogate decoding fixes for csv, toml, yaml
 * 2026-02-17 (tue)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5695 -- failing test for databind/2780
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/3084 -- List<Record> Nulls.AS_EMPTY
+
