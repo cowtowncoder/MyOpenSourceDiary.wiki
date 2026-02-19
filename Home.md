@@ -148,3 +148,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-core/issues/1548 -- `StreamReadConstraints.maxDocumentLength` not checked when creating parser with fixed buffer
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/649 -- ^^^ for CBOR, Smile
     * Backported above 2 (^^^) into 2.18(.6) too
+    * Fixed https://github.com/FasterXML/jackson-core/issues/1553 -- DataInput, nesting checks
