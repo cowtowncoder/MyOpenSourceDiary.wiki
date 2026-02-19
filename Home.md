@@ -144,4 +144,5 @@ For earlier years you can find entries here:
 * 2026-02-17 (tue)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5695 -- failing test for databind/2780
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3084 -- List<Record> Nulls.AS_EMPTY
-
+* 2026-02-18 (wed)
+    * Fixed https://github.com/FasterXML/jackson-core/issues/1548 -- `StreamReadConstraints.maxDocumentLength` not checked when creating parser with fixed buffer
