@@ -154,3 +154,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3163 -- Windows nio.path checking
 * 2026-02-20 (fri)
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1288 -- `JsonParser.readString()`
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/651 -- Smile, maxTokens validation
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/652 -- CBOR, maxTokens validation
