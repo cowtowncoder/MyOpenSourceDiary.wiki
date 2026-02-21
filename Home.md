@@ -156,3 +156,6 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1288 -- `JsonParser.readString()`
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/651 -- Smile, maxTokens validation
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/652 -- CBOR, maxTokens validation
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/164 -- Avro test
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/653 -- minor bug fixes for Avro
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/654 -- minor bug fixes for CBOR, Smile
