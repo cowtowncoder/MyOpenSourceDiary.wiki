@@ -163,3 +163,5 @@ For earlier years you can find entries here:
 * 2026-02-21 (sat)
     * Fixed `TokenBuffer` serialization fails when buffer contains integer encoded as String -- `TokenBuffer` number-as-string serialization
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/436 -- IonParser, init state
+* 2026-02-22 (sun)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1555 -- async number parsing, constraints
