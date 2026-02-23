@@ -165,3 +165,8 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/436 -- IonParser, init state
 * 2026-02-22 (sun)
     * Merged https://github.com/FasterXML/jackson-core/pull/1555 -- async number parsing, constraints
+    * Jackson 2.18.6 Release!
+    * Jackson 2.21.1 Release!
+* 2026-02-23 (mon)
+    * Jackson 3.1.0 Release!
+
