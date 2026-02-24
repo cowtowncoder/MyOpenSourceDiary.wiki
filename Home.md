@@ -169,4 +169,5 @@ For earlier years you can find entries here:
     * Jackson 2.21.1 Release!
 * 2026-02-23 (mon)
     * Jackson 3.1.0 Release!
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/387 -- Avro, StreamWriteConstraints.maxNestingDepth
 
