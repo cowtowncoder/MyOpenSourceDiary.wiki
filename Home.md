@@ -174,4 +174,5 @@ For earlier years you can find entries here:
     * Marked https://github.com/FasterXML/jackson-dataformats-binary/issues/348 as fixed, after adding tests to verify (real fix via [jackson-dataformats-binary#167])
 * 2026-02-24 (tue)
     * Marked https://github.com/FasterXML/jackson-dataformats-binary/issues/337 as fixed (dup) -- added testing
-
+    * Fixed https://github.com/FasterXML/jackson-bom/issues/120 -- Add "Animal Sniffer" defaults to jackson-base
+    * Fixed https://github.com/FasterXML/jackson-core/issues/1545 -- jackson-core Android SDK dep to 34
