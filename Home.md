@@ -176,3 +176,4 @@ For earlier years you can find entries here:
     * Marked https://github.com/FasterXML/jackson-dataformats-binary/issues/337 as fixed (dup) -- added testing
     * Fixed https://github.com/FasterXML/jackson-bom/issues/120 -- Add "Animal Sniffer" defaults to jackson-base
     * Fixed https://github.com/FasterXML/jackson-core/issues/1545 -- jackson-core Android SDK dep to 34
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5711 -- jackson-databind Android SDK override removal
