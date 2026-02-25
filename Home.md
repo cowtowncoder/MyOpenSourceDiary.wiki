@@ -178,3 +178,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-core/issues/1545 -- jackson-core Android SDK dep to 34
     * Merged https://github.com/FasterXML/jackson-databind/pull/5711 -- jackson-databind Android SDK override removal
     * Merged https://github.com/FasterXML/jackson-core/pull/1544 -- bounds checks for `UTF32Reader`, `MergedStream`
+    * Fixed https://github.com/FasterXML/jackson-core/issues/679 -- Number parsing should fail for trailing dot (period)
