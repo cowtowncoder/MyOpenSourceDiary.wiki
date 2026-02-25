@@ -172,5 +172,6 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/387 -- Avro, StreamWriteConstraints.maxNestingDepth
     * Marked https://github.com/FasterXML/jackson-dataformats-binary/issues/359 as fixed -- no more shading of protoparser dependency.
     * Marked https://github.com/FasterXML/jackson-dataformats-binary/issues/348 as fixed, after adding tests to verify (real fix via [jackson-dataformats-binary#167])
-
+* 2026-02-24 (tue)
+    * Marked https://github.com/FasterXML/jackson-dataformats-binary/issues/337 as fixed (dup) -- added testing
 
