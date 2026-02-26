@@ -179,3 +179,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/5711 -- jackson-databind Android SDK override removal
     * Merged https://github.com/FasterXML/jackson-core/pull/1544 -- bounds checks for `UTF32Reader`, `MergedStream`
     * Fixed https://github.com/FasterXML/jackson-core/issues/679 -- Number parsing should fail for trailing dot (period)
+* 2026-02-25 (wed)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5710 -- ObjectWriter.valueToTree() incomplete
