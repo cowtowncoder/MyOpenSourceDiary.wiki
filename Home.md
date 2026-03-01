@@ -184,3 +184,4 @@ For earlier years you can find entries here:
 * 2026-02-28 (sat)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5716 -- Record, @JsonUnwrapped, serialization order
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/615 -- Feature `CsvReadFeature.EMPTY_UNQUOTED_STRING_AS_NULL` ignored
+        * Backported in 2.18(.7)
