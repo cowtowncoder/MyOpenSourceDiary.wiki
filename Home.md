@@ -181,3 +181,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-core/issues/679 -- Number parsing should fail for trailing dot (period)
 * 2026-02-25 (wed): Fixed https://github.com/FasterXML/jackson-databind/issues/5710 -- ObjectWriter.valueToTree() incomplete
 * 2026-02-27 (fri): Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/669 -- CBOR, StringRef
+* 2026-02-28 (sat): Fixed https://github.com/FasterXML/jackson-databind/issues/5716 -- Record, @JsonUnwrapped, serialization order
