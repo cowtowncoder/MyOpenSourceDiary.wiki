@@ -191,3 +191,4 @@ For earlier years you can find entries here:
 * 2026-03-01 (sun)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3216 -- Delegating @JsonCreator not enough to prevent bogus failure
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/662 -- Remove `IOException` from `AvroMapper.schemaFrom()` method signatures
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/3591 -- Ignored fields not consistently exposed via `BeanDescription.getIgnoredPropertyNames()`
