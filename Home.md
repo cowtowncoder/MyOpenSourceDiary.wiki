@@ -196,3 +196,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-core/issues/1562 -- `module-info.class` to root, not under versions
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/674 -- SmileParser not updating context (index, entries)
     * Fixed https://github.com/FasterXML/jackson-core/issues/1564 -- https://github.com/FasterXML/jackson-core/issues/1564
+* 2026-03-03 (tue)
+    * Fixed https://github.com/FasterXML/jackson-datatype-joda/issues/175 -- Services metadata (SPI) revert
