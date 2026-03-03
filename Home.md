@@ -198,3 +198,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-core/issues/1564 -- https://github.com/FasterXML/jackson-core/issues/1564
 * 2026-03-03 (tue)
     * Fixed https://github.com/FasterXML/jackson-datatype-joda/issues/175 -- Services metadata (SPI) revert
+    * Prep for possible 2.19.5 release
+    * Improve Matrix Build for GH Actions, wrt Joda and Collections datatype repos
