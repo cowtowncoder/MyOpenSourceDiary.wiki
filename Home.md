@@ -200,3 +200,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-datatype-joda/issues/175 -- Services metadata (SPI) revert
     * Prep for possible 2.19.5 release
     * Improve Matrix Build for GH Actions, wrt Joda and Collections datatype repos
+    * Merged https://github.com/FasterXML/jackson-core/pull/1567 -- limited fix for [#1541] for 2.21.2
