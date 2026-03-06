@@ -201,3 +201,5 @@ For earlier years you can find entries here:
     * Prep for possible 2.19.5 release
     * Improve Matrix Build for GH Actions, wrt Joda and Collections datatype repos
     * Merged https://github.com/FasterXML/jackson-core/pull/1567 -- limited fix for [#1541] for 2.21.2
+* 2026-03-05 (thu)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5729 -- java.util.Date regression in 2.21.0
