@@ -204,3 +204,4 @@ For earlier years you can find entries here:
 * 2026-03-05 (thu): Fixed https://github.com/FasterXML/jackson-databind/issues/5729 -- `java.util.Date` regression in 2.21.0
 * 2026-03-06 (fri):
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5728 -- `@JsonUnwrapped`, delegating
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5734 -- Add `DeserializationFeature.FAIL_ON_ABSENT_FOR_PRIMITIVES` to allow preventing absent-primitive failure
