@@ -212,3 +212,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/1755 -- `@JsonIgnoreProperties`, contextualization
 * 2026-03-08 (sun)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5741 -- GenAI test refactoring, batch 11
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5615 -- Race condition for polymorphic serialization
