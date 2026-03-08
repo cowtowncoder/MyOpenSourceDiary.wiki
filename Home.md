@@ -209,3 +209,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5734 -- Add `DeserializationFeature.FAIL_ON_ABSENT_FOR_PRIMITIVES` to allow preventing absent-primitive failure
 * 2026-03-07 (sat)
     * Re-do fix of https://github.com/FasterXML/jackson-databind/issues/5734 -- no new `DeserializationFeature` needed
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/1755 -- `@JsonIgnoreProperties`, contextualization
