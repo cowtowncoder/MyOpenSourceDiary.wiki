@@ -203,6 +203,8 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-core/pull/1567 -- limited fix for [#1541] for 2.21.2
 * 2026-03-05 (thu): Fixed https://github.com/FasterXML/jackson-databind/issues/5729 -- `java.util.Date` regression in 2.21.0
 * 2026-03-06 (fri)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/1622 -- Failure to deserialize child object when using `@JsonIgnoreProperties` to break cycle
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/3355 -- Deserialization fails depending on the order of deserialized objects with "Cannot construct instance (although at least one Creator exists)"
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5728 -- `@JsonUnwrapped`, delegating
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5734 -- Add `DeserializationFeature.FAIL_ON_ABSENT_FOR_PRIMITIVES` to allow preventing absent-primitive failure
 * 2026-03-07 (sat)
