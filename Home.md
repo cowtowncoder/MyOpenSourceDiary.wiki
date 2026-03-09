@@ -215,3 +215,4 @@ For earlier years you can find entries here:
     * Tried to fix https://github.com/FasterXML/jackson-databind/issues/5615 -- Race condition for polymorphic serialization -- only partial fix, not fully successful -- EDIT: might be complete!
 * 2026-03-09 (mon)
     * Fixed https://github.com/FasterXML/jackson-core/issues/1570 -- DataInput-backed parser, max doc length
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/3194 -- DefaultTyping, 2-D Arrays
