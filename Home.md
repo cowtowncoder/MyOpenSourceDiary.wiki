@@ -219,3 +219,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5727 -- `VisibilityChecker.hashCode()` missing
     * Fixed https://github.com/FasterXML/jackson-databind/issues/1515 -- Static/Dynamic typing override
     * Marked https://github.com/FasterXML/jackson-databind/issues/1811 -- @JsonUnwrapped vs @JsonAnySetter
+* 2026-03-10 (tue)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/1075 -- `@JsonUnwrapped` fields with matching `@JsonIgnore`d getter in outer class are ignored
