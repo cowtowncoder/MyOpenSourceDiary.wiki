@@ -217,3 +217,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-core/issues/1570 -- DataInput-backed parser, max doc length
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3194 -- DefaultTyping, 2-D Arrays
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5727 -- `VisibilityChecker.hashCode()` missing
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/1515 -- Static/Dynamic typing override
