@@ -221,3 +221,4 @@ For earlier years you can find entries here:
     * Marked https://github.com/FasterXML/jackson-databind/issues/1811 -- @JsonUnwrapped vs @JsonAnySetter
 * 2026-03-10 (tue)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/1075 -- `@JsonUnwrapped` fields with matching `@JsonIgnore`d getter in outer class are ignored
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/1757 -- Regression in `JsonInclude.Include.NON_DEFAULT` set as global default serialization inclusion (add new `MapperFeature.USE_REAL_INCLUDE_NON_DEFAULT`)
