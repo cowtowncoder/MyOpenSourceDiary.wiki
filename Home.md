@@ -232,3 +232,4 @@ For earlier years you can find entries here:
 * 2026-03-11 (wed)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5763 -- `EnumMap`, ObjectId handling improvement
     * Fixed https://github.com/FasterXML/jackson-databind/issues/1329 -- External Type Id visibility
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5353 -- `@JsonAnySetter` props ordering via Creator
