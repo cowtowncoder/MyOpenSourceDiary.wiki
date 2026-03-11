@@ -231,3 +231,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/5762 -- Object[], ObjectId handling improvement
 * 2026-03-11 (wed)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5763 -- `EnumMap`, ObjectId handling improvement
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/1329 -- External Type Id visibility
