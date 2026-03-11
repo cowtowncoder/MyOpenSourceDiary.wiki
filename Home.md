@@ -228,3 +228,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/1757 -- Regression in `JsonInclude.Include.NON_DEFAULT` set as global default serialization inclusion (add new `MapperFeature.USE_REAL_INCLUDE_NON_DEFAULT`)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3030 -- Correctly deserialize forward `@JsonIdentityInfo` references when using `@JsonCreator`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3573 -- `UUID`, `JsonInclude.Include.NON_DEFAULT`
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5762 -- Object[], ObjectId handling improvement
