@@ -229,3 +229,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3030 -- Correctly deserialize forward `@JsonIdentityInfo` references when using `@JsonCreator`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3573 -- `UUID`, `JsonInclude.Include.NON_DEFAULT`
     * Merged https://github.com/FasterXML/jackson-databind/pull/5762 -- Object[], ObjectId handling improvement
+* 2026-03-11 (wed)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5763 -- `EnumMap`, ObjectId handling improvement
