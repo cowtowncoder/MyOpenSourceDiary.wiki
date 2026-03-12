@@ -234,4 +234,6 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/1329 -- External Type Id visibility
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5353 -- `@JsonAnySetter` props ordering via Creator
     * Fixed https://github.com/FasterXML/jackson-databind/issues/1410 -- `As.PROPERTY`, existing property, overlap on serialization
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/1298 -- `@JsonUnwrapped` vs `@JsonIdentityInfo`
+
 
