@@ -242,3 +242,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/2780 -- Default Typing vs `@JsonIdentityInfo`
     * Merged https://github.com/FasterXML/jackson-databind/pull/5773 -- remove obsolete test (for issue closed as "wont-fix")
     * Fixed https://github.com/FasterXML/jackson-databind/issues/2039 -- disallow `@JsonUnwrapped`-with-Ext-Type-Id combo
+    * Partial fix for https://github.com/FasterXML/jackson-databind/issues/1496 -- Builder with `@JsonIdentityInfo`: support some use; prevent what cannot be supported (and fail with clearer messages)
