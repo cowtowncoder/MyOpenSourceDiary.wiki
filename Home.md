@@ -239,3 +239,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3064 -- Add `MapperFeature.SORT_PROPERTIES_BY_INDEX`
     * Merged https://github.com/FasterXML/jackson-databind/pull/5770 -- refactoring
     * Merged https://github.com/FasterXML/jackson-databind/pull/5771 -- more test coverage
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/2780 -- Default Typing vs `@JsonIdentityInfo`
