@@ -251,4 +251,6 @@ For earlier years you can find entries here:
 * 2026-03-15 (sat)
     * Jackson 3.1.0 Blog Post: https://cowtowncoder.medium.com/jackson-3-1-0-released-f3c962e4329d
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/802 -- XML external type id, wrapper
+* 2026-03-16 (sun) (St Patrick's Day run, celebration)
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/808 -- failing test
 
