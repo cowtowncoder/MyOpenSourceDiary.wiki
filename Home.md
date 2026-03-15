@@ -248,3 +248,7 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/2572 -- `Nulls.AS_EMPTY`, POJO has no default Creator
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/803 -- Fixes Object Id vs Default Typing handling for XML backend
     * Merged https://github.com/FasterXML/jackson-databind/pull/5779 -- fix to regression wrt GH-54
+* 2026-03-15 (sat)
+    * Jackson 3.1.0 Blog Post: https://cowtowncoder.medium.com/jackson-3-1-0-released-f3c962e4329d
+    * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/802 -- XML external type id, wrapper
+
