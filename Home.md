@@ -253,4 +253,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/802 -- XML external type id, wrapper
 * 2026-03-16 (sun) (St Patrick's Day run, celebration)
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/808 -- failing test
-
+    * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/8 -- serialization of `Object`-valued property with List value
