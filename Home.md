@@ -257,3 +257,6 @@ For earlier years you can find entries here:
     * Merging contributed https://github.com/FasterXML/jackson-dataformat-xml/pull/806 -- `@JsonCreator` with element wrapping
          * Fixed SIX (!) separate (but overlapping/related) issues!
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/810 -- related to fix above ^^^ (broken test)
+* 2026-03-17 (mon)
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/812 -- fixed FOUR (!) separate but overlapping issues
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5330 -- Enums with `@JsonFormat.shape = Shape.NUMBER`
