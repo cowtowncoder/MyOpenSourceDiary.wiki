@@ -267,3 +267,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-annotations/issues/339 -- Add `@JsonIncludeProperties.order`
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/665 -- `@JacksonXmlProperty`, Records
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1576 -- Use JDK intrinsic multiplyHigh
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/3083 -- Use `@JsonIncludeProperties` for ordering if `order` is `OptBoolean.TRUE`
+         * also fixed -- https://github.com/FasterXML/jackson-annotations/issues/339 -- (add `@JsonIncludeProperties.order`) for ^^^
