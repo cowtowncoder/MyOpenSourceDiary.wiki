@@ -263,3 +263,4 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5330 -- Enums with `@JsonFormat.shape = Shape.NUMBER`
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/814 -- Test refactoring
 * 2026-03-18 (tue)
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/817 -- Fixes 2 issues related to blank Strings, `@JacksonXmlText`
