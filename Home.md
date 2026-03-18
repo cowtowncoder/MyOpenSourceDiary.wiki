@@ -263,10 +263,10 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5330 -- Enums with `@JsonFormat.shape = Shape.NUMBER`
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/814 -- Test refactoring
 * 2026-03-18 (tue)
-    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/817 -- Fixes 2 issues related to blank Strings, `@JacksonXmlText`
     * Fixed https://github.com/FasterXML/jackson-annotations/issues/339 -- Add `@JsonIncludeProperties.order`
-    * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/665 -- `@JacksonXmlProperty`, Records
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1576 -- Use JDK intrinsic multiplyHigh
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3083 -- Use `@JsonIncludeProperties` for ordering if `order` is `OptBoolean.TRUE`
-         * also fixed -- https://github.com/FasterXML/jackson-annotations/issues/339 -- (add `@JsonIncludeProperties.order`) for ^^^
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5786 -- `TokenBuffer` regression in 3.1.0 wrt "force BigDecimal"
+    * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/27 -- Wrapper name conflict
+    * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/665 -- `@JacksonXmlProperty`, Records
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/817 -- Fixes 2 issues related to blank Strings, `@JacksonXmlText`
