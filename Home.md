@@ -275,3 +275,4 @@ For earlier years you can find entries here:
     * Marked https://github.com/FasterXML/jackson-databind/issues/917 fixed (in 2.19.0) -- added regression test
 * 2026-03-19 (wed)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5785 -- wrong path for Builder exception
+    * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/629 -- `@JsonAnyGetter`/`-Setter`, empty Element
