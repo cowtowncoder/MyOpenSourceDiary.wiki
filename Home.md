@@ -266,7 +266,9 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-annotations/issues/339 -- Add `@JsonIncludeProperties.order`
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1576 -- Use JDK intrinsic multiplyHigh
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3083 -- Use `@JsonIncludeProperties` for ordering if `order` is `OptBoolean.TRUE`
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/4758 -- `ConfigOverride` using `Nulls.AS_EMPTY` does not work with `@JsonManagedReference`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5786 -- `TokenBuffer` regression in 3.1.0 wrt "force BigDecimal"
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/27 -- Wrapper name conflict
+    * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/334 -- `@JacksonXmlElementWrapper(useWrapping=false)` fails when using a `DeserializerModifier` that delegates
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/665 -- `@JacksonXmlProperty`, Records
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/817 -- Fixes 2 issues related to blank Strings, `@JacksonXmlText`
