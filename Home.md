@@ -278,4 +278,5 @@ For earlier years you can find entries here:
     * Marked https://github.com/FasterXML/jackson-dataformat-xml/issues/192 as fixed -- name conflict b/w 2 wrapped Lists
     * Marked https://github.com/FasterXML/jackson-dataformat-xml/issues/248 as fixed -- `@JacksonXmlProperty` with attributes raises an exception when used with `@JsonIdentityInfo`
     * Marked https://github.com/FasterXML/jackson-dataformat-xml/issues/329 as fixed -- `Stream` support -- and added a regression test
+    * Marked https://github.com/FasterXML/jackson-dataformat-xml/issues/538 as fixed -- required properties check (already had passing test even; fixed in 2.14.0)
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/629 -- `@JsonAnyGetter`/`-Setter`, empty Element
