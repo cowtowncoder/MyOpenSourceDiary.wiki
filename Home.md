@@ -281,3 +281,5 @@ For earlier years you can find entries here:
     * Marked https://github.com/FasterXML/jackson-dataformat-xml/issues/538 as fixed -- required properties check (already had passing test even; fixed in 2.14.0)
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/561 -- Defaulting for empty String for date/time not `null` but "empty"
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/629 -- `@JsonAnyGetter`/`-Setter`, empty Element
+* 2026-03-20 (thu)
+    * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/608 -- Jackson fails to instantiate class when only text node is present
