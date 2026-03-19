@@ -275,6 +275,7 @@ For earlier years you can find entries here:
     * Marked https://github.com/FasterXML/jackson-databind/issues/917 fixed (in 2.19.0) -- added regression test
 * 2026-03-19 (wed)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5785 -- wrong path for Builder exception
-    * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/629 -- `@JsonAnyGetter`/`-Setter`, empty Element
     * Marked https://github.com/FasterXML/jackson-dataformat-xml/issues/192 as fixed -- name conflict b/w 2 wrapped Lists
     * Marked https://github.com/FasterXML/jackson-dataformat-xml/issues/248 as fixed -- `@JacksonXmlProperty` with attributes raises an exception when used with `@JsonIdentityInfo`
+    * Marked https://github.com/FasterXML/jackson-dataformat-xml/issues/329 as fixed -- `Stream` support -- and added a regression test
+    * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/629 -- `@JsonAnyGetter`/`-Setter`, empty Element
