@@ -283,5 +283,6 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/629 -- `@JsonAnyGetter`/`-Setter`, empty Element
 * 2026-03-20 (thu)
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/344 -- `null` in Lists, polymorphic
+    * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/496 -- Root name lost during parsing
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/608 -- Jackson fails to instantiate class when only text node is present
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/627 -- Disabling wrapper on list (`defaultUseWrapper = false`) does not serialize/deserialize `null` lists as expected
