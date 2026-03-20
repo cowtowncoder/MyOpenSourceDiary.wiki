@@ -286,3 +286,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/496 -- Root name lost during parsing
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/608 -- Jackson fails to instantiate class when only text node is present
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/627 -- Disabling wrapper on list (`defaultUseWrapper = false`) does not serialize/deserialize `null` lists as expected
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5814 -- Enums, JsonFormat.Feature, case-insensitive matching
