@@ -291,5 +291,6 @@ For earlier years you can find entries here:
 * 2026-03-21 (sat): Fixed https://github.com/FasterXML/jackson-databind/issues/5819 -- `JsonNodeFeature.STRIP_TRAILING_BIGDECIMAL_ZEROES` vs `BigDecimal` with `ObjectMapper.valueToTree()`
 * 2026-03-22 (sun)
     * Merged https://github.com/FasterXML/jackson-core/pull/1575 -- Implement document length tracking for `DataInput`-backed JSON parsers via subclass
-    * Merged https://github.com/FasterXML/jackson-databind/pull/5821 -- Fix dead code and side-effect bug in `BeanPropertyWriter.toString()`
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/3166 -- Add `SerializationFeature.ORDER_SET_ELEMENTS`
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5813 -- concurrency with custom serializer access
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5821 -- Fix dead code and side-effect bug in `BeanPropertyWriter.toString()`
