@@ -288,5 +288,6 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/627 -- Disabling wrapper on list (`defaultUseWrapper = false`) does not serialize/deserialize `null` lists as expected
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5814 -- Enums, JsonFormat.Feature, case-insensitive matching
 * 2026-03-20 (fri): Trip to Portland (for Seattle Reign game)
-* 2026-03-21 (sat)
-    * Fixed https://github.com/FasterXML/jackson-databind/issues/5819 -- `JsonNodeFeature.STRIP_TRAILING_BIGDECIMAL_ZEROES` vs `BigDecimal` with `ObjectMapper.valueToTree()`
+* 2026-03-21 (sat): Fixed https://github.com/FasterXML/jackson-databind/issues/5819 -- `JsonNodeFeature.STRIP_TRAILING_BIGDECIMAL_ZEROES` vs `BigDecimal` with `ObjectMapper.valueToTree()`
+* 2026-03-22 (sun)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1575 -- Implement document length tracking for `DataInput`-backed JSON parsers via subclass
