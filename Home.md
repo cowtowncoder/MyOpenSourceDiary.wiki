@@ -248,21 +248,21 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/2572 -- `Nulls.AS_EMPTY`, POJO has no default Creator
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/803 -- Fixes Object Id vs Default Typing handling for XML backend
     * Merged https://github.com/FasterXML/jackson-databind/pull/5779 -- fix to regression wrt GH-54
-* 2026-03-15 (sat)
+* 2026-03-14 (sat)
     * Jackson 3.1.0 Blog Post: https://cowtowncoder.medium.com/jackson-3-1-0-released-f3c962e4329d
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/802 -- XML external type id, wrapper
-* 2026-03-16 (sun) (St Patrick's Day run, celebration)
+* 2026-03-15 (sun) (St Patrick's Day run, celebration)
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/808 -- failing test
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/8 -- serialization of `Object`-valued property with List value
     * Merging contributed https://github.com/FasterXML/jackson-dataformat-xml/pull/806 -- `@JsonCreator` with element wrapping
          * Fixed SIX (!) separate (but overlapping/related) issues!
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/810 -- related to fix above ^^^ (broken test)
-* 2026-03-17 (mon)
+* 2026-03-16 (mon)
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/812 -- fixed FOUR (!) separate but overlapping issues
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/813 -- fixed THREE separate but overlapping issues
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5330 -- Enums with `@JsonFormat.shape = Shape.NUMBER`
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/814 -- Test refactoring
-* 2026-03-18 (tue)
+* 2026-03-17 (tue)
     * Fixed https://github.com/FasterXML/jackson-annotations/issues/339 -- Add `@JsonIncludeProperties.order`
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1576 -- Use JDK intrinsic multiplyHigh
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3083 -- Use `@JsonIncludeProperties` for ordering if `order` is `OptBoolean.TRUE`
@@ -273,7 +273,7 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/665 -- `@JacksonXmlProperty`, Records
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/817 -- Fixes 2 issues related to blank Strings, `@JacksonXmlText`
     * Marked https://github.com/FasterXML/jackson-databind/issues/917 fixed (in 2.19.0) -- added regression test
-* 2026-03-19 (wed)
+* 2026-03-18 (wed)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5785 -- wrong path for Builder exception
     * Marked https://github.com/FasterXML/jackson-dataformat-xml/issues/192 as fixed -- name conflict b/w 2 wrapped Lists
     * Marked https://github.com/FasterXML/jackson-dataformat-xml/issues/248 as fixed -- `@JacksonXmlProperty` with attributes raises an exception when used with `@JsonIdentityInfo`
@@ -281,9 +281,12 @@ For earlier years you can find entries here:
     * Marked https://github.com/FasterXML/jackson-dataformat-xml/issues/538 as fixed -- required properties check (already had passing test even; fixed in 2.14.0)
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/561 -- Defaulting for empty String for date/time not `null` but "empty"
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/629 -- `@JsonAnyGetter`/`-Setter`, empty Element
-* 2026-03-20 (thu)
+* 2026-03-19 (thu)
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/344 -- `null` in Lists, polymorphic
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/496 -- Root name lost during parsing
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/608 -- Jackson fails to instantiate class when only text node is present
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/627 -- Disabling wrapper on list (`defaultUseWrapper = false`) does not serialize/deserialize `null` lists as expected
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5814 -- Enums, JsonFormat.Feature, case-insensitive matching
+* 2026-03-20 (fri): Trip to Portland (for Seattle Reign game)
+* 2026-03-21 (sat)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5819 -- `JsonNodeFeature.STRIP_TRAILING_BIGDECIMAL_ZEROES` vs `BigDecimal` with `ObjectMapper.valueToTree()`
