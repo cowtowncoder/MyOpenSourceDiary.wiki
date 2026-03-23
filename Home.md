@@ -294,3 +294,4 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/3166 -- Add `SerializationFeature.ORDER_SET_ELEMENTS`
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5813 -- concurrency with custom serializer access
     * Merged https://github.com/FasterXML/jackson-databind/pull/5821 -- Fix dead code and side-effect bug in `BeanPropertyWriter.toString()`
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5832 -- `AnnotatedClass.getSuperTypes()`
