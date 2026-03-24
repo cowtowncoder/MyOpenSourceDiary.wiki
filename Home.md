@@ -296,3 +296,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/5821 -- Fix dead code and side-effect bug in `BeanPropertyWriter.toString()`
     * Merged https://github.com/FasterXML/jackson-databind/pull/5825 -- Refactoring of simpler `SerializerCache` fix from 3.1.1
     * Merged https://github.com/FasterXML/jackson-databind/pull/5832 -- `AnnotatedClass.getSuperTypes()`
+* 2026-03-23 (mon)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/3604 -- Allow use of `JsonNode` field for `@JsonAnyGetter`
