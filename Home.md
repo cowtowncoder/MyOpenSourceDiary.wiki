@@ -299,3 +299,5 @@ For earlier years you can find entries here:
 * 2026-03-23 (mon)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3604 -- Allow use of `JsonNode` field for `@JsonAnyGetter`
     * Merged https://github.com/FasterXML/jackson-databind/pull/5836 -- helper method for detecting True base type
+* 2026-03-24 (tue)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/3229 -- Existing instance of a local/anonymous Class cannot be updated
