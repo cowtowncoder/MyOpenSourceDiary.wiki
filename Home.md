@@ -307,4 +307,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/619 -- [core#1211] overrides
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/835 -- [core#1211] overrides
 * 2026-03-26 (thu)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4983 -- PM base type, minimal-class
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/514 -- unwrapped list, PM Deduction
