@@ -306,3 +306,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/681 -- [core#1211] overrides
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/619 -- [core#1211] overrides
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/835 -- [core#1211] overrides
+* 2026-03-26 (thu)
+    * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/514 -- unwrapped list, PM Deduction
