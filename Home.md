@@ -304,3 +304,4 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1211 -- `JsonParser.willInternPropertyNames()`
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4014 -- No way to combine @JsonTypeInfo(include = As.PROPERTY) and @JsonIdentityInfo(generator = PropertyGenerator.class)
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/619 -- [core#1211] overrides
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/835 -- [core#1211] overrides
