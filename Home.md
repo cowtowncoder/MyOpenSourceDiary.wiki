@@ -311,3 +311,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/514 -- unwrapped list, PM Deduction
 * 2026-03-27 (fri)
     * Implemented https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- allow skipping "XML Schema instance" (xsi) attributes
+    * Merged `oss-parent` updates for Assert4j, JUnit; switching Jackson 3.1.1 to JUnit 6
+    * Merged fix https://github.com/FasterXML/jackson-dataformats-text/pull/624 -- for YAML, anchor replaying parser
