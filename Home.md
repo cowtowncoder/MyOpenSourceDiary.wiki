@@ -309,3 +309,5 @@ For earlier years you can find entries here:
 * 2026-03-26 (thu)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4983 -- PM base type, minimal-class
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/514 -- unwrapped list, PM Deduction
+* 2026-03-27 (fri)
+    * Implemented https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- allow skipping "XML Schema instance" (xsi) attributes
