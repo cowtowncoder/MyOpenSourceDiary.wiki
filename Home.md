@@ -316,3 +316,6 @@ For earlier years you can find entries here:
     * Merged fix https://github.com/FasterXML/jackson-dataformats-text/pull/624 -- for YAML, anchor replaying parser
     * Implemented https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- allow skipping "XML Schema instance" (xsi) attributes
     * Fixed https://github.com/FasterXML/jackson-modules-base/issues/314 -- Afterburner method conflict
+* 2026-03-28 (sat) -- Day off OSS Coding (trip to Spokane)
+* 2026-03-29 (sun)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5851 -- Type + Object Id regression
