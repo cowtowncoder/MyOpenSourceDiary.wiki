@@ -317,5 +317,7 @@ For earlier years you can find entries here:
     * Implemented https://github.com/FasterXML/jackson-dataformat-xml/issues/358 -- allow skipping "XML Schema instance" (xsi) attributes
     * Fixed https://github.com/FasterXML/jackson-modules-base/issues/314 -- Afterburner method conflict
 * 2026-03-28 (sat) -- Day off OSS Coding (trip to Spokane)
-* 2026-03-29 (sun)
-    * Fixed https://github.com/FasterXML/jackson-databind/issues/5851 -- Type + Object Id regression
+* 2026-03-29 (sun): Fixed https://github.com/FasterXML/jackson-databind/issues/5851 -- Type + Object Id regression
+* 2026-03-30 (mon)
+    * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/247 -- XML Root name enforcement on Deser
+    * Marked https://github.com/FasterXML/jackson-dataformat-xml/issues/448 as passing -- Allow use of `@JsonRawValue` without wrapping element
