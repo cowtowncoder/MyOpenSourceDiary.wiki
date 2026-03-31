@@ -321,3 +321,6 @@ For earlier years you can find entries here:
 * 2026-03-30 (mon)
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/247 -- XML Root name enforcement on Deser
     * Marked https://github.com/FasterXML/jackson-dataformat-xml/issues/448 as passing -- Allow use of `@JsonRawValue` without wrapping element
+* 2026-03-31 (tue)
+    * `stax2-api` 4.3.0 release
+    * Merged https://github.com/FasterXML/stax2-api/pull/33 -- minor Stax2-api fix
