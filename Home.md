@@ -328,3 +328,8 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-annotations/pull/342 -- add `@JsonTypeInfo.writeTypeIdForDefaultImpl`
     * Implemented https://github.com/FasterXML/jackson-databind/issues/5860 -- `GeneratorInitializer`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5861 -- absent `JsonNode` as `MissingNode` (optionally)
+
+### April
+
+* 2026-04-01 (wed)
+    * Merged https://github.com/FasterXML/woodstox/pull/249 -- minor perf tweaks, clean up
