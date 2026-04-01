@@ -333,3 +333,4 @@ For earlier years you can find entries here:
 
 * 2026-04-01 (wed)
     * Merged https://github.com/FasterXML/woodstox/pull/249 -- minor perf tweaks, clean up
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/623 -- YAML, NaN, Octal numbers
