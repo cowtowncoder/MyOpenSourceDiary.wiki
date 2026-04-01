@@ -325,3 +325,4 @@ For earlier years you can find entries here:
     * `stax2-api` 4.3.0 release
     * Merged https://github.com/FasterXML/stax2-api/pull/33 -- minor Stax2-api fix
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5857 -- `TypeFactory`, `StackOverflowError`
+    * Fixed https://github.com/FasterXML/jackson-annotations/pull/342 -- add `@JsonTypeInfo.writeTypeIdForDefaultImpl`
