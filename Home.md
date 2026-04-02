@@ -336,5 +336,6 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-core/issues/1586 -- bad core version in README.md
     * Merged https://github.com/FasterXML/jackson-core/pull/1587 -- CI update job for README.md
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5865 -- `@JsonIgnoreProperties`, creator props
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/644 -- `@JsonTypeInfo`, skip default type id write
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/623 -- YAML, NaN, Octal numbers
     * Fixed https://github.com/FasterXML/jackson-modules-base/issues/339 -- `@JsonView`, BlackBird, v2.x
