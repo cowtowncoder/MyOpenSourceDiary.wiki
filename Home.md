@@ -344,3 +344,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/5868 -- minor fix in earlier PR
     * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/368 -- Allow skipping empty rows
     * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/631 -- Configurable max String escaping check (csv)
+    * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/634 -- Enforce Max Name Length with CSV too
