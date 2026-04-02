@@ -339,3 +339,6 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/644 -- `@JsonTypeInfo`, skip default type id write
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/623 -- YAML, NaN, Octal numbers
     * Fixed https://github.com/FasterXML/jackson-modules-base/issues/339 -- `@JsonView`, BlackBird, v2.x
+* 2026-04-02 (thu)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5867 -- Fix to `Map.Entry`, `Shape.NATURAL` override
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5868 -- minor fix in earlier PR
