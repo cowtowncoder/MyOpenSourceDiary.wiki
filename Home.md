@@ -346,3 +346,4 @@ For earlier years you can find entries here:
     * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/631 -- Configurable max String escaping check (csv)
     * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/634 -- Enforce Max Name Length with CSV too
     * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/636 -- Support for `StreamReadConstraints.maxNameLength` and `maxStringLength` for YAML parsing
+    * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/638 -- Support for `StreamReadConstraints.maxNameLength` and `maxStringLength` for Properties parsing
