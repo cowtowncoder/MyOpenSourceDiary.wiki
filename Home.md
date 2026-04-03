@@ -351,3 +351,6 @@ For earlier years you can find entries here:
     * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/634 -- Enforce Max Name Length with CSV too
     * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/636 -- Support for `StreamReadConstraints.maxNameLength` and `maxStringLength` for YAML parsing
     * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/638 -- Support for `StreamReadConstraints.maxNameLength` and `maxStringLength` for Properties parsing
+* 2026-04-03 (fri)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5877 -- fix for [dataformats-text#25] (YAML, Anchors)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5878 -- Backport of [databind#5870] fix from 3.1
