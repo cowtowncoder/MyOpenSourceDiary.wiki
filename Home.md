@@ -344,9 +344,10 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/5868 -- minor fix in earlier PR
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5870 -- EnumMap, Set, converting deserializer
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5872 -- ObjectId resolution with Builder fails for interface types
+    * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/292 -- YAML native Object id, Builders
+    * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/355 -- CSV empty columns as missing option
     * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/368 -- Allow skipping empty rows
     * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/631 -- Configurable max String escaping check (csv)
     * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/634 -- Enforce Max Name Length with CSV too
     * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/636 -- Support for `StreamReadConstraints.maxNameLength` and `maxStringLength` for YAML parsing
     * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/638 -- Support for `StreamReadConstraints.maxNameLength` and `maxStringLength` for Properties parsing
-    * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/355 -- CSV empty columns as missing option
