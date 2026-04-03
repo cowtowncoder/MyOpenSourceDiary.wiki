@@ -355,4 +355,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/5877 -- fix for [dataformats-text#25] (YAML, Anchors)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5878 -- Backport of [databind#5870] fix from 3.1
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/25 -- YAML, Anchors, Polymorphism
+    * Marked https://github.com/FasterXML/jackson-dataformats-text/issues/264 -- CSV, Records, property order
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/643 -- CSV, space trimming
