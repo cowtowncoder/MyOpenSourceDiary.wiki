@@ -342,6 +342,7 @@ For earlier years you can find entries here:
 * 2026-04-02 (thu)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5867 -- Fix to `Map.Entry`, `Shape.NATURAL` override
     * Merged https://github.com/FasterXML/jackson-databind/pull/5868 -- minor fix in earlier PR
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5870 -- EnumMap, Set, converting deserializer
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5872 -- ObjectId resolution with Builder fails for interface types
     * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/368 -- Allow skipping empty rows
     * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/631 -- Configurable max String escaping check (csv)
