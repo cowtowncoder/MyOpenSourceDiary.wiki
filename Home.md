@@ -359,3 +359,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/276 -- YAML, Octal numbers
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/327 -- CSV duplicate column names check
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/643 -- CSV, space trimming
+* 2026-04-04 (sat)
+    * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/109 -- YAMLMapper not closing File on error
