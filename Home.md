@@ -364,6 +364,7 @@ For earlier years you can find entries here:
     * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/36 -- YAMLGenerator.writeComment()
 * 2026-04-06 (mon)
     * Fixed https://github.com/FasterXML/jackson-core/issues/1589 -- misleading Javadoc
+    * Implemented https://github.com/FasterXML/jackson-core/issues/1593 -- Add `JsonGenerator.writeComment(String)`, `JsonGenerator.canWriteComments()`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5884 -- Exception when using @JsonUnwrapped alongside with @JsonAlias on another property
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/pull/648 -- CSV, `TextBuffer` AIOOBE
 
