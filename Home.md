@@ -363,6 +363,7 @@ For earlier years you can find entries here:
 * 2026-04-05 (sun): Easter Sunday
     * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/36 -- YAMLGenerator.writeComment()
 * 2026-04-06 (mon)
+    * Fixed https://github.com/FasterXML/jackson-annotations/issues/344 -- @JsonFormat.locale handling improvement
     * Fixed https://github.com/FasterXML/jackson-core/issues/1561 -- 3.1.0 Javadocs broken
     * Fixed https://github.com/FasterXML/jackson-core/issues/1589 -- misleading Javadoc
     * Implemented https://github.com/FasterXML/jackson-core/issues/1593 -- Add `JsonGenerator.writeComment(String)`, `JsonGenerator.canWriteComments()`
