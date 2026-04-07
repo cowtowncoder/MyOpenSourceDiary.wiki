@@ -374,3 +374,5 @@ For earlier years you can find entries here:
     * Implemented https://github.com/FasterXML/jackson-dataformat-xml/issues/845 -- `ToXmlGenerator.writeComment()`
 * 2026-04-07 (tue)
     * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/210 -- Quote strings with leading/trailing spaces in csv (`CsvWriteFeature.QUOTE_STRINGS_WITH_LEADING_TRAILING_WHITESPACE`)
+    * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/184 -- Joda 2.14.1 dep upgrade
+
