@@ -368,3 +368,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5884 -- Exception when using @JsonUnwrapped alongside with @JsonAlias on another property
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/pull/648 -- CSV, `TextBuffer` AIOOBE
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/653 -- 2 minor fixes to Properties backend
+    * Implemented https://github.com/FasterXML/jackson-dataformat-xml/issues/845 -- `ToXmlGenerator.writeComment()`
