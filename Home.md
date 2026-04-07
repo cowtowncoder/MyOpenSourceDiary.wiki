@@ -372,3 +372,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/pull/648 -- CSV, `TextBuffer` AIOOBE
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/653 -- 2 minor fixes to Properties backend
     * Implemented https://github.com/FasterXML/jackson-dataformat-xml/issues/845 -- `ToXmlGenerator.writeComment()`
+* 2026-04-07 (tue)
+    * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/210 -- Quote strings with leading/trailing spaces in csv (`CsvWriteFeature.QUOTE_STRINGS_WITH_LEADING_TRAILING_WHITESPACE`)
