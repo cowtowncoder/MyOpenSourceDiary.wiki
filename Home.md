@@ -377,5 +377,6 @@ For earlier years you can find entries here:
     * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/210 -- Quote strings with leading/trailing spaces in csv (`CsvWriteFeature.QUOTE_STRINGS_WITH_LEADING_TRAILING_WHITESPACE`)
     * Implemented https://github.com/FasterXML/jackson-dataformats-text/issues/657 -- case-insensitive csv headers
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3205 -- Map, merge values override
-* 2026-04-08 (wed)
-    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/686 -- CBOR Long ascii decoding
+* 2026-04-08 (wed): Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/686 -- CBOR Long ascii decoding
+* 2026-04-09 (thu)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5891 -- numMapDeserializer._deserializeUsingProperties() corrupts parser state after skipping unknown enum keys
