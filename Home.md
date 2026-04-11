@@ -382,3 +382,4 @@ For earlier years you can find entries here:
 * 2026-04-10 (fri): Nothing! (went hiking)
 * 2026-04-11 (sat):
     * Released Jackson 3.1.2 -- https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.1.2
+    * Fix https://github.com/FasterXML/jackson-databind/issues/5898 -- allow "+INF"/"+Infinity"
