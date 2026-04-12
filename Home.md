@@ -380,6 +380,8 @@ For earlier years you can find entries here:
 * 2026-04-08 (wed): Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/686 -- CBOR Long ascii decoding
 * 2026-04-09 (thu): Merged fix for https://github.com/FasterXML/jackson-databind/issues/5891 -- numMapDeserializer._deserializeUsingProperties() corrupts parser state after skipping unknown enum keys
 * 2026-04-10 (fri): Nothing! (went hiking)
-* 2026-04-11 (sat):
+* 2026-04-11 (sat)
     * Released Jackson 3.1.2 -- https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.1.2
     * Fix https://github.com/FasterXML/jackson-databind/issues/5898 -- allow "+INF"/"+Infinity"
+* 2026-04-12 (sun)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/2955 -- allow unresolvable Object refs
