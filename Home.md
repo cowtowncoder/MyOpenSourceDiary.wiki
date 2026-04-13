@@ -384,4 +384,6 @@ For earlier years you can find entries here:
     * Released Jackson 3.1.2 -- https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.1.2
     * Fix https://github.com/FasterXML/jackson-databind/issues/5898 -- allow "+INF"/"+Infinity"
 * 2026-04-12 (sun)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/2736 -- Unable to deserialize `@JsonUnwrapped` `Optional<>` field
     * Fixed https://github.com/FasterXML/jackson-databind/issues/2955 -- allow unresolvable Object refs
+        * Had to revert first "fix"; regression (rare one for Claude)
