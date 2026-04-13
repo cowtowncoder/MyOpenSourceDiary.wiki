@@ -389,3 +389,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/2736 -- Unable to deserialize `@JsonUnwrapped` `Optional<>` field
     * Fixed https://github.com/FasterXML/jackson-databind/issues/2955 -- allow unresolvable Object refs
         * Had to revert first "fix"; regression (rare one for Claude)
+* 2026-03-13 (mon)
+    * Fixed https://github.com/FasterXML/jackson-modules-base/issues/343 -- Afterburner, fail on unknown
