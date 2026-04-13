@@ -391,3 +391,4 @@ For earlier years you can find entries here:
         * Had to revert first "fix"; regression (rare one for Claude)
 * 2026-03-13 (mon)
     * Fixed https://github.com/FasterXML/jackson-modules-base/issues/343 -- Afterburner, fail on unknown
+    * Fixed https://github.com/FasterXML/jackson-modules-base/issues/345 -- Afterburner deser optimization, tests
