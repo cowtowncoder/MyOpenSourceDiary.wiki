@@ -393,4 +393,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-modules-base/issues/343 -- Afterburner, fail on unknown
     * Fixed https://github.com/FasterXML/jackson-modules-base/issues/345 -- Afterburner deser optimization, tests
     * Implemented https://github.com/FasterXML/jackson-modules-base/pull/347 -- Afterburner test module (3.2)
+    * Fixed https://github.com/FasterXML/jackson-modules-base/issues/348 -- Afterburner quiet fail
     * Implemented https://github.com/FasterXML/jackson-modules-base/pull/349 -- Blackbird test module (3.2)
