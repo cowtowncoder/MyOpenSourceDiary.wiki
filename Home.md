@@ -395,3 +395,4 @@ For earlier years you can find entries here:
     * Implemented https://github.com/FasterXML/jackson-modules-base/pull/347 -- Afterburner test module (3.2)
     * Fixed https://github.com/FasterXML/jackson-modules-base/issues/348 -- Afterburner quiet fail
     * Implemented https://github.com/FasterXML/jackson-modules-base/pull/349 -- Blackbird test module (3.2)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/1496 -- ObjectIds with Builders
