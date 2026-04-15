@@ -399,3 +399,4 @@ For earlier years you can find entries here:
 * 2026-04-14 (tue): Marked https://github.com/FasterXML/jackson-databind/issues/3169 as fixed -- ObjectId w/ @JsonIgnoreProperties
 * 2026-04-15 (wed)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5911 -- `@JsonUnwrapped` with `@JsonAlias`
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5897 -- Excessive `TokenBuffer`s for Records
