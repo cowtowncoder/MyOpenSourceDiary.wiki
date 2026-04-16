@@ -400,3 +400,5 @@ For earlier years you can find entries here:
 * 2026-04-15 (wed)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5911 -- `@JsonUnwrapped` with `@JsonAlias`
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5897 -- Excessive `TokenBuffer`s for Records
+* 2026-04-16 (thu)
+    * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/85/ -- update `jakarta-mail` to 2.0.2
