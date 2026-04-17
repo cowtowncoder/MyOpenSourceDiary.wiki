@@ -402,4 +402,5 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5897 -- Excessive `TokenBuffer`s for Records
 * 2026-04-16 (thu)
     * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/85/ -- update `jakarta-mail` to 2.0.2
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/3209 -- Ext property, aliases
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5918 -- Creator properties always come first in 3.x
