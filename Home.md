@@ -404,3 +404,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/85/ -- update `jakarta-mail` to 2.0.2
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3209 -- Ext property, aliases
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5918 -- Creator properties always come first in 3.x
+* 2026-04-17 (fri)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5925 -- fix for Iterable serializer handling
