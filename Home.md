@@ -408,4 +408,5 @@ For earlier years you can find entries here:
 * 2026-04-18 (sat)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/2883 -- `@JsonUnwrapped`, dup properties.
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3178 -- `@JsonUnwrapped` deserialization results in empty nested object when using prefix
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/3547 -- `@JsonValue`, `As.EXTERNAL_PROPERTY` with `null`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5923 -- `@JsonCreator`, `@JsonValue`
