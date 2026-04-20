@@ -411,4 +411,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3547 -- `@JsonValue`, `As.EXTERNAL_PROPERTY` with `null`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5923 -- `@JsonCreator`, `@JsonValue`
 * 2026-04-19 (sun)
-    * Fixed https://github.com/FasterXML/jackson-databind/issues/2100: Using `ObjectReader.withValueToUpdate()` with JsonPOJOBuilder no longer working
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/2100 -- Using `ObjectReader.withValueToUpdate()` with JsonPOJOBuilder no longer working
+    * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/150 -- write `DOCTYPE` declaration
