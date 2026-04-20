@@ -413,3 +413,5 @@ For earlier years you can find entries here:
 * 2026-04-19 (sun)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/2100 -- Using `ObjectReader.withValueToUpdate()` with JsonPOJOBuilder no longer working
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/150 -- write `DOCTYPE` declaration
+* 2026-04-20 (mon)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5931 -- fix to `AtomicLong` from coerced String
