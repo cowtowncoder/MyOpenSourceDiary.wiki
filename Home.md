@@ -419,3 +419,4 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1598 -- `BufferRecycler` concurrency concern
     * Merged https://github.com/FasterXML/jackson-databind/pull/5931 -- fix to `AtomicLong` from coerced String
     * Implemented https://github.com/FasterXML/jackson-dataformat-xml/issues/849 -- Add prolog Comments
+    * Implemented https://github.com/FasterXML/jackson-dataformat-xml/issues/452 -- Add prolog PIs
