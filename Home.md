@@ -415,5 +415,6 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/150 -- write `DOCTYPE` declaration
 * 2026-04-20 (mon)
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1581 -- partial fix for async parser, Surrogate chars in names
+    * Merged https://github.com/FasterXML/jackson-core/pull/1597 -- 3rd party jar license packaging fix
     * Merged https://github.com/FasterXML/jackson-databind/pull/5931 -- fix to `AtomicLong` from coerced String
     * Implemented https://github.com/FasterXML/jackson-dataformat-xml/issues/849 -- Add prolog Comments
