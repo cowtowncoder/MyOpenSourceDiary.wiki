@@ -420,3 +420,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/5931 -- fix to `AtomicLong` from coerced String
     * Implemented https://github.com/FasterXML/jackson-dataformat-xml/issues/849 -- Add prolog Comments
     * Implemented https://github.com/FasterXML/jackson-dataformat-xml/issues/452 -- Add prolog PIs
+* 2026-04-21 (tue)
+    * Merged fix for https://github.com/FasterXML/jackson-annotations/issues/78 -- `@JsonApplyView`
