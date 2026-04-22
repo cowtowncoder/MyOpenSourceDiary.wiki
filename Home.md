@@ -425,6 +425,7 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-core/pull/1600 -- 3rd party License, 2.18
 * 2026-04-22 (wed)
     * Marked https://github.com/FasterXML/jackson-dataformat-xml/issues/853 as fixed -- (fixed earlier for 3.2.0)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/1921 -- Immutable POJO, updatingReader()
     * Fixed https://github.com/FasterXML/jackson-databind/issues/2747 -- External Type Id, streamContext
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5281 -- Reading into existing instance uses creator property setup instead of mutator (setter, field)
     * Implemented https://github.com/FasterXML/jackson-databind/pull/5937 -- `SerializationContext.withActiveView()`
