@@ -426,3 +426,4 @@ For earlier years you can find entries here:
 * 2026-04-22 (wed)
     * Marked https://github.com/FasterXML/jackson-dataformat-xml/issues/853 as fixed -- (fixed earlier for 3.2.0)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5281 -- Reading into existing instance uses creator property setup instead of mutator (setter, field)
+    * Implemented https://github.com/FasterXML/jackson-databind/pull/5937 -- `SerializationContext.withActiveView()`
