@@ -423,3 +423,5 @@ For earlier years you can find entries here:
 * 2026-04-21 (tue)
     * Merged fix for https://github.com/FasterXML/jackson-annotations/issues/78 -- `@JsonApplyView`
     * Merged https://github.com/FasterXML/jackson-core/pull/1600 -- 3rd party License, 2.18
+* 2026-04-22 (wed)
+    * Marked https://github.com/FasterXML/jackson-dataformat-xml/issues/853 as fixed -- (fixed earlier for 3.2.0)
