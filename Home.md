@@ -424,6 +424,8 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-annotations/issues/78 -- `@JsonApplyView`
     * Merged https://github.com/FasterXML/jackson-core/pull/1600 -- 3rd party License, 2.18
 * 2026-04-22 (wed)
+    * Implemented https://github.com/FasterXML/jackson-dataformat-xml/issues/207 -- Allow custom prefixes for Namespaces
+    * Implemented https://github.com/FasterXML/jackson-dataformat-xml/issues/541 -- Allow specifying URI of the default namespace for root element
     * Marked https://github.com/FasterXML/jackson-dataformat-xml/issues/853 as fixed -- (fixed earlier for 3.2.0)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/1921 -- Immutable POJO, updatingReader()
     * Fixed https://github.com/FasterXML/jackson-databind/issues/2747 -- External Type Id, streamContext
