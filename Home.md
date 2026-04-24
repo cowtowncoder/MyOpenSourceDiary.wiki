@@ -436,4 +436,5 @@ For earlier years you can find entries here:
     * Implemented https://github.com/FasterXML/jackson-dataformat-xml/issues/315 -- custom XML Declaration
     * Merged fix https://github.com/FasterXML/jackson-dataformat-xml/pull/857 -- XmlTest with Unwrapped Lists
 * 2026-04-24 (fri)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5941 -- `addModule()` missing addition of transitive dependencies
     * Merged https://github.com/FasterXML/jackson-databind/pull/5942 -- backport of \#5911 fix
