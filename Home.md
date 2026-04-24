@@ -433,3 +433,4 @@ For earlier years you can find entries here:
     * Implemented https://github.com/FasterXML/jackson-databind/pull/5937 -- `SerializationContext.withActiveView()`
 * 2026-04-23 (thu)
     * Fixed https://github.com/FasterXML/jackson-core/issues/1602 -- DataInput-backed parser, maxNameLen enforcement
+    * Implemented https://github.com/FasterXML/jackson-dataformat-xml/issues/315 -- custom XML Declaration
