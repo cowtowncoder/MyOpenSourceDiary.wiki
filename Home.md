@@ -438,3 +438,6 @@ For earlier years you can find entries here:
 * 2026-04-24 (fri)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5941 -- `addModule()` missing addition of transitive dependencies
     * Merged https://github.com/FasterXML/jackson-databind/pull/5942 -- backport of \#5911 fix
+    * Released Jackson 2.18.7: https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.18.7
+* 2026-04-26 (sun)
+    * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/556 -- explicit fail on nested array serialization
