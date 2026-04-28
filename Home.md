@@ -442,3 +442,4 @@ For earlier years you can find entries here:
 * 2026-04-26 (sun): Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/556 -- explicit fail on nested array serialization
 * 2026-04-27 (mon)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5909 -- Object Id with Builders
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5946 -- Object with `T[]`
