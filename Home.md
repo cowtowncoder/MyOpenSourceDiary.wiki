@@ -443,3 +443,5 @@ For earlier years you can find entries here:
 * 2026-04-27 (mon)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5909 -- Object Id with Builders
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5946 -- Object with `T[]`
+* 2026-04-30 (thu)
+    * Backported https://github.com/FasterXML/jackson-databind/pull/5931 -- fix to `AtomicLong` from coerced String into 2.21
