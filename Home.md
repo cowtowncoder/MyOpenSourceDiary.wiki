@@ -447,3 +447,9 @@ For earlier years you can find entries here:
     * Backported https://github.com/FasterXML/jackson-databind/pull/5931 -- fix to `AtomicLong` from coerced String -- into 2.21
     * Backported https://github.com/FasterXML/jackson-databind/issues/3316 -- fix to Dates, Locale handling -- into 2.22
     * Backported https://github.com/FasterXML/jackson-databind/issues/3573 -- fix to UUID exclusion -- into 2.22
+
+### May
+
+* 2026-05-01 (fri)
+    * Jackson 3.1.3: https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.1.3
+    * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/90 -- Add Root attributes
