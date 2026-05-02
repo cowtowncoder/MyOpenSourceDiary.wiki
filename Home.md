@@ -453,3 +453,5 @@ For earlier years you can find entries here:
 * 2026-05-01 (fri)
     * Jackson 3.1.3: https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.1.3
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/90 -- Add Root attributes
+* 2026-05-02 (sat)
+    * Implemented https://github.com/FasterXML/jackson-dataformat-xml/issues/484 -- Allow Root element wrapping
