@@ -457,3 +457,4 @@ For earlier years you can find entries here:
 * 2026-05-04 (mon)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5745 -- Support `@JsonApplyView`
     * Merged https://github.com/FasterXML/jackson-databind/pull/5950 -- fix `UUIDDeserialize` vs AIOOBE 
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5952 -- `@JsonIgnore` vs `@JsonAnySetter`
