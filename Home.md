@@ -459,3 +459,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/5950 -- fix `UUIDDeserialize` vs AIOOBE 
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5952 -- `@JsonIgnore` vs `@JsonAnySetter`
     * Merged https://github.com/FasterXML/jackson-databind/pull/5956 -- fix for float-to-Byte coercion range check
+* 2026-05-05 (tue)
+    * Fixed https://github.com/FasterXML/jackson-databind/pull/5957 -- `MonthDeserializer`, unwrap array checks
