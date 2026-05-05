@@ -454,4 +454,6 @@ For earlier years you can find entries here:
     * Jackson 3.1.3: https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.1.3
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/90 -- Add Root attributes
 * 2026-05-02 (sat): Implemented https://github.com/FasterXML/jackson-dataformat-xml/issues/484 -- Allow Root element wrapping
-* 2026-05-04 (mon): Merged fix for https://github.com/FasterXML/jackson-databind/issues/5745 -- Support `@JsonApplyView`
+* 2026-05-04 (mon)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5745 -- Support `@JsonApplyView`
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5950 -- fix `UUIDDeserialize` vs AIOOBE 
