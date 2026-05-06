@@ -464,3 +464,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/pull/5957 -- `MonthDeserializer`, unwrap array checks
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5958 -- Ext Type Id deser, Views
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5960 -- deprecate `SubTypeValidator`
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5962 -- Case-insensitive deserialization may use wrong `@JsonIgnoreProperties`
