@@ -465,3 +465,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5958 -- Ext Type Id deser, Views
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5960 -- deprecate `SubTypeValidator`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5962 -- Case-insensitive deserialization may use wrong `@JsonIgnoreProperties`
+* 2026-05-06 (wed)
+    * Fixed https://github.com/FasterXML/jackson-databind/pull/5967 -- Renamed ignored + renamed setter
