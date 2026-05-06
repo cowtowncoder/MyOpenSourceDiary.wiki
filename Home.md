@@ -462,3 +462,4 @@ For earlier years you can find entries here:
 * 2026-05-05 (tue)
     * Fixed https://github.com/FasterXML/jackson-databind/pull/5951 -- `InetSocketAddress` resolving
     * Fixed https://github.com/FasterXML/jackson-databind/pull/5957 -- `MonthDeserializer`, unwrap array checks
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5958 -- Ext Type Id deser, Views
