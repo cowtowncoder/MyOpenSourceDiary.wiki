@@ -468,4 +468,5 @@ For earlier years you can find entries here:
 * 2026-05-06 (wed)
     * Fixed https://github.com/FasterXML/jackson-databind/pull/5967 -- Renamed ignored + renamed setter
     * Fixed https://github.com/FasterXML/jackson-databind/pull/5969 -- `@JsonView` by-passed for some "setterless" creator properties
+    * Fixed https://github.com/FasterXML/jackson-databind/pull/5971 -- `@JsonView` by-passed for unwrapped creator parameters
     * Merged https://github.com/FasterXML/jackson-databind/pull/5972 -- Refactor Record tests (combine test classes)
