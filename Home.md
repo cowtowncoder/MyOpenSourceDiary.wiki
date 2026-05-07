@@ -470,3 +470,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/pull/5969 -- `@JsonView` by-passed for some "setterless" creator properties
     * Fixed https://github.com/FasterXML/jackson-databind/pull/5971 -- `@JsonView` by-passed for unwrapped creator parameters
     * Merged https://github.com/FasterXML/jackson-databind/pull/5972 -- Refactor Record tests (combine test classes)
+    * Fixed https://github.com/FasterXML/jackson-databind/pull/5974 -- `@JsonIgnore` on Record property ignored with `PropertyNamingStrategy`
