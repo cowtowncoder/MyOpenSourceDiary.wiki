@@ -474,3 +474,5 @@ For earlier years you can find entries here:
 * 2026-05-07 (thu)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5975 -- Parameters with an `ImplicitPropertyName` that matches the name of a property marked as `READ_ONLY` are ignored during deserialization
     * Merged https://github.com/FasterXML/jackson-databind/pull/5977 -- Apply per-property DYNAMIC typing override to `ObjectArraySerializer`
+* 2026-05-08 (fri)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5979 -- complete [databind#1075] fix
