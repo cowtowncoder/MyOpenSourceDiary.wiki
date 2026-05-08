@@ -476,3 +476,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/5977 -- Apply per-property DYNAMIC typing override to `ObjectArraySerializer`
 * 2026-05-08 (fri)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5979 -- complete [databind#1075] fix
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5981 -- PolymorphicTypeValidator, allowArrays fix
