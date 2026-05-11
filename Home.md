@@ -477,3 +477,5 @@ For earlier years you can find entries here:
 * 2026-05-08 (fri)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5979 -- complete [databind#1075] fix
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5981 -- PolymorphicTypeValidator, allowArrays fix
+* 2026-05-11 (mon)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/5987 -- Failing test for [databind#4672]
