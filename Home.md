@@ -480,3 +480,4 @@ For earlier years you can find entries here:
 * 2026-05-11 (mon)
     * Merged https://github.com/FasterXML/jackson-databind/pull/5987 -- Failing test for [databind#4672]
     * Fixed https://github.com/FasterXML/jackson-databind/pull/5988 -- Validation for Generic Type Parameters for Polymorphic deserialization
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/691 -- CBOR Ascii decoding tests, minor refactoring
