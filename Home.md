@@ -489,6 +489,7 @@ For earlier years you can find entries here:
 * 2026-05-13 (wed)
     * Tons of Woodstox issues fixed, f.ex
         * https://github.com/FasterXML/woodstox/issues/12 -- Name hashing improvements
+        * https://github.com/FasterXML/woodstox/issues/91 -- Location, external entities
         * https://github.com/FasterXML/woodstox/issues/95 -- writeRaw() closing START_ELEMENT
         * https://github.com/FasterXML/woodstox/issues/156 -- StreamScanner.getLocation() Javadocs wrong
         * https://github.com/FasterXML/woodstox/issues/184 -- Notations from ext subset fail
