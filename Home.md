@@ -481,5 +481,14 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/5987 -- Failing test for [databind#4672]
     * Fixed https://github.com/FasterXML/jackson-databind/pull/5988 -- Validation for Generic Type Parameters for Polymorphic deserialization
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/691 -- CBOR Ascii decoding tests, minor refactoring
+* 2026-05-12 (tue)
+   * Fixed https://github.com/FasterXML/woodstox/issues/113 -- `IllegalStateException` on invalid close tags
+   * Merged fix for https://github.com/FasterXML/woodstox/issues/179 -- Schema validation problems
+   * Fixed https://github.com/FasterXML/woodstox/issues/226 -- XMLResolver for SAX Factory
+   * Fixed https://github.com/FasterXML/woodstox/pull/266 -- Exception construction streamlining
 * 2026-05-13 (wed)
-    * Tons of Woodstox issues fixed
+    * Tons of Woodstox issues fixed, f.ex
+        * https://github.com/FasterXML/woodstox/issues/95 -- writeRaw() closing START_ELEMENT
+        * https://github.com/FasterXML/woodstox/issues/156 -- StreamScanner.getLocation() Javadocs wrong
+        * https://github.com/FasterXML/woodstox/issues/184 -- Notations from ext subset fail
+        * https://github.com/FasterXML/woodstox/issues/201 -- Invalid char checking for CDATA
