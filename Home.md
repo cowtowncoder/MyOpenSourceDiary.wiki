@@ -495,3 +495,4 @@ For earlier years you can find entries here:
         * https://github.com/FasterXML/woodstox/issues/184 -- Notations from ext subset fail
         * https://github.com/FasterXML/woodstox/issues/201 -- Invalid char checking for CDATA
         * https://github.com/FasterXML/woodstox/pull/277 -- MSV validation error improvements
+        * https://github.com/FasterXML/woodstox/pull/278 -- Failing test for MSV validation issue
