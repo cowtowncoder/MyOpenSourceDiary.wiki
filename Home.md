@@ -502,6 +502,7 @@ For earlier years you can find entries here:
 * 2026-05-14 - 17 (thu-sun): Vacation to Napa!
 * 2026-05-18 (mon)
     * Aalto Backlog Bash:
+        * Implemented https://github.com/FasterXML/aalto-xml/issues/5 -- Writer-side validation
         * Fixed github.com/FasterXML/aalto-xml/issues/66 -- getAttributeValue(), `null` namespace URI
         * Fixed https://github.com/FasterXML/aalto-xml/issues/73 -- getLocation(), non-UTF8 prolog)
         * Fixed https://github.com/FasterXML/aalto-xml/issues/79 -- DTDName truncation in Async
