@@ -499,3 +499,6 @@ For earlier years you can find entries here:
         * https://github.com/FasterXML/woodstox/pull/278 -- Failing test for MSV validation issue
         * https://github.com/FasterXML/woodstox/issues/279 -- deprecate unused `WstxInputProperty`
         * https://github.com/FasterXML/woodstox/pull/283 -- Failing test for [woodstox#87] (SOE on large `maxOccurs` on XML Schema)
+* 2026-05-14 - 17 (thu-sun): Vacation to Napa!
+* 2026-05-18 (mon)
+    * Merged fix https://github.com/FasterXML/jackson-dataformats-text/pull/672 -- TOML number parsing
