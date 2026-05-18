@@ -501,8 +501,10 @@ For earlier years you can find entries here:
         * https://github.com/FasterXML/woodstox/pull/283 -- Failing test for [woodstox#87] (SOE on large `maxOccurs` on XML Schema)
 * 2026-05-14 - 17 (thu-sun): Vacation to Napa!
 * 2026-05-18 (mon)
-    * Fixed github.com/FasterXML/aalto-xml/issues/66 -- getAttributeValue(), `null` namespace URI
-    * Fixed https://github.com/FasterXML/aalto-xml/issues/73 -- getLocation(), non-UTF8 prolog)
-    * Fixed https://github.com/FasterXML/aalto-xml/issues/79 -- DTDName truncation in Async
-    * Fixed https://github.com/FasterXML/aalto-xml/issues/97 -- Default NS, "" vs `null`
+    * Aalto Backlog Bash:
+        * Fixed github.com/FasterXML/aalto-xml/issues/66 -- getAttributeValue(), `null` namespace URI
+        * Fixed https://github.com/FasterXML/aalto-xml/issues/73 -- getLocation(), non-UTF8 prolog)
+        * Fixed https://github.com/FasterXML/aalto-xml/issues/79 -- DTDName truncation in Async
+        * Fixed https://github.com/FasterXML/aalto-xml/issues/80 -- SAX `Attributes.getValue(String qName)` sometimes returns values from previous elements
+        * Fixed https://github.com/FasterXML/aalto-xml/issues/97 -- Default NS, "" vs `null`
     * Merged fix https://github.com/FasterXML/jackson-dataformats-text/pull/672 -- TOML number parsing
