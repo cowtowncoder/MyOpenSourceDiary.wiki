@@ -501,5 +501,6 @@ For earlier years you can find entries here:
         * https://github.com/FasterXML/woodstox/pull/283 -- Failing test for [woodstox#87] (SOE on large `maxOccurs` on XML Schema)
 * 2026-05-14 - 17 (thu-sun): Vacation to Napa!
 * 2026-05-18 (mon)
+    * Fix github.com/FasterXML/aalto-xml/issues/66 -- getAttributeValue(), `null` namespace URI
     * Fix https://github.com/FasterXML/aalto-xml/issues/97 -- Default NS, "" vs `null`
     * Merged fix https://github.com/FasterXML/jackson-dataformats-text/pull/672 -- TOML number parsing
