@@ -511,3 +511,5 @@ For earlier years you can find entries here:
         * Fixed https://github.com/FasterXML/aalto-xml/issues/100 -- Write CDATA, `]]>`
         * Fixed https://github.com/FasterXML/aalto-xml/issues/129 -- CDATA, `]]>`, buffer boundary
     * Merged fix https://github.com/FasterXML/jackson-dataformats-text/pull/672 -- TOML number parsing
+* 2026-05-19 (tue)
+    * Aalto 1.4.0 release: https://github.com/FasterXML/aalto-xml/wiki#140
