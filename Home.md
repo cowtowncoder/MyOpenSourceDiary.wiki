@@ -509,4 +509,5 @@ For earlier years you can find entries here:
         * Fixed https://github.com/FasterXML/aalto-xml/issues/80 -- SAX `Attributes.getValue(String qName)` sometimes returns values from previous elements
         * Fixed https://github.com/FasterXML/aalto-xml/issues/97 -- Default NS, "" vs `null`
         * Fixed https://github.com/FasterXML/aalto-xml/issues/100 -- Write CDATA, `]]>`
+        * Fixed https://github.com/FasterXML/aalto-xml/issues/129 -- CDATA, `]]>`, buffer boundary
     * Merged fix https://github.com/FasterXML/jackson-dataformats-text/pull/672 -- TOML number parsing
