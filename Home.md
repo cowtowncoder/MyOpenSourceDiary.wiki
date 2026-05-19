@@ -513,3 +513,4 @@ For earlier years you can find entries here:
     * Merged fix https://github.com/FasterXML/jackson-dataformats-text/pull/672 -- TOML number parsing
 * 2026-05-19 (tue)
     * Aalto 1.4.0 release: https://github.com/FasterXML/aalto-xml/wiki#140
+    * Merged fix for https://github.com/FasterXML/woodstox/issues/162 -- Add support for XMLConstants.ACCESS_EXTERNAL_DTD
