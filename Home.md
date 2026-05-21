@@ -518,3 +518,4 @@ For earlier years you can find entries here:
     * Woodstox 7.2.0 release: https://github.com/FasterXML/woodstox/wiki/Woodstox-Release-7.2
 * 2026-05-20 (wed)
     * Merged https://github.com/FasterXML/jackson-core/pull/1611 -- async, Number limit
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5993 -- Turkish I, property name mangling
