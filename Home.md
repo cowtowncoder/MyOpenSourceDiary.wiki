@@ -520,3 +520,6 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-core/pull/1611 -- async, Number limit
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/5993 -- Turkish I, property name mangling
 * 2026-05-21 (thu)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6003 -- @JsonView filtering w/ Creators (2.18)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6004 -- @JsonView filtering w/ Creators (3.1)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6006 -- test refactoring
