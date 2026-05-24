@@ -529,3 +529,5 @@ For earlier years you can find entries here:
 * 2026-05-24 (sun)
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/667 -- TOML parser: out-of-range datetime/date/time field values not rejected
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/669 -- TOML issue wrt invalid tables
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/6011 -- Add `MapperFeature.FIX_FIELD_NAME_UPPER_CASE_PREFIX` in `MapperBuilder.configureForJackson2()`
+
