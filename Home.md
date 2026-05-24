@@ -526,3 +526,5 @@ For earlier years you can find entries here:
 * 2026-05-22 (fri)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6001 -- Custom `@JsonUnwrapped` deserializer
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/675 -- Fixes 2 TOML issues
+* 2026-05-24 (sun)
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/669 -- TOML issue wrt invalid tables
