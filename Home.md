@@ -533,5 +533,7 @@ For earlier years you can find entries here:
 * 2026-05-25 (mon) -- Memorial Day / Leia's Birthday
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/679 -- TOML Number length constraints checkin fix for 2.18+
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/680 -- YAML Number length constraints checkin fix for 3.x
-* 2026-05-26 (tue)
-    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/693 -- Avro, BigDecimal length check
+* 2026-05-26 (tue): Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/693 -- Avro, BigDecimal length check
+* 2026-05-27 (wed)
+    * Merged fix for https://github.com/FasterXML/jackson-core/issues/707 -- allow hexadecimal numbers for JSON5 compatibility
+
