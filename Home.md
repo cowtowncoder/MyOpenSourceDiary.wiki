@@ -537,4 +537,6 @@ For earlier years you can find entries here:
 * 2026-05-27 (wed)
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/707 -- allow hexadecimal numbers for JSON5 compatibility
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/696 -- Ion, BigNumber constraints validation
-
+* 2026-05-28 (thu)
+    * Created https://github.com/FasterXML/jackson-databind/security/advisories/GHSA-3wrr-7qpf-2prh
+        * for https://github.com/FasterXML/jackson-databind/issues/3447
