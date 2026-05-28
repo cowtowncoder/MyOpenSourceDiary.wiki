@@ -536,4 +536,5 @@ For earlier years you can find entries here:
 * 2026-05-26 (tue): Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/693 -- Avro, BigDecimal length check
 * 2026-05-27 (wed)
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/707 -- allow hexadecimal numbers for JSON5 compatibility
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/696 -- Ion, BigNumber constraints validation
 
