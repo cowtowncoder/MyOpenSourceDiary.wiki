@@ -540,4 +540,5 @@ For earlier years you can find entries here:
 * 2026-05-28 (thu)
     * Created https://github.com/FasterXML/jackson-databind/security/advisories/GHSA-3wrr-7qpf-2prh
         * for https://github.com/FasterXML/jackson-databind/issues/3447
-    * Fixed https://github.com/FasterXML/jackson-databind/issues/6017: Make `@JsonUnwrapped` compatible with `@JsonDeserialize(converter = )`
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/5980 -- `JsonParser.currentValue()` overridden 
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/6017 -- Make `@JsonUnwrapped` compatible with `@JsonDeserialize(converter = )`
