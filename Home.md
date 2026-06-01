@@ -544,5 +544,6 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6017 -- Make `@JsonUnwrapped` compatible with `@JsonDeserialize(converter = )`
     * Jackson 2.18.8 release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.18.8
     * Jackson 2.21.4 release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.21.4
-* 2026-05-29 (fri)
-    * Jackson 3.1.4 release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.1.4
+* 2026-05-29 (fri): Jackson 3.1.4 release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.1.4
+* 2026-05-31 (sun): Jackson 2.22.0 release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.22.0
+    * Problem with `jackson-core` publishing
