@@ -547,3 +547,8 @@ For earlier years you can find entries here:
 * 2026-05-29 (fri): Jackson 3.1.4 release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.1.4
 * 2026-05-31 (sun): Jackson 2.22.0 release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.22.0
     * Problem with `jackson-core` publishing
+
+### June
+
+* 2026-06-01 (mon)
+    * Fixed https://github.com/FasterXML/jackson-core/issues/1616 -- `JsonParserSequence`
