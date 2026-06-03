@@ -556,3 +556,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/woodstox/pull/291 -- UTF8Reader, reject overlong encodings
     * Merged fix for https://github.com/FasterXML/woodstox/issues/292 -- Invalid char entity refs
     * Merged https://github.com/FasterXML/woodstox/pull/293 -- UTF32Reader reject invalid
+* 2026-06-03 (wed)
+    * Jackson 2.22.0 release, Take 2
