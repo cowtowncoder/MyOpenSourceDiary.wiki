@@ -558,3 +558,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/woodstox/pull/293 -- UTF32Reader reject invalid
 * 2026-06-03 (wed)
     * Jackson 2.22.0 release, Take 2
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/684 -- TOML compliancy test suite as part of regular Maven workflow.
+
