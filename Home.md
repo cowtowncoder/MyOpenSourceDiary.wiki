@@ -550,5 +550,8 @@ For earlier years you can find entries here:
 
 ### June
 
-* 2026-06-01 (mon)
-    * Fixed https://github.com/FasterXML/jackson-core/issues/1616 -- `JsonParserSequence`
+* 2026-06-01 (mon): Fixed https://github.com/FasterXML/jackson-core/issues/1616 -- `JsonParserSequence`
+* 2026-06-02 (tue)
+    * Merged https://github.com/FasterXML/woodstox/pull/291 -- UTF8Reader, reject overlong encodings
+    * Merged fix for https://github.com/FasterXML/woodstox/issues/292 -- Invalid char entity refs
+    * Merged https://github.com/FasterXML/woodstox/pull/293 -- UTF32Reader reject invalid
