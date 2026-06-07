@@ -563,3 +563,4 @@ For earlier years you can find entries here:
 * 2026-06-04 (thu): Test coverage improvements with Claude from CSV, YAML (very significant increase for both)
 * 2026-06097 (sun)
     * Merged https://github.com/FasterXML/woodstox/pull/297 -- NMTOKEN validation fix
+    * Merged https://github.com/FasterXML/woodstox/pull/299 -- Another NMTOKEN validation fix
