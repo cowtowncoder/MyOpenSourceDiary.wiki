@@ -564,3 +564,5 @@ For earlier years you can find entries here:
 * 2026-06097 (sun)
     * Merged https://github.com/FasterXML/woodstox/pull/297 -- NMTOKEN validation fix
     * Merged https://github.com/FasterXML/woodstox/pull/299 -- Another NMTOKEN validation fix
+    * Woodstox 7.2.1 release: https://github.com/FasterXML/woodstox/wiki/Woodstox-Release-7.2
+        * and `jackson-bom` 3.x update etc
