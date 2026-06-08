@@ -561,8 +561,11 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/684 -- TOML compliancy test suite as part of regular Maven workflow.
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/685 -- TOML 1.1 compatibility
 * 2026-06-04 (thu): Test coverage improvements with Claude from CSV, YAML (very significant increase for both)
-* 2026-06097 (sun)
+* 2026-06-07 (sun)
     * Merged https://github.com/FasterXML/woodstox/pull/297 -- NMTOKEN validation fix
     * Merged https://github.com/FasterXML/woodstox/pull/299 -- Another NMTOKEN validation fix
     * Woodstox 7.2.1 release: https://github.com/FasterXML/woodstox/wiki/Woodstox-Release-7.2
         * and `jackson-bom` 3.x update etc
+* 2026-06-08 (mon)
+    * Rewrote https://github.com/FasterXML/jackson/blob/main/VERSIONING.md, https://github.com/FasterXML/jackson#jackson-versions-releases
+
