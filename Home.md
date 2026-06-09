@@ -569,4 +569,5 @@ For earlier years you can find entries here:
 * 2026-06-08 (mon)
     * Rewrote https://github.com/FasterXML/jackson/blob/main/VERSIONING.md, https://github.com/FasterXML/jackson#jackson-versions-releases
     * Jackson 3.2.0 release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.2
-
+* 2026-06-09 (tue)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/6028 -- Unwrapped, error message
