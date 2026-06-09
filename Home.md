@@ -568,4 +568,5 @@ For earlier years you can find entries here:
         * and `jackson-bom` 3.x update etc
 * 2026-06-08 (mon)
     * Rewrote https://github.com/FasterXML/jackson/blob/main/VERSIONING.md, https://github.com/FasterXML/jackson#jackson-versions-releases
+    * Jackson 3.2.0 release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.2
 
