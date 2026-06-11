@@ -570,6 +570,6 @@ For earlier years you can find entries here:
     * Rewrote https://github.com/FasterXML/jackson/blob/main/VERSIONING.md, https://github.com/FasterXML/jackson#jackson-versions-releases
     * Jackson 3.2.0 release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.2
 * 2026-06-09 (tue): Fixed https://github.com/FasterXML/jackson-databind/issues/6028 -- Unwrapped, error message
-* 2026-06-10 (wed)
-    * Merged https://github.com/FasterXML/jackson-databind/pull/6022 -- fix for apply content @JsonInclude in StringCollectionSerializer.serializeWithType
-
+* 2026-06-10 (wed): Merged https://github.com/FasterXML/jackson-databind/pull/6022 -- fix for apply content @JsonInclude in StringCollectionSerializer.serializeWithType
+* 2026-06-11 (thu):
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/700 -- bad CBOR/SmileMapper SPI
