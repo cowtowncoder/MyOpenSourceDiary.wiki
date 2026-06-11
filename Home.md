@@ -573,3 +573,4 @@ For earlier years you can find entries here:
 * 2026-06-10 (wed): Merged https://github.com/FasterXML/jackson-databind/pull/6022 -- fix for apply content @JsonInclude in StringCollectionSerializer.serializeWithType
 * 2026-06-11 (thu):
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/700 -- bad CBOR/SmileMapper SPI
+    * Merged https://github.com/FasterXML/woodstox/pull/301/ -- fix for Xml11 name char validation
