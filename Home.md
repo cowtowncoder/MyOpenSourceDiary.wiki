@@ -575,5 +575,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/700 -- bad CBOR/SmileMapper SPI
     * Merged https://github.com/FasterXML/woodstox/pull/301/ -- fix for Xml11 name char validation
 * 2026-06-12 - 2026-06-14 (fri-sun): Trip to Las Vegas!
-* 2026-06-15 (mon)
-    * 7 CVE assignments
+* 2026-06-15 (mon): 7 CVE assignments
+* 2026-06-16 (tue):
