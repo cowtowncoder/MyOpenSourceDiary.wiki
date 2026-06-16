@@ -577,3 +577,4 @@ For earlier years you can find entries here:
 * 2026-06-12 - 2026-06-14 (fri-sun): Trip to Las Vegas!
 * 2026-06-15 (mon): 7 CVE assignments
 * 2026-06-16 (tue):
+    * Fix `jackson-integration-tests` / 3.3.0-SNAPSHOT
