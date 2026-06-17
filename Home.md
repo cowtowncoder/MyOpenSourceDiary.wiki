@@ -579,4 +579,5 @@ For earlier years you can find entries here:
 * 2026-06-16 (tue):
     * Fix `jackson-integration-tests` / 3.3.0-SNAPSHOT
     * Fix https://github.com/FasterXML/jackson-databind/issues/6031 -- `@JsonAlias` / `@JsonIgnore`
+    * Merged https://github.com/FasterXML/woodstox/pull/300 -- Surrogate pair writes
     * Merged https://github.com/FasterXML/woodstox/pull/303 -- Fix for "split ]]>"
