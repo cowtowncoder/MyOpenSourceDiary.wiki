@@ -581,3 +581,5 @@ For earlier years you can find entries here:
     * Fix https://github.com/FasterXML/jackson-databind/issues/6031 -- `@JsonAlias` / `@JsonIgnore`
     * Merged https://github.com/FasterXML/woodstox/pull/300 -- Surrogate pair writes
     * Merged https://github.com/FasterXML/woodstox/pull/303 -- Fix for "split ]]>"
+* 2026-06-16 (thu):
+    * Merge https://github.com/FasterXML/jackson-databind/pull/6039 -- Backport [databind#5962] fix into 2.18
