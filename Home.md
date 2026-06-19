@@ -584,3 +584,4 @@ For earlier years you can find entries here:
 * 2026-06-16 (thu):
     * Merge https://github.com/FasterXML/jackson-databind/pull/6039 -- Backport [databind#5962] fix into 2.18
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6040 -- wrong token on error message
+    * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/871 -- Incorrect deserialization of unwrapped `List`s from "null" input (regression due to #627)
