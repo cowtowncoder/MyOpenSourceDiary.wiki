@@ -586,5 +586,6 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6040 -- wrong token on error message
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/871 -- Incorrect deserialization of unwrapped `List`s from "null" input (regression due to #627)
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/pull/873 -- `@JsonApplyView` support
-* 2026-06-19 (fri):
-    * Fixed https://github.com/FasterXML/jackson-databind/issues/1127 -- Container types, `EXTERNAL_PROPERTY` usage
+* 2026-06-19 (fri): Fixed https://github.com/FasterXML/jackson-databind/issues/1127 -- Container types, `EXTERNAL_PROPERTY` usage
+* 2026-06-21 (sun)
+    * Merged fix https://github.com/FasterXML/jackson-databind/pull/6048 -- StringCollectionDeserializer, contentConverter
