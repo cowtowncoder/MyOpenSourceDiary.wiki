@@ -591,3 +591,4 @@ For earlier years you can find entries here:
 * 2026-06-22 (mon): Merged fix https://github.com/FasterXML/woodstox/pull/306/ -- TextEscaper, writeEscapedAttrValue()
 * 2026-06-23 (tue)
     * Fixed https://github.com/FasterXML/woodstox/issues/308 -- Non-ns stream writer, validator, attributes
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6049 -- prep for linking NodeCursor, TreeTraversingParser
