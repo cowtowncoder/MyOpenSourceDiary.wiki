@@ -596,3 +596,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6043 -- POJO-as-Array, unknown property
 * 2026-06-25 (thu)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/1803 -- `TreeTraversingParser`, parent context
+    * Merged fix for https://github.com/FasterXML/jackson-core/issues/1622 -- Base64 buffer size allocations
