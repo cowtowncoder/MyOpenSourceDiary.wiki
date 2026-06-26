@@ -588,8 +588,11 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/pull/873 -- `@JsonApplyView` support
 * 2026-06-19 (fri): Fixed https://github.com/FasterXML/jackson-databind/issues/1127 -- Container types, `EXTERNAL_PROPERTY` usage
 * 2026-06-21 (sun): Merged fix https://github.com/FasterXML/jackson-databind/pull/6048 -- StringCollectionDeserializer, contentConverter
+* --- New job starts at Apple!!! ---
 * 2026-06-22 (mon): Merged fix https://github.com/FasterXML/woodstox/pull/306/ -- TextEscaper, writeEscapedAttrValue()
 * 2026-06-23 (tue)
     * Fixed https://github.com/FasterXML/woodstox/issues/308 -- Non-ns stream writer, validator, attributes
     * Merged https://github.com/FasterXML/jackson-databind/pull/6049 -- prep for linking NodeCursor, TreeTraversingParser
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6043 -- POJO-as-Array, unknown property
+* 2026-06-25 (thu)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/1803 -- `TreeTraversingParser`, parent context
