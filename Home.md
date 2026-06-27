@@ -597,3 +597,5 @@ For earlier years you can find entries here:
 * 2026-06-25 (thu)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/1803 -- `TreeTraversingParser`, parent context
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1622 -- Base64 buffer size allocations
+* 2026-06-26 (fri)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6060 -- `@JsonView` vs `@JsonUnwrapped`, Setter/Field properties
