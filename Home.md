@@ -599,3 +599,4 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1622 -- Base64 buffer size allocations
 * 2026-06-26 (fri)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6060 -- `@JsonView` vs `@JsonUnwrapped`, Setter/Field properties
+    * Merged https://github.com/FasterXML/jackson-core/pull/1626 -- force use of JDK21 for jackson-core release, for Javadoc publishing
