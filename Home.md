@@ -601,3 +601,7 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6060 -- `@JsonView` vs `@JsonUnwrapped`, Setter/Field properties
     * Merged https://github.com/FasterXML/jackson-core/pull/1626 -- force use of JDK21 for jackson-core release, for Javadoc publishing
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6059 -- `byte[]` with `valueToTree()`
+
+### July
+
+* 2026-07-02 (thu): Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/696 -- TOML NaN generation
