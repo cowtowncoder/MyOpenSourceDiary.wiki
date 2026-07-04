@@ -605,3 +605,5 @@ For earlier years you can find entries here:
 ### July
 
 * 2026-07-02 (thu): Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/696 -- TOML NaN generation
+* 2026-07-03 (fri)
+   * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6068 -- ObjectMapper.convertValue() throws IAE
