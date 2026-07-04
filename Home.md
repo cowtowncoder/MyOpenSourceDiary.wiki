@@ -607,3 +607,6 @@ For earlier years you can find entries here:
 * 2026-07-02 (thu): Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/696 -- TOML NaN generation
 * 2026-07-03 (fri)
    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6068 -- ObjectMapper.convertValue() throws IAE
+   * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/705 -- Backport protobuf fix [#73]
+   * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/134 -- Proto3 fix wrt repeated fields
+   * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/706 -- Backport protobuf fix [#598]
