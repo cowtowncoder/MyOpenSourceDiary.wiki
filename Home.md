@@ -610,3 +610,6 @@ For earlier years you can find entries here:
    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/705 -- Backport protobuf fix [#73]
    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/134 -- Proto3 fix wrt repeated fields
    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/706 -- Backport protobuf fix [#598]
+* 2026-07-05 (sun)
+   * Merged https://github.com/FasterXML/jackson-databind/pull/6054 -- 2.18 variant of EXTERNAL_PROPERTY, `@JsonView` filtering
+   * Merged https://github.com/FasterXML/jackson-databind/pull/6055 -- 3.1 variant of EXTERNAL_PROPERTY, `@JsonView` filtering
