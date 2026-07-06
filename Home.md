@@ -613,3 +613,4 @@ For earlier years you can find entries here:
 * 2026-07-05 (sun)
    * Merged https://github.com/FasterXML/jackson-databind/pull/6054 -- 2.18 variant of EXTERNAL_PROPERTY, `@JsonView` filtering
    * Merged https://github.com/FasterXML/jackson-databind/pull/6055 -- 3.1 variant of EXTERNAL_PROPERTY, `@JsonView` filtering
+   * Merged https://github.com/FasterXML/woodstox/pull/310 -- XML encoding name validation
