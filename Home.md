@@ -606,13 +606,15 @@ For earlier years you can find entries here:
 
 * 2026-07-02 (thu): Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/696 -- TOML NaN generation
 * 2026-07-03 (fri)
-   * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6068 -- ObjectMapper.convertValue() throws IAE
-   * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/705 -- Backport protobuf fix [#73]
-   * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/134 -- Proto3 fix wrt repeated fields
-   * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/706 -- Backport protobuf fix [#598]
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6068 -- ObjectMapper.convertValue() throws IAE
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/705 -- Backport protobuf fix [#73]
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/134 -- Proto3 fix wrt repeated fields
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/706 -- Backport protobuf fix [#598]
 * 2026-07-05 (sun)
-   * Merged https://github.com/FasterXML/jackson-databind/pull/6054 -- 2.18 variant of EXTERNAL_PROPERTY, `@JsonView` filtering
-   * Merged https://github.com/FasterXML/jackson-databind/pull/6055 -- 3.1 variant of EXTERNAL_PROPERTY, `@JsonView` filtering
-   * Merged https://github.com/FasterXML/jackson-databind/pull/6058 -- Do not allow DNS resolution when deserializing `InetAddress`
-   * Merged https://github.com/FasterXML/woodstox/pull/310 -- XML encoding name validation
-   * Merged https://github.com/FasterXML/woodstox/pull/311 -- Comments ending with "-"
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6054 -- 2.18 variant of EXTERNAL_PROPERTY, `@JsonView` filtering
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6055 -- 3.1 variant of EXTERNAL_PROPERTY, `@JsonView` filtering
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6058 -- Do not allow DNS resolution when deserializing `InetAddress`
+    * Merged https://github.com/FasterXML/woodstox/pull/310 -- XML encoding name validation
+    * Merged https://github.com/FasterXML/woodstox/pull/311 -- Comments ending with "-"
+* 2026-07-06 (mon)
+    * Jackson 2.21.5 release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.21.5
