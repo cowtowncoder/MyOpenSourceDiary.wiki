@@ -618,4 +618,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/woodstox/pull/311 -- Comments ending with "-"
 * 2026-07-06 (mon): Jackson 2.21.5 release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.21.5
 * 2026-07-07 (tue)
+    * Jackson 2.18.9 release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.18.9
     * Jackson 2.22.1 release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.22.1
