@@ -620,3 +620,4 @@ For earlier years you can find entries here:
 * 2026-07-07 (tue)
     * Jackson 2.18.9 release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.18.9
     * Jackson 2.22.1 release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.22.1
+    * Jackson 3.1.5 release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.1.5
