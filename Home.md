@@ -621,3 +621,5 @@ For earlier years you can find entries here:
     * Jackson 2.18.9 release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.18.9
     * Jackson 2.22.1 release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.22.1
     * Jackson 3.1.5 release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.1.5
+* 2026-07-08 (wed)
+    * Fixed https://github.com/FasterXML/jackson-core/issues/1630: `UTF8StreamJsonParser.nextName()` ignores `JsonReadFeature.ALLOW_LEADING_DECIMAL_POINT_FOR_NUMBERS`
