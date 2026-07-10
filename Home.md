@@ -625,3 +625,4 @@ For earlier years you can find entries here:
 * 2026-07-09 (thu)
     * Implemented https://github.com/FasterXML/jackson-core/issues/1633 -- `CLAUDE.md` for `jackson-core`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6077 -- `FAIL_ON_UNEXPECTED_VIEW_PROPERTIES` not being respected with constructor-backed properties
+    * Implemented https://github.com/FasterXML/jackson-databind/issues/6085 -- `CLAUDE.md` for `jackson-databind`
