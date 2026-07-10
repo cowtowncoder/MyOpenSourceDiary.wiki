@@ -623,4 +623,5 @@ For earlier years you can find entries here:
     * Jackson 3.1.5 release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.1.5
 * 2026-07-08 (wed): Fixed https://github.com/FasterXML/jackson-core/issues/1630: `UTF8StreamJsonParser.nextName()` ignores `JsonReadFeature.ALLOW_LEADING_DECIMAL_POINT_FOR_NUMBERS`
 * 2026-07-09 (thu)
+    * Implemented https://github.com/FasterXML/jackson-core/issues/1633 -- `CLAUDE.md` for `jackson-core`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6077 -- `FAIL_ON_UNEXPECTED_VIEW_PROPERTIES` not being respected with constructor-backed properties
