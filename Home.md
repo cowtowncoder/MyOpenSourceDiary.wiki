@@ -627,4 +627,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6077 -- `FAIL_ON_UNEXPECTED_VIEW_PROPERTIES` not being respected with constructor-backed properties
     * Implemented https://github.com/FasterXML/jackson-databind/issues/6085 -- `CLAUDE.md` for `jackson-databind`
 * 2026-07-10 (fri)
+    * Jackson 3.2.1 release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.2.1
     * Merged fix for: `SerializationFeature.APPLY_JSON_INCLUDE_FOR_CONTAINERS` does not fully remove empty collection during serialization
