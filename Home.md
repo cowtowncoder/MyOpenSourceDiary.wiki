@@ -635,3 +635,4 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/4762 -- `@JsonValue` ignores annotations on annotated field (particularly `@JsonInclude`)
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/720 -- Long Smile string writes
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/702 -- fix for TOML GHSA https://github.com/FasterXML/jackson-dataformats-text/security/advisories/GHSA-7vh9-hpf2-3qw2
+    * Merged https://github.com/FasterXML/jackson-datatype-hibernate/pull/205/ -- Hibernate dep update
