@@ -629,5 +629,6 @@ For earlier years you can find entries here:
 * 2026-07-10 (fri)
     * Jackson 3.2.1 release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.2.1
     * Merged fix for: `SerializationFeature.APPLY_JSON_INCLUDE_FOR_CONTAINERS` does not fully remove empty collection during serialization
-* 2026-07-11 (sat)
-    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/708 -- Proto3 "label-less" fields; recognize (but reject) "map"-valued fields
+* 2026-07-11 (sat): Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/708 -- Proto3 "label-less" fields; recognize (but reject) "map"-valued fields
+* 2026-07-17 (fri):
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6101 -- `@JsonInclude(NON_EMPTY, content=CUSTOM)` does not omit a Map property after all entries are filtered
