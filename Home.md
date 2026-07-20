@@ -636,3 +636,5 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/720 -- Long Smile string writes
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/702 -- fix for TOML GHSA https://github.com/FasterXML/jackson-dataformats-text/security/advisories/GHSA-7vh9-hpf2-3qw2
     * Merged https://github.com/FasterXML/jackson-datatype-hibernate/pull/205/ -- Hibernate dep update
+* 2026-07-20 (mon):
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6099 -- TypeFactory.loadClass(), no init
