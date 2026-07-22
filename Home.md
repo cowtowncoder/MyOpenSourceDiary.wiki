@@ -642,3 +642,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/6109 -- Mark built-in JDK 8 handlers as Jackson standard implementations
         * and https://github.com/FasterXML/jackson-databind/pull/6111 (follow-up)
     * Merged fix for https://github.com/FasterXML/jackson-modules-base/issues/355 -- Blackbird, std-impl overrides 
+* 2026-07-21 (tue)
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/879 -- Case-insensitive, lower-casing
