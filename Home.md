@@ -643,5 +643,8 @@ For earlier years you can find entries here:
         * and https://github.com/FasterXML/jackson-databind/pull/6111 (follow-up)
     * Merged fix for https://github.com/FasterXML/jackson-modules-base/issues/355 -- Blackbird, std-impl overrides 
 * 2026-07-21 (tue): Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/879 -- Case-insensitive, lower-casing
-* 2026-07-21 (wed)
+* 2026-07-22 (wed)
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/878 -- Re-apply entity/DTD hardening after JDK deserialization of XmlFactory
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/882 -- Base64-for-Name handling
+* 2026-07-23 (thu)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6113 -- Fix `DOMSerializer` wrt Polymorphic serialization
