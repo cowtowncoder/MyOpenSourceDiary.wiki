@@ -651,3 +651,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/6115 -- Honor @JsonIgnoreProperties before any-setter on more deser paths
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/701 -- YAML number quoting
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/699 -- Allow CsvBuilder column changes by name
+* 2026-07-24 (fri)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6116 -- InetAddress number check
