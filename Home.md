@@ -655,6 +655,7 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/6116 -- InetAddress number check
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6120 -- DOM, Polymorphic deser
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/725 -- CBOR, maxNameLen, incremental
+    * https://github.com/FasterXML/jackson-dataformats-binary/issues/726 -- Smile, maxNameLen, incremental
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/727 -- CBOR, nextFieldName()
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/728 -- CBOR, nextFieldName(), part 2
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/883 -- Handle SJSXP AIOOBE from parser creation
