@@ -653,3 +653,4 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/699 -- Allow CsvBuilder column changes by name
 * 2026-07-24 (fri)
     * Merged https://github.com/FasterXML/jackson-databind/pull/6116 -- InetAddress number check
+    * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/884 -- java.lang.NullPointerException: Cannot invoke "tools.jackson.databind.introspect.Annotated.getAnnotation(java.lang.Class)" because "ann" is null
