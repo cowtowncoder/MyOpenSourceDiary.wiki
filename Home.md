@@ -654,5 +654,7 @@ For earlier years you can find entries here:
 * 2026-07-24 (fri)
     * Merged https://github.com/FasterXML/jackson-databind/pull/6116 -- InetAddress number check
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6120 -- DOM, Polymorphic deser
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/727 -- CBOR, nextFieldName()
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/728 -- CBOR, nextFieldName(), part 2
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/883 -- Handle SJSXP AIOOBE from parser creation
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/884 -- java.lang.NullPointerException: Cannot invoke "tools.jackson.databind.introspect.Annotated.getAnnotation(java.lang.Class)" because "ann" is null
