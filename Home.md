@@ -648,3 +648,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/882 -- Base64-for-Name handling
 * 2026-07-23 (thu)
     * Merged https://github.com/FasterXML/jackson-databind/pull/6113 -- Fix `DOMSerializer` wrt Polymorphic serialization
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/701 -- YAML number quoting
