@@ -649,3 +649,4 @@ For earlier years you can find entries here:
 * 2026-07-23 (thu)
     * Merged https://github.com/FasterXML/jackson-databind/pull/6113 -- Fix `DOMSerializer` wrt Polymorphic serialization
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/701 -- YAML number quoting
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/699 -- Allow CsvBuilder column changes by name
