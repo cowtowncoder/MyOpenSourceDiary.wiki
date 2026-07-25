@@ -652,6 +652,7 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/701 -- YAML number quoting
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/699 -- Allow CsvBuilder column changes by name
 * 2026-07-24 (fri)
+    * Merged fix for https://github.com/FasterXML/jackson-core/issues/1637 -- `JsonPointer.startsWith()`
     * Merged https://github.com/FasterXML/jackson-databind/pull/6116 -- InetAddress number check
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6120 -- DOM, Polymorphic deser
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/725 -- CBOR, maxNameLen, incremental
