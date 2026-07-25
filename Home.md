@@ -660,5 +660,6 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/727 -- CBOR, nextFieldName()
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/728 -- CBOR, nextFieldName(), part 2
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/733 -- CBOR long StringRef
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/735 -- CBOR, nameLen for StringRefs
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/883 -- Handle SJSXP AIOOBE from parser creation
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/884 -- java.lang.NullPointerException: Cannot invoke "tools.jackson.databind.introspect.Annotated.getAnnotation(java.lang.Class)" because "ann" is null
