@@ -663,3 +663,6 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/735 -- CBOR, nameLen for StringRefs
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/883 -- Handle SJSXP AIOOBE from parser creation
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/884 -- java.lang.NullPointerException: Cannot invoke "tools.jackson.databind.introspect.Annotated.getAnnotation(java.lang.Class)" because "ann" is null
+* 2026-07-25 (sat): Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/736 -- CBOR, StringRef
+* 2026-07-28 (mon)
+    * Merged github.com/FasterXML/jackson-core/pull/1642 -- Async max doc length validation
