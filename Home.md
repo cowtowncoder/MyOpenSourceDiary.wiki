@@ -664,10 +664,12 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/883 -- Handle SJSXP AIOOBE from parser creation
     * Fixed https://github.com/FasterXML/jackson-dataformat-xml/issues/884 -- java.lang.NullPointerException: Cannot invoke "tools.jackson.databind.introspect.Annotated.getAnnotation(java.lang.Class)" because "ann" is null
 * 2026-07-25 (sat): Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/736 -- CBOR, StringRef
-* 2026-07-28 (mon)
+* 2026-07-28 (tue)
     * Merged github.com/FasterXML/jackson-core/pull/1642 -- Async max doc length validation
     * Merged https://github.com/FasterXML/jackson-core/pull/1643 -- Reader-based parser, eager name length
     * Merged https://github.com/FasterXML/jackson-databind/pull/6114 -- QName deserialization
     * Merged https://github.com/FasterXML/jackson-databind/pull/6126 -- POJO-as-Array, `@JsonFilter`
     * Merged https://github.com/FasterXML/jackson-databind/pull/6127 -- Duration/GregorianCalendar length checks
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/742 -- CBOR, Stack to ArrayDeque
+* 2026-07-29 (wed)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6135 -- POJO-as-Array fail on Serialize
