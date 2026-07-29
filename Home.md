@@ -670,3 +670,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/6114 -- QName deserialization
     * Merged https://github.com/FasterXML/jackson-databind/pull/6126 -- POJO-as-Array, `@JsonFilter`
     * Merged https://github.com/FasterXML/jackson-databind/pull/6127 -- Duration/GregorianCalendar length checks
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/742 -- CBOR, Stack to ArrayDeque
