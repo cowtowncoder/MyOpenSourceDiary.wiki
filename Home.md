@@ -667,4 +667,5 @@ For earlier years you can find entries here:
 * 2026-07-28 (mon)
     * Merged github.com/FasterXML/jackson-core/pull/1642 -- Async max doc length validation
     * Merged https://github.com/FasterXML/jackson-core/pull/1643 -- Reader-based parser, eager name length
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6114 -- QName deserialization
     * Merged https://github.com/FasterXML/jackson-databind/pull/6126 -- POJO-as-Array, `@JsonFilter`
