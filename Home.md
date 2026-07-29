@@ -669,3 +669,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-core/pull/1643 -- Reader-based parser, eager name length
     * Merged https://github.com/FasterXML/jackson-databind/pull/6114 -- QName deserialization
     * Merged https://github.com/FasterXML/jackson-databind/pull/6126 -- POJO-as-Array, `@JsonFilter`
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6127 -- Duration/GregorianCalendar length checks
