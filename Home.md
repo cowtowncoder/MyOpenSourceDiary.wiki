@@ -666,3 +666,4 @@ For earlier years you can find entries here:
 * 2026-07-25 (sat): Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/736 -- CBOR, StringRef
 * 2026-07-28 (mon)
     * Merged github.com/FasterXML/jackson-core/pull/1642 -- Async max doc length validation
+    * Merged https://github.com/FasterXML/jackson-core/pull/1643 -- Reader-based parser, eager name length
