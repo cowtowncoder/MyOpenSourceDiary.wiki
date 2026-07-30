@@ -673,3 +673,4 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/742 -- CBOR, Stack to ArrayDeque
 * 2026-07-29 (wed)
     * Merged https://github.com/FasterXML/jackson-databind/pull/6135 -- POJO-as-Array fail on Serialize
+    * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/707 -- YAML, SOE for AnchorReplayingYAMLParser; add nesting depth constraints checking
