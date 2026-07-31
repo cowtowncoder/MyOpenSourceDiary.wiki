@@ -674,3 +674,5 @@ For earlier years you can find entries here:
 * 2026-07-29 (wed)
     * Merged https://github.com/FasterXML/jackson-databind/pull/6135 -- POJO-as-Array fail on Serialize
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/707 -- YAML, SOE for AnchorReplayingYAMLParser; add nesting depth constraints checking
+* 2026-07-30 (thu)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6137 -- DefaultCacheProvider defaults
