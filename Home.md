@@ -686,3 +686,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-annotations/pull/346/ -- `@JsonWrapped`
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/886 -- Base64NameProcessor fix
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/887 -- Apply `XmlNameProcessor` to unwrapped `ObjectNode` root element name
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/888 -- Honor `xsi:nil` in any attribute position and `xs:boolean` form
