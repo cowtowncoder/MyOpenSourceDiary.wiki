@@ -685,3 +685,4 @@ For earlier years you can find entries here:
     * Finished writing https://cowtowncoder.medium.com/jackson-3-2-0-released-a-while-ago-025eca61a266
     * Merged https://github.com/FasterXML/jackson-annotations/pull/346/ -- `@JsonWrapped`
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/886 -- Base64NameProcessor fix
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/887 -- Apply `XmlNameProcessor` to unwrapped `ObjectNode` root element name
