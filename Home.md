@@ -682,3 +682,4 @@ For earlier years you can find entries here:
 * 2026-08-02 (sun)
     * Merged https://github.com/ning/compress/pull/85 -- Invalid back ref validation
         * also: CompressLZF 1.2.1 release
+    * Finished writing https://cowtowncoder.medium.com/jackson-3-2-0-released-a-while-ago-025eca61a266
