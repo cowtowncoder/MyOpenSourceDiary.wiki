@@ -676,3 +676,9 @@ For earlier years you can find entries here:
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/707 -- YAML, SOE for AnchorReplayingYAMLParser; add nesting depth constraints checking
 * 2026-07-30 (thu)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6137 -- DefaultCacheProvider defaults
+
+### August
+
+* 2026-08-02 (sun)
+    * Merged https://github.com/ning/compress/pull/85 -- Invalid back ref validation
+        * also: CompressLZF 1.2.1 release
