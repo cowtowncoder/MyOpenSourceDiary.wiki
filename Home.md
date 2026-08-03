@@ -689,3 +689,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/888 -- Honor `xsi:nil` in any attribute position and `xs:boolean` form
 * 2026-08-03 (mon)
     * Merged https://github.com/FasterXML/woodstox/pull/316 -- XML 1.1 write validation
+    * Merged https://github.com/FasterXML/woodstox/pull/318 -- Validate XML root name on writing
