@@ -687,3 +687,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/886 -- Base64NameProcessor fix
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/887 -- Apply `XmlNameProcessor` to unwrapped `ObjectNode` root element name
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/888 -- Honor `xsi:nil` in any attribute position and `xs:boolean` form
+* 2026-08-03 (mon)
+    * Merged https://github.com/FasterXML/woodstox/pull/316 -- XML 1.1 write validation
