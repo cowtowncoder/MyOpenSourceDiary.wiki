@@ -688,6 +688,7 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/887 -- Apply `XmlNameProcessor` to unwrapped `ObjectNode` root element name
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/888 -- Honor `xsi:nil` in any attribute position and `xs:boolean` form
 * 2026-08-03 (mon)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6142 -- Serializer cache invalidation
     * Merged https://github.com/FasterXML/woodstox/pull/316 -- XML 1.1 write validation
     * Merged https://github.com/FasterXML/woodstox/pull/318 -- Validate XML root name on writing
     * Merged https://github.com/FasterXML/woodstox/pull/321 -- Honour `external-parameter-entities` feature in SAX layer
