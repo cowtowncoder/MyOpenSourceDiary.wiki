@@ -690,4 +690,4 @@ For earlier years you can find entries here:
 * 2026-08-03 (mon)
     * Merged https://github.com/FasterXML/woodstox/pull/316 -- XML 1.1 write validation
     * Merged https://github.com/FasterXML/woodstox/pull/318 -- Validate XML root name on writing
-    * * Merged https://github.com/FasterXML/woodstox/pull/321 -- Honour `external-parameter-entities` feature in SAX layer
+    * Merged https://github.com/FasterXML/woodstox/pull/321 -- Honour `external-parameter-entities` feature in SAX layer
