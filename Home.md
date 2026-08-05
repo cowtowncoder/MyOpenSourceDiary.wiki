@@ -693,3 +693,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/woodstox/pull/318 -- Validate XML root name on writing
     * Merged https://github.com/FasterXML/woodstox/pull/321 -- Honour `external-parameter-entities` feature in SAX layer
     * Released Woodstox 7.2.2 -- see https://github.com/FasterXML/woodstox/wiki/Woodstox-Release-7.2
+* 2026-08-04 (tue)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/3947 -- Multiple suitable annotated Creator factory methods to be used as the Key deserializer when using record as key in Map
