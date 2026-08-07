@@ -698,3 +698,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-databind/pull/6129 -- Limit `java.nio.file.Path` schemes allowed
     * Merged https://github.com/FasterXML/jackson-core/pull/1647 -- fix for ByteBuffer-backed releaseBuffered()
 * 2026-08-06 (thu):
+    * Updated CVE ids
+    * Reworked https://github.com/FasterXML/jackson-databind/pull/6127
