@@ -700,3 +700,5 @@ For earlier years you can find entries here:
 * 2026-08-06 (thu):
     * Updated CVE ids
     * Reworked https://github.com/FasterXML/jackson-databind/pull/6127
+* 2026-08-07 (fri):
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6133 -- `java.time.Instant` length validation
