@@ -702,3 +702,4 @@ For earlier years you can find entries here:
     * Reworked https://github.com/FasterXML/jackson-databind/pull/6127
 * 2026-08-07 (fri):
     * Merged https://github.com/FasterXML/jackson-databind/pull/6133 -- `java.time.Instant` length validation
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6148 -- `java.time.Year` deserialization improvements
