@@ -703,6 +703,6 @@ For earlier years you can find entries here:
 * 2026-08-07 (fri)
     * Merged https://github.com/FasterXML/jackson-databind/pull/6133 -- `java.time.Instant` length validation
     * Merged https://github.com/FasterXML/jackson-databind/pull/6148 -- `java.time.Year` deserialization improvements
-* 2026-08-08 (sat):
+* 2026-08-09 (sun)
     * Fixed https://github.com/FasterXML/jackson-core/issues/1649 -- `NumberInput.looksValidNumber()` optimization
     * Merged https://github.com/FasterXML/jackson-modules-java8/pull/387 -- Java 8 `Instant` length checks
