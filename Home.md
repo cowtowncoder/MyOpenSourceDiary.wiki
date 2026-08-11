@@ -706,3 +706,5 @@ For earlier years you can find entries here:
 * 2026-08-09 (sun)
     * Fixed https://github.com/FasterXML/jackson-core/issues/1649 -- `NumberInput.looksValidNumber()` optimization
     * Merged https://github.com/FasterXML/jackson-modules-java8/pull/387 -- Java 8 `Instant` length checks
+* 2026-08-10 (mon)
+    * Merged https://github.com/FasterXML/jackson-modules-java8/pull/386 -- Add `JavaTimeFeature.ALWAYS_WRITE_SUBSECOND_DIGITS` (#76)
