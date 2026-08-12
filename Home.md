@@ -712,3 +712,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-modules-java8/pull/386 -- Add `JavaTimeFeature.ALWAYS_WRITE_SUBSECOND_DIGITS` (#76)
 * 2026-08-11 (tue)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3182 -- add `StringCanonicalizingConverter`
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/712: Support protobuf `map` type idiomatically
