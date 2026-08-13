@@ -713,5 +713,6 @@ For earlier years you can find entries here:
 * 2026-08-11 (tue)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/3182 -- add `StringCanonicalizingConverter`
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/712: Support protobuf `map` type idiomatically
-* 2026-08-12 (wed)
-    * Merged https://github.com/FasterXML/jackson-core/pull/1653 -- Additional BufferRecycler tests
+* 2026-08-12 (wed): Merged https://github.com/FasterXML/jackson-core/pull/1653 -- Additional BufferRecycler tests
+* 2026-08-13 (thu)
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/890/ -- Token count updates
