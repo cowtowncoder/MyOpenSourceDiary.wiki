@@ -717,3 +717,6 @@ For earlier years you can find entries here:
 * 2026-08-13 (thu)
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/890 -- token count consistency fix
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/893 -- wrapper name, Base64 decode
+    * Work on https://github.com/FasterXML/jackson-claude-skills
+* 2026-08-14 (fri)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1651 -- ObjectContext, NON_NULL inclusion
