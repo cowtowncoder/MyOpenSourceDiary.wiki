@@ -716,6 +716,7 @@ For earlier years you can find entries here:
 * 2026-08-12 (wed): Merged https://github.com/FasterXML/jackson-core/pull/1653 -- Additional BufferRecycler tests
 * 2026-08-13 (thu)
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/890 -- token count consistency fix
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/891 -- XML nesting validation
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/893 -- wrapper name, Base64 decode
     * Work on https://github.com/FasterXML/jackson-claude-skills
 * 2026-08-14 (fri)
