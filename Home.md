@@ -721,3 +721,4 @@ For earlier years you can find entries here:
     * Work on https://github.com/FasterXML/jackson-claude-skills
 * 2026-08-14 (fri)
     * Merged https://github.com/FasterXML/jackson-core/pull/1651 -- ObjectContext, NON_NULL inclusion
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6165 -- BigDecimal as Map key, length constraints
