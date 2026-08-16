@@ -723,4 +723,8 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-core/pull/1651 -- ObjectContext, NON_NULL inclusion
     * Merged https://github.com/FasterXML/jackson-core/pull/1657 -- WriteDouble, no String alloc
     * Merged https://github.com/FasterXML/jackson-databind/pull/6165 -- BigDecimal as Map key, length constraints
+    * https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.21.6
     * https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.1.6
+    * https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.2.2
+* 2026-08-15 (sat): https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.18.10
+* 2026-08-16 (sun): https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.22.2
