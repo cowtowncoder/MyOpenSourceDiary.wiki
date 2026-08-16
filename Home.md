@@ -727,4 +727,5 @@ For earlier years you can find entries here:
     * https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.1.6
     * https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.2.2
 * 2026-08-15 (sat): https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.18.10
-* 2026-08-16 (sun): https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.22.2
+* 2026-08-16 (sun)
+    * https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.22.2
