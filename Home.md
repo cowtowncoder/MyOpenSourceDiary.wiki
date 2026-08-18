@@ -732,3 +732,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/745 -- Fix Avro (schema) bugs
 * 2026-08-17 (mon)
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/755 -- test cleanup
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/897 -- test cleanup
