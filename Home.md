@@ -733,5 +733,6 @@ For earlier years you can find entries here:
 * 2026-08-17 (mon)
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/755 -- test cleanup
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/897 -- test cleanup
-* 2026-08-19 (wed)
-    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/750 -- Smile perf improvement
+* 2026-08-19 (wed): Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/750 -- Smile perf improvement
+* 2026-08-21 (fri)
+    * Merged fix for https://github.com/FasterXML/jackson-core/issues/1664 -- UTF-8 byte error reporting
