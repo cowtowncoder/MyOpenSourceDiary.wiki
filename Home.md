@@ -737,3 +737,4 @@ For earlier years you can find entries here:
 * 2026-08-21 (fri)
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1664 -- UTF-8 byte error reporting
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1668 -- flushBuffer AIIOBE
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6149 -- Document non-shareability of caches
