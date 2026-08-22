@@ -738,5 +738,6 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1664 -- UTF-8 byte error reporting
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1668 -- flushBuffer AIIOBE
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6149 -- Document non-shareability of caches
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/624 -- Optimize CBOR String construction
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/752 -- Use varhandle for array access in `CBORGenerator`
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/899 -- XML, nextStringValue(), null
