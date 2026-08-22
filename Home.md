@@ -741,4 +741,5 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/624 -- Optimize CBOR String construction
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/752 -- Use varhandle for array access in `CBORGenerator`
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/759 -- Optimize Smile ASCII String construction
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/895 -- XML, Fix leading digit in `AlwaysOnBase64NameProcessor` encoded names
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/899 -- XML, nextStringValue(), null
