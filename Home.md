@@ -744,3 +744,6 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/759 -- Optimize Smile ASCII String construction
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/895 -- XML, Fix leading digit in `AlwaysOnBase64NameProcessor` encoded names
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/899 -- XML, nextStringValue(), null
+* 2026-08-22 - 29 (sat - sat): Vacation in Kauai!!!
+* 2026-08-30 (sun)
+    * Merged Doc fix -- https://github.com/FasterXML/jackson-databind/pull/6172
