@@ -746,4 +746,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/899 -- XML, nextStringValue(), null
 * 2026-08-22 - 29 (sat - sat): Vacation in Kauai!!!
 * 2026-08-30 (sun)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1676 -- test improvements
     * Merged Doc fix -- https://github.com/FasterXML/jackson-databind/pull/6172
