@@ -750,6 +750,7 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-core/pull/1676 -- test improvements
     * Merged Doc fix -- https://github.com/FasterXML/jackson-databind/pull/6172
 * 2026-08-31 (mon)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6176 -- QName deser improvement
     * Merged https://github.com/FasterXML/jackson-databind/pull/6179 -- Validate Double-from-String length
     * Merged fix for https://github.com/FasterXML/jackson-datatype-hibernate/issues/204 -- Hibernate 7 cycles
     * Merged https://github.com/FasterXML/jackson-datatype-hibernate/issues/208 -- Unnecessary session creation
