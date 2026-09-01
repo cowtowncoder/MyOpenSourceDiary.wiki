@@ -749,3 +749,5 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-core/pull/1673 -- fix for AIOOBE for `readString(Writer)`
     * Merged https://github.com/FasterXML/jackson-core/pull/1676 -- test improvements
     * Merged Doc fix -- https://github.com/FasterXML/jackson-databind/pull/6172
+* 2026-08-31 (mon)
+    * Merged fix for https://github.com/FasterXML/jackson-datatype-hibernate/issues/204 -- Hibernate 7 cycles
