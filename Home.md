@@ -752,4 +752,5 @@ For earlier years you can find entries here:
 * 2026-08-31 (mon)
     * Merged https://github.com/FasterXML/jackson-databind/pull/6179 -- Validate Double-from-String length
     * Merged fix for https://github.com/FasterXML/jackson-datatype-hibernate/issues/204 -- Hibernate 7 cycles
-    * Merged https://github.com/FasterXML/jackson-datatype-hibernate/issues/208 -- Unnecessary session
+    * Merged https://github.com/FasterXML/jackson-datatype-hibernate/issues/208 -- Unnecessary session creation
+    * Merged https://github.com/FasterXML/jackson-datatype-hibernate/pull/209 -- Fix Hibernate7ProxySerializer.findSerializer() cache bypass and related perf issues
