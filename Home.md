@@ -755,3 +755,8 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-datatype-hibernate/issues/204 -- Hibernate 7 cycles
     * Merged https://github.com/FasterXML/jackson-datatype-hibernate/issues/208 -- Unnecessary session creation
     * Merged https://github.com/FasterXML/jackson-datatype-hibernate/pull/209 -- Fix Hibernate7ProxySerializer.findSerializer() cache bypass and related perf issues
+
+### September
+
+* 2026-09-02 (wed)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/6185 -- Unresolved IPv6 InetSocketAddress serialized without brackets, losing port on round-trip
