@@ -759,4 +759,5 @@ For earlier years you can find entries here:
 ### September
 
 * 2026-09-02 (wed)
-    * Fixed https://github.com/FasterXML/jackson-databind/issues/6185 -- Unresolved IPv6 InetSocketAddress serialized without brackets, losing port on round-trip
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6182 -- `StdDateFormat.<clinit>` degrades JIT compilation of `UTF8JsonGenerator._writeStringSegment`
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6185 -- Unresolved IPv6 InetSocketAddress serialized without brackets, losing port on round-trip
