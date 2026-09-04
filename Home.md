@@ -769,3 +769,4 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/894 -- Streaming `writeBinary()` implemented
 * 2026-09-04 (fri)
     * Merged https://github.com/FasterXML/jackson-databind/pull/6168 -- Cache raw parameter types in `AnnotatedConstructor`
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/758 -- CBOR parsing perf optimization
