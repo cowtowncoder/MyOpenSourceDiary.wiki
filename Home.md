@@ -761,3 +761,5 @@ For earlier years you can find entries here:
 * 2026-09-02 (wed)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6182 -- `StdDateFormat.<clinit>` degrades JIT compilation of `UTF8JsonGenerator._writeStringSegment`
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6185 -- Unresolved IPv6 InetSocketAddress serialized without brackets, losing port on round-trip
+* 2026-09-03 (thu)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6178 -- `JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_VALUES` does not work for `java.time.Month`
