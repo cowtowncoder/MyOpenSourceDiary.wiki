@@ -765,4 +765,5 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1654 -- SymbolTable handling
     * Merged https://github.com/FasterXML/jackson-databind/pull/6174 -- `ThrowableDeserializer`, `@JsonView` handling
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6178 -- `JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_VALUES` does not work for `java.time.Month`
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/761 -- Smile, async-parser, null-padding
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/894 -- Streaming `writeBinary()` implemented
