@@ -770,3 +770,4 @@ For earlier years you can find entries here:
 * 2026-09-04 (fri)
     * Merged https://github.com/FasterXML/jackson-databind/pull/6168 -- Cache raw parameter types in `AnnotatedConstructor`
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/758 -- CBOR parsing perf optimization
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/762 -- Avro parsing perf optimization
