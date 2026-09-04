@@ -763,3 +763,4 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6185 -- Unresolved IPv6 InetSocketAddress serialized without brackets, losing port on round-trip
 * 2026-09-03 (thu)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6178 -- `JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_VALUES` does not work for `java.time.Month`
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/894 -- Streaming `writeBinary()` implemented
