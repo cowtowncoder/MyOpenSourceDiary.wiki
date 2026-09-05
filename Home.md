@@ -768,6 +768,7 @@ For earlier years you can find entries here:
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/761 -- Smile, async-parser, null-padding
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/894 -- Streaming `writeBinary()` implemented
 * 2026-09-04 (fri)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6157 -- `ThrowableDeserializer`, any-property filtering
     * Merged https://github.com/FasterXML/jackson-databind/pull/6168 -- Cache raw parameter types in `AnnotatedConstructor`
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/758 -- CBOR parsing perf optimization
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/762 -- Avro parsing perf optimization
