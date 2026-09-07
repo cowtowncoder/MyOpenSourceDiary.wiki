@@ -773,5 +773,6 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/758 -- CBOR parsing perf optimization
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/762 -- Avro parsing perf optimization
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/767 -- Smile async parse optimization
-* 2026-09-05 (sat)
-    * Fixed https://github.com/FasterXML/jackson-databind/issues/6188 -- ThrowableDeserializer, views, NamingStrategies
+* 2026-09-05 (sat): Fixed https://github.com/FasterXML/jackson-databind/issues/6188 -- ThrowableDeserializer, views, NamingStrategies
+* 2026-09-06 (sun)
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/763 -- Protobuf VarHandle perf improvements
