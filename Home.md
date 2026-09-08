@@ -779,5 +779,6 @@ For earlier years you can find entries here:
     * Merged https://github.com/FasterXML/jackson-core/pull/1675 -- lazy init of ByteArrayBuilder pastBlocks
     * Fixed https://github.com/FasterXML/jackson-core/issues/1685 -- Revisit `BigDecimalParser`'s 500-character 
 FastDoubleParser threshold (lower to 200)
+    * Fixed https://github.com/FasterXML/jackson-core/issues/1686 -- Validate oversized decimal numbers before full buffering
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6190 -- ThrowableDeserializer, Views
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/713 -- Minor TOML, YAML  perf fixes
