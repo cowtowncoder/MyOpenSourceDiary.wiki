@@ -776,7 +776,7 @@ For earlier years you can find entries here:
 * 2026-09-05 (sat): Fixed https://github.com/FasterXML/jackson-databind/issues/6188 -- ThrowableDeserializer, views, NamingStrategies
 * 2026-09-06 (sun): Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/763 -- Protobuf VarHandle perf improvements
 * 2026-09-07 (mon) -- Labor day
-    * Merged https://github.com/FasterXML/jackson-core/pull/1675 -- lazy init of Base64Decoder pastBlocks
+    * Merged https://github.com/FasterXML/jackson-core/pull/1675 -- lazy init of ByteArrayBuilder pastBlocks
     * Fixed https://github.com/FasterXML/jackson-core/issues/1685 -- Revisit `BigDecimalParser`'s 500-character 
 FastDoubleParser threshold (lower to 200)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6190 -- ThrowableDeserializer, Views
