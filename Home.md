@@ -785,3 +785,4 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/713 -- Minor TOML, YAML  perf fixes
 * 2026-09-08 (tue)
     * Merged https://github.com/FasterXML/jackson-core/pull/1688 -- JsonParser.nextNameMatchAndToken()
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/776 -- Protobuf, enum write fix
