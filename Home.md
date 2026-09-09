@@ -783,3 +783,5 @@ FastDoubleParser threshold (lower to 200)
     * Fixed https://github.com/FasterXML/jackson-core/issues/1686 -- Validate oversized decimal numbers before full buffering
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6190 -- ThrowableDeserializer, Views
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/713 -- Minor TOML, YAML  perf fixes
+* 2026-09-08 (tue)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1688 -- JsonParser.nextNameMatchAndToken()
