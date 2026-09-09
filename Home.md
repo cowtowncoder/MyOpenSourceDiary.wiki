@@ -786,7 +786,8 @@ FastDoubleParser threshold (lower to 200)
 * 2026-09-08 (tue)
     * Merged https://github.com/FasterXML/jackson-core/pull/1688 -- JsonParser.nextNameMatchAndToken()
     * Merged https://github.com/FasterXML/jackson-core/pull/1696 -- Avoid String alloc on delegate
-    * Merged https://github.com/FasterXML/jackson-databind/pull/6197 -- ClassCastException for AutoCloseable
+    * Merged https://github.com/FasterXML/jackson-core/pull/1697 -- `ByteArrayUtil`
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6197 -- `ClassCastException` for `AutoCloseable`
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/771 -- Constants swap-up
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/773 -- EnumLookup map size
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/775 -- Apache Avro 1.12.2
