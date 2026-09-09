@@ -790,5 +790,6 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-databind/pull/6197 -- `ClassCastException` for `AutoCloseable`
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/771 -- Constants swap-up
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/773 -- EnumLookup map size
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/774 -- Smile, SWAR, 7-bit binary
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/775 -- Apache Avro 1.12.2
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/776 -- Protobuf, enum write fix
