@@ -795,4 +795,5 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/776 -- Protobuf, enum write fix
 * 2026-09-09 (wed)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6187 -- Make `InvokerHolder` access in `AnnotatedConstructor` lazy, to reduce unnecessary eager processing
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6207 -- ErrorProne indicated problem fixes
 
