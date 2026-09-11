@@ -799,5 +799,6 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-databind/pull/6208 -- Last two ErrorProne indicated problem fixes
     * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/97 -- Re-enable JSR-353 tests
 * 2026-09-10 (thu)
+    * Backported https://github.com/FasterXML/jackson-core/issues/1649 fix in 2.18
     * Merged https://github.com/FasterXML/jackson-databind/pull/6196 -- JsonGenerator.close() on ObjectWriter()
     * Merged https://github.com/FasterXML/jackson-databind/pull/6213 -- Defer unnecessary work
