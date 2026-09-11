@@ -803,6 +803,7 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-databind/pull/6196 -- JsonGenerator.close() on ObjectWriter()
     * Merged https://github.com/FasterXML/jackson-databind/pull/6213 -- Defer unnecessary work
 * 2026-09-11 (fri)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1692 -- Fix lost output for non-UTF-8 generators 
     * Merged https://github.com/FasterXML/jackson-core/pull/1694 -- Recycle buffers
     * Merged https://github.com/FasterXML/jackson-core/pull/1695 -- UTF8Writer, closing
     * Merged https://github.com/FasterXML/jackson-core/pull/1698 -- Honor maxErrorTokenLength in UTF8DataInputJsonParser [GHSA-7hhh-6rmp-j9qf]
