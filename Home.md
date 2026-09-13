@@ -810,3 +810,5 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-core/pull/1698 -- Honor maxErrorTokenLength in UTF8DataInputJsonParser [GHSA-7hhh-6rmp-j9qf]
     * Merged https://github.com/FasterXML/jackson-core/pull/1700 -- Minor test add
     * Merged https://github.com/FasterXML/jackson-core/pull/1704 -- Faster float/double writes
+* 2026-09-13 (sun)
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/903 -- Improved CDATA write handling
