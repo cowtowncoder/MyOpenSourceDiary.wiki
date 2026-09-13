@@ -812,3 +812,4 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-core/pull/1704 -- Faster float/double writes
 * 2026-09-13 (sun)
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/903 -- Improved CDATA write handling
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/911 -- StaxFactory type/impl check
