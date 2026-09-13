@@ -813,5 +813,7 @@ FastDoubleParser threshold (lower to 200)
 * 2026-09-13 (sun)
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/903 -- Improved CDATA write handling
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/905 -- Cast for type id writes
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/907 -- Wrong XML metadata copied
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/911 -- StaxFactory type/impl check
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6195 -- ReadValues(), closing
     * Merged https://github.com/FasterXML/jackson-databind/pull/6216 -- TreeTraversinParser, passing constraints
