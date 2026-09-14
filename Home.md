@@ -819,3 +819,5 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/905 -- Cast for type id writes
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/907 -- Wrong XML metadata copied
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/911 -- StaxFactory type/impl check
+* 2026-09-14 (mon)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1706 -- Minor BigDecimal write improvement
