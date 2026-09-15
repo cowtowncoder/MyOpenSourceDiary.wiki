@@ -830,3 +830,4 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/90 -- Org.json deser fix
     * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/91 -- javax.money, NPE
     * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/93 -- wrong module id for Moneta
+    * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/95 -- javax-money, uncaught exceptions
