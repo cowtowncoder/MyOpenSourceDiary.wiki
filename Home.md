@@ -822,6 +822,6 @@ FastDoubleParser threshold (lower to 200)
 * 2026-09-14 (mon)
     * Merged https://github.com/FasterXML/jackson-core/pull/1706 -- Minor BigDecimal write improvement
     * Merged https://github.com/FasterXML/jackson-databind/pull/6193 -- Use `nextNameMatchAndToken()` in vanilla BeanDeserializer
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/6198 -- Avoid AnnotatedMethod holders, eager lookups
     * Merged https://github.com/FasterXML/jackson-databind/pull/6203 -- Unbounded Typeid caching
     * Merged https://github.com/FasterXML/jackson-databind/pull/6204 -- Avoid quadratic performance for ObjectIds in Collections, Maps
-    * Merged https://github.com/FasterXML/jackson-databind/pull/6209 -- Avoid AnnotatedMethod holders, eager lookups
