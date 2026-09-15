@@ -831,3 +831,5 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/91 -- javax.money, NPE
     * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/93 -- wrong module id for Moneta
     * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/95 -- javax-money, uncaught exceptions
+    * https://github.com/FasterXML/jackson-datatypes-misc/pull/96 -- Support embedded binary in Arrays, as already done for Objects
+    * https://github.com/FasterXML/jackson-datatypes-misc/pull/99 -- Port `JsonPatch` START_ARRAY check from jsr-353 module
