@@ -825,3 +825,4 @@ FastDoubleParser threshold (lower to 200)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6198 -- Avoid AnnotatedMethod holders, eager lookups
     * Merged https://github.com/FasterXML/jackson-databind/pull/6203 -- Unbounded Typeid caching
     * Merged https://github.com/FasterXML/jackson-databind/pull/6204 -- Avoid quadratic performance for ObjectIds in Collections, Maps
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6205 -- Avoid quadratic performance for ObjectIds in `Object[]`
