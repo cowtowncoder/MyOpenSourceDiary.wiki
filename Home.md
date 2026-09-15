@@ -828,3 +828,4 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-databind/pull/6205 -- Avoid quadratic performance for ObjectIds in `Object[]`
     * Merged https://github.com/FasterXML/jackson-databind/pull/6220 -- Retain `@JsonDeserialize(contentAs=)`
     * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/90 -- Org.json deser fix
+    * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/93 -- wrong module id for Moneta
