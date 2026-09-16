@@ -834,4 +834,4 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/96 -- Support embedded binary in Arrays, as already done for Objects
     * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/99 -- Port `JsonPatch` START_ARRAY check from jsr-353 module
 * 2026-09-15 (tue)
-    * Merged https://github.com/FasterXML/jackson-databind/pull/6215 -- BigIntegerNode, max scale guard (3.1)
+    * Fix https://github.com/FasterXML/jackson-databind/issues/6214 -- BigIntegerNode, max scale guard (3.1)
