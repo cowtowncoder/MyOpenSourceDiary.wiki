@@ -835,4 +835,5 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-datatypes-misc/pull/99 -- Port `JsonPatch` START_ARRAY check from jsr-353 module
 * 2026-09-15 (tue): Merged https://github.com/FasterXML/jackson-core/pull/1715/ -- Add `StreamReadConstraints.getMaxBigIntegerScale()`
 * 2026-09-16 (wed)
-    * Fix https://github.com/FasterXML/jackson-databind/issues/6214 -- BigIntegerNode, max scale guard (3.1)
+    * Merged fix for https://github.com/FasterXML/jackson-core/issues/1711 -- File/Path, JsonGenerator closing
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/6214 -- BigIntegerNode, max scale guard (3.1)
