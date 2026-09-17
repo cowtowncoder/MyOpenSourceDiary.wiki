@@ -836,5 +836,6 @@ FastDoubleParser threshold (lower to 200)
 * 2026-09-15 (tue): Merged https://github.com/FasterXML/jackson-core/pull/1715/ -- Add `StreamReadConstraints.getMaxBigIntegerScale()`
 * 2026-09-16 (wed)
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1711 -- File/Path, JsonGenerator closing
+    * Merged fix for https://github.com/FasterXML/jackson-core/issues/1713 -- UTF-32, surrogates
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6214 -- BigIntegerNode, max scale guard (3.1)
     * Merged https://github.com/FasterXML/jackson-databind/pull/6223/ -- Fix quadratic processing of ObjectId some more
