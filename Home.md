@@ -841,3 +841,5 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-databind/pull/6223/ -- Fix quadratic processing of ObjectId some more
 * 2026-09-17 (thu)
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1718 -- Source opened for `File`/`Path` parser leaks if decorated stream `close()` fails on failed construction
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/780 -- Ion parser/generator construction, resource leaking.
+
