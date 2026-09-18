@@ -839,3 +839,5 @@ FastDoubleParser threshold (lower to 200)
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1713 -- UTF-32, surrogates
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6214 -- BigIntegerNode, max scale guard (3.1)
     * Merged https://github.com/FasterXML/jackson-databind/pull/6223/ -- Fix quadratic processing of ObjectId some more
+* 2026-09-17 (thu)
+    * Merged fix for https://github.com/FasterXML/jackson-core/issues/1718 -- Source opened for `File`/`Path` parser leaks if decorated stream `close()` fails on failed construction
