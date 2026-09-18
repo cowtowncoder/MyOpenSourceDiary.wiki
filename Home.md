@@ -847,3 +847,4 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/718 -- various Stream/Context close fixes to csv, props, toml, yaml
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/721 -- CSV number-write optimization
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/722 -- Props, Toml, YAML number-write optimizations
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/723 -- TOML writeNumber() double linefeed
