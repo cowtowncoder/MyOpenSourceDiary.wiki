@@ -842,4 +842,6 @@ FastDoubleParser threshold (lower to 200)
 * 2026-09-17 (thu)
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1718 -- Source opened for `File`/`Path` parser leaks if decorated stream `close()` fails on failed construction
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/780 -- Ion parser/generator construction, resource leaking.
+* 2026-09-18 (fri)
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/781 -- `SmileGenerator.writeNumber(String)` validates number length against default `StreamReadConstraints` instead of configured ones
 
