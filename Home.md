@@ -844,4 +844,4 @@ FastDoubleParser threshold (lower to 200)
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/780 -- Ion parser/generator construction, resource leaking.
 * 2026-09-18 (fri)
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/781 -- `SmileGenerator.writeNumber(String)` validates number length against default `StreamReadConstraints` instead of configured ones
-
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/718 -- various Stream/Context close fixes to csv, props, toml, yaml
