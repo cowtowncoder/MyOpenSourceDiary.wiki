@@ -852,3 +852,4 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/722 -- Props, Toml, YAML number-write optimizations
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/723 -- TOML writeNumber() double linefeed
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/736 -- TOML, maxDocumentLength enforcement
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/737 -- Support `StreamReadConstraints.maxDocumentLength()` in YAML parser
