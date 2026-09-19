@@ -857,3 +857,4 @@ FastDoubleParser threshold (lower to 200)
 * 2026-09-19 (sat)
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/800 -- Upgrade `ion-java` dependency to 1.12.1
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/pull/803 -- Implement `maxNestingDepth` for Ion
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/724 -- CSV write optimizations
