@@ -854,3 +854,5 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/736 -- TOML, maxDocumentLength enforcement
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/737 -- Support `StreamReadConstraints.maxDocumentLength()` in YAML parser
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/738 -- Support `StreamReadConstraints.maxDocumentLength()` in Properties parser
+* 2026-09-19 (sat)
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/800 -- Upgrade `ion-java` dependency to 1.12.1
