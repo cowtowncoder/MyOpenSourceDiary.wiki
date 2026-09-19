@@ -846,6 +846,7 @@ FastDoubleParser threshold (lower to 200)
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/781 -- `SmileGenerator.writeNumber(String)` validates number length against default `StreamReadConstraints` instead of configured ones
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/783 -- ProtobufParser, maxDocumentLength constraints
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/718 -- various Stream/Context close fixes to csv, props, toml, yaml
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/785 -- Avro, maxDocumentLength checks
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/719 -- CSV flush/close fixes
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/721 -- CSV number-write optimization
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/722 -- Props, Toml, YAML number-write optimizations
