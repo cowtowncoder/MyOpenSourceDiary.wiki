@@ -859,3 +859,6 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/803 -- Implement `maxNestingDepth` for Ion
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/805 -- Support `StreamReadConstraints.maxDocumentLength` in Ion parser
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/724 -- CSV write optimizations
+* 2026-09-20 (sun)
+    * Jackson 2.18.11 Release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.18.11
+    * Merged https://github.com/FasterXML/jackson-modules-java8/pull/390 -- Doc updates
