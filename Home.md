@@ -864,3 +864,5 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-modules-java8/pull/390 -- Doc updates
 * 2026-09-21 (mon)
     * Jackson 2.21.7 Release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.21.7
+    * Jackson 2.22.3 Release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.22.3
+    * Jackson 3.1.7 Release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.1.7
