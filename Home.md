@@ -871,3 +871,4 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/909 -- Clear forced `xsi:type` attribute state in `ToXmlGenerator.writeName`
     * Merged https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/76/ -- Widen jakarta.ws.rs import range for Jakarta EE 11
     * Merged https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/77 -- minor test dep updates
+    * Merged https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/79 -- Maven wrapper update
