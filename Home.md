@@ -869,3 +869,4 @@ FastDoubleParser threshold (lower to 200)
     * Jackson 3.2.3 Release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.2.3
 * 2026-09-22 (tue)
     * Merged https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/76/ -- Widen jakarta.ws.rs import range for Jakarta EE 11
+    * Merged https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/77 -- minor test dep updates
