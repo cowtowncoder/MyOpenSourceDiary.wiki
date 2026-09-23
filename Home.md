@@ -869,6 +869,7 @@ FastDoubleParser threshold (lower to 200)
     * Jackson 3.2.3 Release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.2.3
 * 2026-09-22 (tue)
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/909 -- Clear forced `xsi:type` attribute state in `ToXmlGenerator.writeName`
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/913 -- Keep `Builder.defaultUseWrapper()` from modifying shared introspector
     * Merged https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/76/ -- Widen jakarta.ws.rs import range for Jakarta EE 11
     * Merged https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/77 -- minor test dep updates
     * Merged https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/78 -- Upgrade Jersey used for tests from 3.0 to 3.1; remove unused RESTeasy test dependency
