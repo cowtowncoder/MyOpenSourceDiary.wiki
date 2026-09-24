@@ -875,5 +875,5 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/78 -- Upgrade Jersey used for tests from 3.0 to 3.1; remove unused RESTeasy test dependency
     * Merged https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/79 -- Maven wrapper update
 * 2026-09-23 (wed)
-    * Merged https://github.com/FasterXML/jackson-databind/pull/6235 -- `MonthSerializer` with `shape = String` 
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6233 -- `MonthSerializer` with `shape = String` 
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/797 -- Avro, direct buffering
