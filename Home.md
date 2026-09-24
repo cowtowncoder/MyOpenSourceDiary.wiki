@@ -876,7 +876,8 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/79 -- Maven wrapper update
 * 2026-09-23 (wed)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6233 -- `MonthSerializer` with `shape = String`
-    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6236 -- Date/Time serializers, shape 
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/6236 -- Date/Time serializers, shape (3.1)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/6239 -- Date/Time serializers, shape (3.x)
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/797 -- Avro, direct buffering
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/810 -- Avro, Interop tests to JUnit5
     * 
