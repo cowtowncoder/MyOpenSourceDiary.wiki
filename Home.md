@@ -881,5 +881,5 @@ FastDoubleParser threshold (lower to 200)
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/797 -- Avro, direct buffering
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/810 -- Avro, Interop tests to JUnit5
 * 2026-09-24 (thu)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6227 -- BasicBeanDescription, concurrent access
     * Merged https://github.com/FasterXML/jackson-databind/pull/6232 -- StringNode to number constraints checks
-
