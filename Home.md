@@ -885,3 +885,5 @@ FastDoubleParser threshold (lower to 200)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6227 -- BasicBeanDescription, concurrent access
     * Merged https://github.com/FasterXML/jackson-databind/pull/6232 -- StringNode to number constraints checks
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/229 -- PCollections deserializers
+* 2026-09-25 (fri)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6229 -- `MapperFeature.DETECT_PARAMETER_NAMES`=false silently disables `@ConstructorProperties`-based Creator detection too
