@@ -880,4 +880,6 @@ FastDoubleParser threshold (lower to 200)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6239 -- Date/Time serializers, shape (3.x)
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/797 -- Avro, direct buffering
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/810 -- Avro, Interop tests to JUnit5
-    * 
+* 2026-09-24 (thu)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6232 -- StringNode to number constraints checks
+
