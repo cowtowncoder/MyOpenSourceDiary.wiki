@@ -887,3 +887,4 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/229 -- PCollections deserializers
 * 2026-09-25 (fri)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6229 -- `MapperFeature.DETECT_PARAMETER_NAMES`=false silently disables `@ConstructorProperties`-based Creator detection too
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6240 -- `@JsonKey` + `@JsonValue`
