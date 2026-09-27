@@ -889,3 +889,6 @@ FastDoubleParser threshold (lower to 200)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6229 -- `MapperFeature.DETECT_PARAMETER_NAMES`=false silently disables `@ConstructorProperties`-based Creator detection too
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6240 -- `@JsonKey` + `@JsonValue`
     * Fixed https://github.com/FasterXML/woodstox/pull/305 -- Woodstox, XML 1.1 validation
+* 2026-09-26 (sat): No work, Hiking Day!
+* 2026-09-27 (sun)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6146 -- Fix Creator props filtering
