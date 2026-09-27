@@ -892,3 +892,7 @@ FastDoubleParser threshold (lower to 200)
 * 2026-09-26 (sat): No work, Hiking Day!
 * 2026-09-27 (sun)
     * Merged https://github.com/FasterXML/jackson-databind/pull/6146 -- Fix Creator props filtering
+    * Stax2-API
+         * Merged https://github.com/FasterXML/stax2-api/pull/43 -- Remove ArrayList copying
+         * Merged https://github.com/FasterXML/stax2-api/pull/44 -- aggregateAll nulling
+
