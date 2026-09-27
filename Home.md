@@ -897,3 +897,4 @@ FastDoubleParser threshold (lower to 200)
          * Merged https://github.com/FasterXML/stax2-api/pull/43 -- Remove ArrayList copying
          * Merged https://github.com/FasterXML/stax2-api/pull/44 -- aggregateAll nulling
          * Merged fix for https://github.com/FasterXML/stax2-api/issues/45 -- incorrect argument order for Attribute write
+         * Merged fix for https://github.com/FasterXML/stax2-api/issues/47 -- getNamespaces() `null` iterator
