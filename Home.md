@@ -893,6 +893,7 @@ FastDoubleParser threshold (lower to 200)
 * 2026-09-27 (sun)
     * Merged https://github.com/FasterXML/jackson-databind/pull/6146 -- Fix Creator props filtering
     * Stax2-API
+         * Merged fix for https://github.com/FasterXML/stax2-api/issues/41 -- `ValueEncoderFactory.getScalarEncoder()` fails for values longer than 64 chars -- 
          * Merged https://github.com/FasterXML/stax2-api/pull/43 -- Remove ArrayList copying
          * Merged https://github.com/FasterXML/stax2-api/pull/44 -- aggregateAll nulling
 
