@@ -896,4 +896,4 @@ FastDoubleParser threshold (lower to 200)
          * Merged fix for https://github.com/FasterXML/stax2-api/issues/41 -- `ValueEncoderFactory.getScalarEncoder()` fails for values longer than 64 chars -- 
          * Merged https://github.com/FasterXML/stax2-api/pull/43 -- Remove ArrayList copying
          * Merged https://github.com/FasterXML/stax2-api/pull/44 -- aggregateAll nulling
-
+         * Merged fix for https://github.com/FasterXML/stax2-api/issues/45 -- incorrect argument order for Attribute write
