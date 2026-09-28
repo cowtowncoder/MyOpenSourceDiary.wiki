@@ -902,3 +902,8 @@ FastDoubleParser threshold (lower to 200)
          * Merged fix for https://github.com/FasterXML/stax2-api/issues/49 -- AIOOBE for Base64 with non-ASCII character
          * Released 4.3.1 !!!
     * Merged fix for https://github.com/FasterXML/woodstox/issues/327 -- SymbolTable merging
+* 2026-09-28 (mon)
+    * Woodstox
+         * Merged https://github.com/FasterXML/woodstox/pull/333 -- lazy URL construction in WstxInputFactory - #333
+         * Merged fix for https://github.com/FasterXML/woodstox/issues/334 -- Offset for writeCData
+
