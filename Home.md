@@ -904,6 +904,7 @@ FastDoubleParser threshold (lower to 200)
     * Merged fix for https://github.com/FasterXML/woodstox/issues/327 -- SymbolTable merging
 * 2026-09-28 (mon)
     * Woodstox
+         * Merged fix for https://github.com/FasterXML/woodstox/issues/330 -- Safe SAX factories
          * Merged https://github.com/FasterXML/woodstox/pull/333 -- lazy URL construction in WstxInputFactory - #333
          * Merged fix for https://github.com/FasterXML/woodstox/issues/334 -- Offset for writeCData
          * Merged fix for https://github.com/FasterXML/woodstox/issues/336 -- `MergedReader`: single char `read()` truncates chars above U+00FF
