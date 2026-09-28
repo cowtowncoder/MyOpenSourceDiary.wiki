@@ -901,3 +901,4 @@ FastDoubleParser threshold (lower to 200)
          * Merged fix for https://github.com/FasterXML/stax2-api/issues/47 -- getNamespaces() `null` iterator
          * Merged fix for https://github.com/FasterXML/stax2-api/issues/49 -- AIOOBE for Base64 with non-ASCII character
          * Released 4.3.1 !!!
+    * Merged fix for https://github.com/FasterXML/woodstox/issues/327 -- SymbolTable merging
