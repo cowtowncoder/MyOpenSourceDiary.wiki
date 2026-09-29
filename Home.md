@@ -916,3 +916,4 @@ FastDoubleParser threshold (lower to 200)
 * 2026-09-29 (tue)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6091 -- Type id, wrong token if error
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6225 -- ArrayStoreException for Builder-based type with Object Id
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6249 -- `JsonParser.getText()` returning `null`
