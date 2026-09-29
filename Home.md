@@ -913,3 +913,5 @@ FastDoubleParser threshold (lower to 200)
          * Merged fix for https://github.com/FasterXML/woodstox/issues/334 -- Offset for writeCData
          * Merged fix for https://github.com/FasterXML/woodstox/issues/336 -- `MergedReader`: single char `read()` truncates chars above U+00FF
          * Merged fix for https://github.com/FasterXML/woodstox/issues/341 -- Major performance improvement for `BasicStreamReader`
+* 2026-09-29 (tue)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6225 -- ArrayStoreException for Builder-based type with Object Id
