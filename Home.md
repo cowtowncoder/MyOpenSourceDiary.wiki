@@ -903,6 +903,7 @@ FastDoubleParser threshold (lower to 200)
          * Released 4.3.1 !!!
     * Merged fix for https://github.com/FasterXML/woodstox/issues/327 -- SymbolTable merging
 * 2026-09-28 (mon)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6136 -- `@JsonAnyGetter` with `@JsonFilter`
     * Woodstox
          * Merged fix for https://github.com/FasterXML/woodstox/issues/330 -- Safe SAX factories
          * Merged https://github.com/FasterXML/woodstox/pull/333 -- lazy URL construction in WstxInputFactory - #333
