@@ -904,6 +904,7 @@ FastDoubleParser threshold (lower to 200)
     * Merged fix for https://github.com/FasterXML/woodstox/issues/327 -- SymbolTable merging
 * 2026-09-28 (mon)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6136 -- `@JsonAnyGetter` with `@JsonFilter`
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6170 -- `@JsonAnySetter`, Null handling
     * Merged https://github.com/FasterXML/jackson-databind/pull/6246 -- retain case-insensitivity
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/920 -- XML changes wrt ^^^
     * Woodstox
