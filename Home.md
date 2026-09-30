@@ -923,3 +923,4 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-core/pull/1730 -- Make `FilteringGeneratorDelegate` handle embedded objects, typed arrays and raw/binary values consistently
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6252 -- `EnumMap`, inclusion/ignoral
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6255 -- `@JsonAnyGetter`, inclusion
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/6257 -- MapDeserializer, inclusion check ordering
