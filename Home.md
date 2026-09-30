@@ -920,3 +920,4 @@ FastDoubleParser threshold (lower to 200)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6243 -- Filter ignored Creator properties at build time instead of per-loop read-time checks
     * Merged https://github.com/FasterXML/jackson-databind/pull/6249 -- `JsonParser.getText()` returning `null`
 * 2026-09-30 (wed)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1730 -- Make `FilteringGeneratorDelegate` handle embedded objects, typed arrays and raw/binary values consistently
