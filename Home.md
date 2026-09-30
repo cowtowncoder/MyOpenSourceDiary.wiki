@@ -919,3 +919,4 @@ FastDoubleParser threshold (lower to 200)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6225 -- ArrayStoreException for Builder-based type with Object Id
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6243 -- Filter ignored Creator properties at build time instead of per-loop read-time checks
     * Merged https://github.com/FasterXML/jackson-databind/pull/6249 -- `JsonParser.getText()` returning `null`
+* 2026-09-30 (wed)
