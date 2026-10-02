@@ -932,4 +932,5 @@ FastDoubleParser threshold (lower to 200)
 * 2026-10-02 (fri)
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1683 -- ReaderBasedJsonParser, surrogate validation
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/825 -- Smile, non-blocking parser, eager reads
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/830 -- Smile, async, eof in token
 
