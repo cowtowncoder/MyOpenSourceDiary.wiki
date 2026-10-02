@@ -936,3 +936,4 @@ FastDoubleParser threshold (lower to 200)
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/831 -- Smile, async, Location
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/833 -- Smile, async, `_decodeShortUnicodeText()` reads past declared String length on truncated UTF-8 sequence
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/834 -- SmileGenerator silently writes wrong BigDecimal scale
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/835 -- Smile, async, parser.getText(Writer) gets stale results
