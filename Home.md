@@ -932,10 +932,11 @@ FastDoubleParser threshold (lower to 200)
 * 2026-10-02 (fri)
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1683 -- ReaderBasedJsonParser, surrogate validation
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/825 -- Smile, non-blocking parser, eager reads
-    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/830 -- Smile, async, eof in token
-    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/831 -- Smile, async, Location
-    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/833 -- Smile, async, `_decodeShortUnicodeText()` reads past declared String length on truncated UTF-8 sequence
-    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/834 -- SmileGenerator silently writes wrong BigDecimal scale
-    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/835 -- Smile, async, parser.getText(Writer) gets stale results
-    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/842 -- `CBORGenerator` writes wrong exponent for `BigDecimal` with scale `Integer.MIN_VALUE`
-    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/846 -- ProtobufParser.getText(Writer)
+    * Fixed for https://github.com/FasterXML/jackson-dataformats-binary/issues/830 -- Smile, async, eof in token
+    * Fixed for https://github.com/FasterXML/jackson-dataformats-binary/issues/831 -- Smile, async, Location
+    * Fixed for https://github.com/FasterXML/jackson-dataformats-binary/issues/833 -- Smile, async, `_decodeShortUnicodeText()` reads past declared String length on truncated UTF-8 sequence
+    * Fixed for https://github.com/FasterXML/jackson-dataformats-binary/issues/834 -- SmileGenerator silently writes wrong BigDecimal scale
+    * Fixed for https://github.com/FasterXML/jackson-dataformats-binary/issues/835 -- Smile, async, parser.getText(Writer) gets stale results
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/838 -- Smile, Async, root scalar values
+    * Fixed for https://github.com/FasterXML/jackson-dataformats-binary/issues/842 -- `CBORGenerator` writes wrong exponent for `BigDecimal` with scale `Integer.MIN_VALUE`
+    * Fixed for https://github.com/FasterXML/jackson-dataformats-binary/issues/846 -- ProtobufParser.getText(Writer)
