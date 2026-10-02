@@ -928,5 +928,6 @@ FastDoubleParser threshold (lower to 200)
 
 ### October
 
-* 2026-10-01 (thu)
-    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/819 -- Avro, eager reads
+* 2026-10-01 (thu): Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/819 -- Avro, eager reads
+* 2026-10-02 (fri)
+    * 
