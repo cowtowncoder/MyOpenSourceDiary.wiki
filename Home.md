@@ -945,3 +945,4 @@ FastDoubleParser threshold (lower to 200)
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/846 -- ProtobufParser.getText(Writer)
 * 2026-10-03 (sat)
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/823 -- CBOR Parser chunk length validation
+    * Merge https://github.com/FasterXML/jackson-dataformats-binary/pull/851 -- apply 823 (^^^) to Avro, Smile, Protobuf parsers
