@@ -949,5 +949,6 @@ FastDoubleParser threshold (lower to 200)
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/823 -- CBOR Parser chunk length validation
     * Merge https://github.com/FasterXML/jackson-dataformats-binary/pull/851 -- apply 823 (^^^) to Avro, Smile, Protobuf parsers
 * 2026-10-04 (sun)
-    * Fix https://github.com/FasterXML/jackson-dataformats-binary/issues/852 -- Avro Multi-block Map skipping
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/812 -- Avro: deserializing as `Object` fails with `InvalidTypeIdException`
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/852 -- Avro Multi-block Map skipping
 
