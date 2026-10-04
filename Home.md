@@ -951,4 +951,4 @@ FastDoubleParser threshold (lower to 200)
 * 2026-10-04 (sun)
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/812 -- Avro: deserializing as `Object` fails with `InvalidTypeIdException`
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/852 -- Avro Multi-block Map skipping
-
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/855 -- Yet more Avro fixing
