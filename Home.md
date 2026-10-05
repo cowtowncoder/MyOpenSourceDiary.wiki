@@ -954,3 +954,4 @@ FastDoubleParser threshold (lower to 200)
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/855 -- Yet more Avro fixing
 * 2026-11-04 (mon)
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/398 -- Protobuf default Enum for "non-standard" Enums
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/821 -- CBOR, Tags, linear growth
