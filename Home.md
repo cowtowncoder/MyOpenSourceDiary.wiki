@@ -959,5 +959,6 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/726 -- TOML, writeString() index bug
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/727 -- CSV optimizations
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/734 -- Properties output, fix flush loss
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/735 -- TOML OutputStream, flushing
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/746 -- more TOML fixes
     * Merged fix for https://github.com/FasterXML/java-classmate/issues/125 -- Array type equality wrt Generic elements
