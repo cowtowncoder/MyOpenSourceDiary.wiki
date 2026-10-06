@@ -957,4 +957,5 @@ FastDoubleParser threshold (lower to 200)
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/821 -- CBOR, Tags, linear growth
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/725 -- TOML 3.x optimizations
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/726 -- TOML, writeString() index bug
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/746 -- more TOML fixes
     * Merged fix for https://github.com/FasterXML/java-classmate/issues/125 -- Array type equality wrt Generic elements
