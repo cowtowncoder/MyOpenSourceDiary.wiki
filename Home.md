@@ -967,5 +967,6 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/749 -- YAMLGenerator closing
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/750/ -- TomlGenerator, flushing, closing
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/751/ -- PropertiesGenerator, flushing, closing
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/752/ -- YAMLGenerator, flushing, closing
     * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/190 -- PeriodDeserializer fix
     * Merged fix for https://github.com/FasterXML/java-classmate/issues/125 -- Array type equality wrt Generic elements
