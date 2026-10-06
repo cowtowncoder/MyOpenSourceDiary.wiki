@@ -963,4 +963,5 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/735 -- TOML OutputStream, flushing
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/746 -- more TOML fixes
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/748 -- Properties, TOML, generator creation fixes
+    * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/190 -- PeriodDeserializer fix
     * Merged fix for https://github.com/FasterXML/java-classmate/issues/125 -- Array type equality wrt Generic elements
