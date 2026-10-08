@@ -971,3 +971,4 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/190 -- PeriodDeserializer fix
 * 2026-11-06 (wed)
     * Merged fix for https://github.com/FasterXML/java-classmate/issues/125 -- Array type equality wrt Generic elements
+    * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/191 -- Reject malformed zone id suffix in `DateTimeDeserializer`
