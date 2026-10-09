@@ -974,3 +974,4 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/191 -- Reject malformed zone id suffix in `DateTimeDeserializer`
 * 2026-11-07 (thu)
     * Merged https://github.com/FasterXML/stax2-api/pull/52 -- BigInteger decoding optimization
+    * Merged https://github.com/FasterXML/stax2-api/pull/54 -- BigDecimal decoding optimization
