@@ -972,3 +972,5 @@ FastDoubleParser threshold (lower to 200)
 * 2026-11-06 (wed)
     * Merged fix for https://github.com/FasterXML/java-classmate/issues/125 -- Array type equality wrt Generic elements
     * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/191 -- Reject malformed zone id suffix in `DateTimeDeserializer`
+* 2026-11-07 (thu)
+    * Merged https://github.com/FasterXML/stax2-api/pull/52 -- BigInteger decoding optimization
