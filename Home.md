@@ -977,6 +977,7 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/stax2-api/pull/54 -- BigDecimal decoding optimization
 * 2026-11-08 (fri)
     * Fixed https://github.com/FasterXML/jackson-core/issues/1742 -- Non-blocking parser returns `NOT_AVAILABLE` with `needMoreInput()` false when a feed ends inside an escaped surrogate pair in a property name
+    * Fixed https://github.com/FasterXML/jackson-core/issues/1746 -- Non-blocking parser rejects leading-decimal-point numbers after `,` or `:` with `ALLOW_LEADING_DECIMAL_POINT_FOR_NUMBERS`
     * Fixed https://github.com/FasterXML/java-classmate/issues/127 -- `resolveSubtype()` does not verify or resolve array element types
     * Merged https://github.com/FasterXML/stax2-api/pull/57 -- fix length check in `DOMWrappingReader.getTextCharacters(int, char[], int, int)`
     * Released `stax2-api` 4.3.2; upgraded Aalto and Woodstox latest to that
