@@ -975,3 +975,5 @@ FastDoubleParser threshold (lower to 200)
 * 2026-11-07 (thu)
     * Merged https://github.com/FasterXML/stax2-api/pull/52 -- BigInteger decoding optimization
     * Merged https://github.com/FasterXML/stax2-api/pull/54 -- BigDecimal decoding optimization
+* 2026-11-08 (fri)
+    * Merged https://github.com/FasterXML/stax2-api/pull/57 -- fix length check in `DOMWrappingReader.getTextCharacters(int, char[], int, int)`
