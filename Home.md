@@ -976,6 +976,7 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/stax2-api/pull/52 -- BigInteger decoding optimization
     * Merged https://github.com/FasterXML/stax2-api/pull/54 -- BigDecimal decoding optimization
 * 2026-11-08 (fri)
+    * Merged fix for https://github.com/FasterXML/jackson-core/issues/1652 -- XJB, fast float/double writes
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1742 -- Non-blocking parser returns `NOT_AVAILABLE` with `needMoreInput()` false when a feed ends inside an escaped surrogate pair in a property name
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1744 -- `UTF8DataInputJsonParser` fails on JSON-escaped surrogate pairs in property names
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1746 -- Non-blocking parser rejects leading-decimal-point numbers after `,` or `:` with `ALLOW_LEADING_DECIMAL_POINT_FOR_NUMBERS`
