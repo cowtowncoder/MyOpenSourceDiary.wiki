@@ -981,6 +981,7 @@ FastDoubleParser threshold (lower to 200)
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1746 -- Non-blocking parser rejects leading-decimal-point numbers after `,` or `:` with `ALLOW_LEADING_DECIMAL_POINT_FOR_NUMBERS`
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1748 -- Unquoted non-ASCII property names fail in UTF-8 byte parsers with `ALLOW_UNQUOTED_FIELD_NAMES`
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1750 -- `ALLOW_UNESCAPED_CONTROL_CHARS` ignored for single-quoted string values in UTF-8 byte parsers
+    * Merged fix for https://github.com/FasterXML/jackson-core/issues/1753 -- Reject 4-byte UTF-8 sequences exceeding U+10FFFF
     * Fixed https://github.com/FasterXML/java-classmate/issues/127 -- `resolveSubtype()` does not verify or resolve array element types
     * Merged https://github.com/FasterXML/stax2-api/pull/57 -- fix length check in `DOMWrappingReader.getTextCharacters(int, char[], int, int)`
     * Released `stax2-api` 4.3.2; upgraded Aalto and Woodstox latest to that
