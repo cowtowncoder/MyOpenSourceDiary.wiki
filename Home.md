@@ -989,5 +989,6 @@ FastDoubleParser threshold (lower to 200)
     * Fixed https://github.com/FasterXML/java-classmate/issues/127 -- `resolveSubtype()` does not verify or resolve array element types
     * Fixed https://github.com/FasterXML/java-classmate/issues/128 -- Inconsistent handling of self-references (`ResolvedRecursiveType`) in caching and equality
     * Fixed https://github.com/FasterXML/java-classmate/issues/130 -- `resolveSubtype()` treats wildcard and raw type parameters as exact types instead of upper bounds
+    * Fixed https://github.com/FasterXML/java-classmate/issues/132 -- `MemberResolver` misses members inherited via self-referential interface (`ResolvedRecursiveType`)
     * Merged https://github.com/FasterXML/stax2-api/pull/57 -- fix length check in `DOMWrappingReader.getTextCharacters(int, char[], int, int)`
     * Released `stax2-api` 4.3.2; upgraded Aalto and Woodstox latest to that
