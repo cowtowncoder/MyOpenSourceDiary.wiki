@@ -993,6 +993,7 @@ FastDoubleParser threshold (lower to 200)
     * Released `stax2-api` 4.3.2; upgraded Aalto and Woodstox latest to that
 * 2026-10-10 (sat)
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1752 -- DataInputParser, EOF handling
+    * Merged https://github.com/FasterXML/jackson-core/pull/1760 -- Async, UTF-8 range validation
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/231 -- Guava error reporting fixes
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/233 -- `Nulls.SKIP` on immutable collection contents drops `null`s returned by value deserializer
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/240 -- Most types fail to round-trip with default typing enabled; primitive maps silently lose data
