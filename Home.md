@@ -993,3 +993,4 @@ FastDoubleParser threshold (lower to 200)
     * Released `stax2-api` 4.3.2; upgraded Aalto and Woodstox latest to that
 * 2026-10-10 (fri)
     * Fixed https://github.com/FasterXML/java-classmate/issues/132 -- `MemberResolver` misses members inherited via self-referential interface (`ResolvedRecursiveType`)
+    * Merged fix for https://github.com/FasterXML/jackson-core/issues/1752 -- DataInputParser, EOF handling
