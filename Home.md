@@ -952,7 +952,7 @@ FastDoubleParser threshold (lower to 200)
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/812 -- Avro: deserializing as `Object` fails with `InvalidTypeIdException`
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/852 -- Avro Multi-block Map skipping
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/855 -- Yet more Avro fixing
-* 2026-11-04 (mon)
+* 2026-10-05 (mon)
     * Merged https://github.com/FasterXML/jackson-core/pull/1739 -- Add GuardedOutputStream for textual format backends
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/398 -- Protobuf default Enum for "non-standard" Enums
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/821 -- CBOR, Tags, linear growth
@@ -969,13 +969,13 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/751/ -- PropertiesGenerator, flushing, closing
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/752/ -- YAMLGenerator, flushing, closing
     * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/190 -- PeriodDeserializer fix
-* 2026-11-06 (wed)
+* 2026-10-07 (wed)
     * Merged fix for https://github.com/FasterXML/java-classmate/issues/125 -- Array type equality wrt Generic elements
     * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/191 -- Reject malformed zone id suffix in `DateTimeDeserializer`
-* 2026-11-07 (thu)
+* 2026-10-08 (thu)
     * Merged https://github.com/FasterXML/stax2-api/pull/52 -- BigInteger decoding optimization
     * Merged https://github.com/FasterXML/stax2-api/pull/54 -- BigDecimal decoding optimization
-* 2026-11-08 (fri)
+* 2026-10-09 (fri)
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1652 -- XJB, fast float/double writes
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1742 -- Non-blocking parser returns `NOT_AVAILABLE` with `needMoreInput()` false when a feed ends inside an escaped surrogate pair in a property name
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1744 -- `UTF8DataInputJsonParser` fails on JSON-escaped surrogate pairs in property names
@@ -989,6 +989,7 @@ FastDoubleParser threshold (lower to 200)
     * Fixed https://github.com/FasterXML/java-classmate/issues/127 -- `resolveSubtype()` does not verify or resolve array element types
     * Fixed https://github.com/FasterXML/java-classmate/issues/128 -- Inconsistent handling of self-references (`ResolvedRecursiveType`) in caching and equality
     * Fixed https://github.com/FasterXML/java-classmate/issues/130 -- `resolveSubtype()` treats wildcard and raw type parameters as exact types instead of upper bounds
-    * Fixed https://github.com/FasterXML/java-classmate/issues/132 -- `MemberResolver` misses members inherited via self-referential interface (`ResolvedRecursiveType`)
     * Merged https://github.com/FasterXML/stax2-api/pull/57 -- fix length check in `DOMWrappingReader.getTextCharacters(int, char[], int, int)`
     * Released `stax2-api` 4.3.2; upgraded Aalto and Woodstox latest to that
+* 2026-10-10 (fri)
+    * Fixed https://github.com/FasterXML/java-classmate/issues/132 -- `MemberResolver` misses members inherited via self-referential interface (`ResolvedRecursiveType`)
