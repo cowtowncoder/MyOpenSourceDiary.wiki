@@ -992,7 +992,8 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/stax2-api/pull/57 -- fix length check in `DOMWrappingReader.getTextCharacters(int, char[], int, int)`
     * Released `stax2-api` 4.3.2; upgraded Aalto and Woodstox latest to that
 * 2026-10-10 (fri)
-    * Fixed https://github.com/FasterXML/java-classmate/issues/132 -- `MemberResolver` misses members inherited via self-referential interface (`ResolvedRecursiveType`)
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1752 -- DataInputParser, EOF handling
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/231 -- Guava error reporting fixes
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/233 -- `Nulls.SKIP` on immutable collection contents drops `null`s returned by value deserializer
+    * Fixed https://github.com/FasterXML/java-classmate/issues/132 -- `MemberResolver` misses members inherited via self-referential interface (`ResolvedRecursiveType`)
+    * Fixed https://github.com/FasterXML/java-classmate/issues/133 -- Member type of bare type variable bound to self-reference isResolvedRecursiveType
