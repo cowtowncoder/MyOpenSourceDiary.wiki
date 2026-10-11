@@ -996,7 +996,9 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/231 -- Guava error reporting fixes
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/233 -- `Nulls.SKIP` on immutable collection contents drops `null`s returned by value deserializer
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/240 -- Most types fail to round-trip with default typing enabled; primitive maps silently lose data
+    * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/251 --  `Pair` / `Triple` deserialization fails for raw types and implementation classes (default typing); `Triplet` read as `TripleImpl`
     * Fixed https://github.com/FasterXML/java-classmate/issues/132 -- `MemberResolver` misses members inherited via self-referential interface (`ResolvedRecursiveType`)
     * Fixed https://github.com/FasterXML/java-classmate/issues/133 -- Member type of bare type variable bound to self-reference isResolvedRecursiveType
     * Fixed https://github.com/FasterXML/java-classmate/issues/137 -- Supertype lookups (`findSupertype()`) on a self-reference (`ResolvedRecursiveType`) return `null`
+    * Released ClassMate 1.8.0 !!!
 
