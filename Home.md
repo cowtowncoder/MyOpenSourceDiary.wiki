@@ -1007,4 +1007,4 @@ FastDoubleParser threshold (lower to 200)
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/256 -- Avoid boxing every element when deserializing `Ints.asList` (etc) primitive lists
 * 2026-10-12 (mon)
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/258 -- HPPC BitSet serialization
-
+    * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/260 -- Specialized `IntIndexedContainer` serializer never used (checks `JavaType.getClass()` instead of raw class)
