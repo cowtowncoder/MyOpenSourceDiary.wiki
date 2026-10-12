@@ -1010,3 +1010,4 @@ FastDoubleParser threshold (lower to 200)
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/260 -- Specialized `IntIndexedContainer` serializer never used (checks `JavaType.getClass()` instead of raw class)
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/262 -- Avoid copying `ByteArrayList` / `CharArrayList` contents on serialization
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/264 -- (eclipse-collections) Avoid allocating a `char[]` per entry when serializing `char`-valued primitive maps
+    * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/270 -- Use `NumberInput` to parse numeric map keys, as `jackson-databind` does
