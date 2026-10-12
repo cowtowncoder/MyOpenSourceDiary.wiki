@@ -1004,4 +1004,5 @@ FastDoubleParser threshold (lower to 200)
     * Released ClassMate 1.8.0 !!!
 * 2026-10-11 (sun)
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/253 -- Avoid unnecessary copy for Guava types
+    * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/256 -- Avoid boxing every element when deserializing `Ints.asList` (etc) primitive lists
 
