@@ -1013,3 +1013,4 @@ FastDoubleParser threshold (lower to 200)
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/270 -- Use `NumberInput` to parse numeric map keys, as `jackson-databind` does
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/273 -- Report nulls rejected by Multimaps and Tables as input mismatch
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/274 -- Report current token to problem handler when value deserializer returns `null` for structured value
+    * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/194 -- Fix timestamp time zone resolution
