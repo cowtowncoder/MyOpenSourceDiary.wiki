@@ -1002,4 +1002,6 @@ FastDoubleParser threshold (lower to 200)
     * Fixed https://github.com/FasterXML/java-classmate/issues/133 -- Member type of bare type variable bound to self-reference isResolvedRecursiveType
     * Fixed https://github.com/FasterXML/java-classmate/issues/137 -- Supertype lookups (`findSupertype()`) on a self-reference (`ResolvedRecursiveType`) return `null`
     * Released ClassMate 1.8.0 !!!
+* 2026-10-11 (sun)
+    * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/253 -- Avoid unnecessary copy for Guava types
 
