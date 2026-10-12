@@ -1014,4 +1014,5 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/273 -- Report nulls rejected by Multimaps and Tables as input mismatch
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/274 -- Report current token to problem handler when value deserializer returns `null` for structured value
     * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/192 -- Resolve `LocalTime` timestamps with the configured time zone
+    * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/193 -- Reject partial `LocalDateTime` array instead of returning null
     * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/194 -- Fix timestamp time zone resolution
