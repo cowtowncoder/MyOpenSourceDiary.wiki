@@ -1005,4 +1005,6 @@ FastDoubleParser threshold (lower to 200)
 * 2026-10-11 (sun)
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/253 -- Avoid unnecessary copy for Guava types
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/256 -- Avoid boxing every element when deserializing `Ints.asList` (etc) primitive lists
+* 2026-10-12 (mon)
+    * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/258 -- HPPC BitSet serialization
 
