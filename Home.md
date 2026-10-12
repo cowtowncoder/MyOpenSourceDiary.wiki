@@ -1011,3 +1011,4 @@ FastDoubleParser threshold (lower to 200)
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/262 -- Avoid copying `ByteArrayList` / `CharArrayList` contents on serialization
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/264 -- (eclipse-collections) Avoid allocating a `char[]` per entry when serializing `char`-valued primitive maps
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/270 -- Use `NumberInput` to parse numeric map keys, as `jackson-databind` does
+    * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/273 -- Report nulls rejected by Multimaps and Tables as input mismatch
