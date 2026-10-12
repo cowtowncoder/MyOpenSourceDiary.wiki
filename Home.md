@@ -1008,3 +1008,4 @@ FastDoubleParser threshold (lower to 200)
 * 2026-10-12 (mon)
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/258 -- HPPC BitSet serialization
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/260 -- Specialized `IntIndexedContainer` serializer never used (checks `JavaType.getClass()` instead of raw class)
+    * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/262 -- Avoid copying `ByteArrayList` / `CharArrayList` contents on serialization
