@@ -1016,3 +1016,4 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/192 -- Resolve `LocalTime` timestamps with the configured time zone
     * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/193 -- Reject partial `LocalDateTime` array instead of returning null
     * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/194 -- Fix timestamp time zone resolution
+    * Fixed https://github.com/FasterXML/jackson-datatype-joda/issues/195 -- Invalid String values for `LocalDate`/`LocalDateTime`/`LocalTime`/`DateTime` fail with raw Joda `IllegalArgumentException`
