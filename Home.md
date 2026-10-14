@@ -1018,6 +1018,7 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/194 -- Fix timestamp time zone resolution
     * Merged fix for https://github.com/FasterXML/jackson-datatype-joda/issues/195 -- Invalid String values for `LocalDate`/`LocalDateTime`/`LocalTime`/`DateTime` fail with raw Joda `IllegalArgumentException`
 * 2026-10-13 (tue)
+    * Merged fix for https://github.com/FasterXML/jackson-core/issues/1765 -- Async parser, hex, number length
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1766 -- ReaderBasedJsonParser undercounts number length
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1768 -- `MergedStream` edge cases: negative `skip()`, empty pushback range
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1771 -- ByteArrayBuilder, bounds checks
