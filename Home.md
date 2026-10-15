@@ -1023,6 +1023,7 @@ FastDoubleParser threshold (lower to 200)
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1768 -- `MergedStream` edge cases: negative `skip()`, empty pushback range
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1771 -- ByteArrayBuilder, bounds checks
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6273 -- `Locale` deser from empty String
-    * Merged fix for https://github.com/FasterXML/jackson-datatype-joda/issues/197: `DateTimeZoneDeserializer` leaks raw `NumberFormatException` for out-of-`int`-range timestamp String
+    * Merged fix for https://github.com/FasterXML/jackson-datatype-joda/issues/197 -- `DateTimeZoneDeserializer` leaks raw `NumberFormatException` for out-of-`int`-range timestamp String
 * 2026-10-14 (wed)
-    * .
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6261 -- support `@JsonView` for Enum, Map, EnumMap props-based creators
+
