@@ -1029,3 +1029,4 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-databind/pull/6287 -- Polymorphic type validation
     * Merged https://github.com/FasterXML/jackson-databind/pull/6289 -- fix to ^^^
     * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/199 -- Reject timestamp that overflows zone offset in Local* deserializers
+    * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/200 -- Reject overflowing period in `IntervalDeserializer` instead of leaking `ArithmeticException`
