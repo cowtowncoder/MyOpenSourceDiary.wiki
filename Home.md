@@ -1025,8 +1025,10 @@ FastDoubleParser threshold (lower to 200)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6273 -- `Locale` deser from empty String
     * Merged fix for https://github.com/FasterXML/jackson-datatype-joda/issues/197 -- `DateTimeZoneDeserializer` leaks raw `NumberFormatException` for out-of-`int`-range timestamp String
 * 2026-10-14 (wed): Merged fix for https://github.com/FasterXML/jackson-databind/issues/6261 -- support `@JsonView` for Enum, Map, EnumMap props-based creators
-* 2026-10-16 (fri):
+* 2026-10-16 (fri)
     * Merged https://github.com/FasterXML/jackson-databind/pull/6287 -- Polymorphic type validation
     * Merged https://github.com/FasterXML/jackson-databind/pull/6289 -- fix to ^^^
     * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/199 -- Reject timestamp that overflows zone offset in Local* deserializers
     * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/200 -- Reject overflowing period in `IntervalDeserializer` instead of leaking `ArithmeticException`
+* 2026-10-17 (sat)
+    * Jackson 2.18.12 Release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.18.12
