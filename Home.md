@@ -1032,3 +1032,4 @@ FastDoubleParser threshold (lower to 200)
     * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/200 -- Reject overflowing period in `IntervalDeserializer` instead of leaking `ArithmeticException`
 * 2026-10-17 (sat)
     * Jackson 2.18.12 Release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.18.12
+    * Jackson 2.21.8 Release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.21.8
