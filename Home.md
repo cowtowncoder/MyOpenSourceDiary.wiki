@@ -1037,7 +1037,6 @@ FastDoubleParser threshold (lower to 200)
     * Jackson 3.1.8 Release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.1.8
 * 2026-10-18 (sun): Jackson 3.2.4 Release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.2.4
 * 2026-10-19 (mon)
-    * Merged https://github.com/FasterXML/jackson-core/pull/1778 -- Use local pointer in `UTF8StreamJsonParser` 
     * Merged https://github.com/FasterXML/jackson-core/pull/1786 -- Test fixes
 fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1787 -- `CharTypes#charToHex` handles non-ASCII incorrectly
