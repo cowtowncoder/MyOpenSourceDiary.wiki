@@ -1038,4 +1038,5 @@ FastDoubleParser threshold (lower to 200)
 * 2026-10-18 (sun): Jackson 3.2.4 Release: https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.2.4
 * 2026-10-19 (mon)
     * Merged https://github.com/FasterXML/jackson-core/pull/1786 -- Test fixes
+    * Merged https://github.com/FasterXML/jackson-core/pull/1778 -- Use local pointer in `UTF8StreamJsonParser` fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/201 -- Backport 8 Joda fixes from 3.x to 2.x
