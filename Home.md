@@ -1043,4 +1043,4 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/201 -- Backport 8 Joda fixes from 3.x to 2.x
 * 2026-10-20 (tue)
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1782 -- Reject overlong UTF-8 in String values, comments
-
+    * Merged fix for https://github.com/FasterXML/jackson-core/issues/1784 -- 0xFF masking, name quads
