@@ -1049,3 +1049,5 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-databind/pull/6297 -- Array comparator, nulls
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6305 -- `InetSocketAddress` deserialization ignores text after the closing bracket of an IPv6 address
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6306 -- Null ObjectId for "alwaysAsId"
+* 2026-10-21 (wed)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6283 -- `JsonInclude.NON_DEFAULT` on class, 3.2
