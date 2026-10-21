@@ -1047,3 +1047,4 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1784 -- 0xFF masking, name quads
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6296 -- Duplicate properties merged under the wrong key in non-vanilla UntypedObjectDeserializer
     * Merged https://github.com/FasterXML/jackson-databind/pull/6297 -- Array comparator, nulls
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6305 -- `InetSocketAddress` deserialization ignores text after the closing bracket of an IPv6 address
