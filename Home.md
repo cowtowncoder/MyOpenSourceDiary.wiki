@@ -1045,3 +1045,4 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-core/pull/1778 -- minor perf optimization for long names
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1782 -- Reject overlong UTF-8 in String values, comments
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1784 -- 0xFF masking, name quads
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6297 -- Array comparator, nulls
