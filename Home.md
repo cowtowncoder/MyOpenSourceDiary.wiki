@@ -1050,6 +1050,7 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6305 -- `InetSocketAddress` deserialization ignores text after the closing bracket of an IPv6 address
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6306 -- Null ObjectId for "alwaysAsId"
 * 2026-10-21 (wed)
-    * Merged https://github.com/FasterXML/jackson-core/pull/1687 -- new HybridStriped pool implementation
     * Merged https://github.com/FasterXML/jackson-databind/pull/6283 -- `JsonInclude.NON_DEFAULT` on class, 3.2
     * Merged https://github.com/FasterXML/jackson-databind/pull/6318 -- Follow-up to ^^^
+* 2026-10-22 (thu)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6320 -- `Locale` as Map key serialization
