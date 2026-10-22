@@ -1053,4 +1053,5 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-databind/pull/6283 -- `JsonInclude.NON_DEFAULT` on class, 3.2
     * Merged https://github.com/FasterXML/jackson-databind/pull/6318 -- Follow-up to ^^^
 * 2026-10-22 (thu)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/6319 -- NON_DEFAULT, global default, non-insantiable POJOs
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6320 -- `Locale` as Map key serialization
