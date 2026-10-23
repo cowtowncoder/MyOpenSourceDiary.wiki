@@ -1064,4 +1064,5 @@ fraction and long-name loops
     * Merge fix for https://github.com/FasterXML/jackson-core/issues/1680 -- Avoid per-character escape-table load in _writeStringSegment ASCII loop
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5380 -- `@JsonValue` ignores propertyInclusion rules for config overide
     * Merged https://github.com/FasterXML/jackson-databind/pull/6130 -- allow limiting max Pattern length on deser
+    * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/249 -- Add `jackson-datatype-fastutil` module (#38)
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/277 -- Guava, RangeSets, default typing 
