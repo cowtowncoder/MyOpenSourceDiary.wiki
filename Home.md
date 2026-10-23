@@ -1058,3 +1058,4 @@ fraction and long-name loops
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6319 -- NON_DEFAULT, global default, non-insantiable POJOs
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6320 -- `Locale` as Map key serialization
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/279 -- PCollections, PStack deser fix
+    * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/243 -- Guava, HashCode deser
