@@ -1056,3 +1056,4 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6300 -- NullPointerException when a DeserializationProblemHandler returns null for byte[] elements
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6319 -- NON_DEFAULT, global default, non-insantiable POJOs
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6320 -- `Locale` as Map key serialization
+    * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/279 -- PCollections, PStack deser fix
