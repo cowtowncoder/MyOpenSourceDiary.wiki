@@ -1060,5 +1060,6 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/279 -- PCollections, PStack deser fix
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/243 -- Guava, HashCode deser
 * 2026-10-23 (fri)
+    * Fixed https://github.com/FasterXML/jackson-bom/issues/137 -- add version for `jackson-datatype-fastutil` for 3.3.0
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5380 -- `@JsonValue` ignores propertyInclusion rules for config overide
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/277 -- Guava, RangeSets, default typing 
