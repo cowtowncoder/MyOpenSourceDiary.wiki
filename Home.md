@@ -1061,9 +1061,11 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/243 -- Guava, HashCode deser
 * 2026-10-23 (fri)
     * Fixed https://github.com/FasterXML/jackson-bom/issues/137 -- add version for `jackson-datatype-fastutil` for 3.3.0
-    * Merge fix for https://github.com/FasterXML/jackson-core/issues/1680 -- Avoid per-character escape-table load in _writeStringSegment ASCII loop
+    * Merged fix for https://github.com/FasterXML/jackson-core/issues/1680 -- Avoid per-character escape-table load in _writeStringSegment ASCII loop
+    * Merged fix for https://github.com/FasterXML/jackson-core/issues/1795 -- `UTF8DataInputJsonParser` accepts any control character as white space between tokens
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5380 -- `@JsonValue` ignores propertyInclusion rules for config overide
     * Merged https://github.com/FasterXML/jackson-databind/pull/6130 -- allow limiting max Pattern length on deser
     * Merged fix for github.com/FasterXML/jackson-datatypes-collections/issues/242 -- Guava `ImmutableIntArray` / `ImmutableLongArray` / `ImmutableDoubleArray` serializers do not implement `serializeWithType()`
+    * Merged fix for github.com/FasterXML/jackson-datatypes-collections/issues/244 -- Guava `Multimap` / `RangeMap` / `Cache` with `Object` values serialize each value as `{}` even when root type is given
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/249 -- Add `jackson-datatype-fastutil` module (#38)
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/277 -- Guava, RangeSets, default typing 
