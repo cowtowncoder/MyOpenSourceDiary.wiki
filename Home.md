@@ -1072,3 +1072,4 @@ fraction and long-name loops
 * 2026-10-24 (sat)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6315 -- Map key deserializers should apply same type checks as bean deserializers
     * Merged https://github.com/FasterXML/jackson-databind/pull/6329 -- minor gadged block-list update
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/766 -- TOML Location tracking fixes
