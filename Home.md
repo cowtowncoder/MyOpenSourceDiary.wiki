@@ -1071,3 +1071,4 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/277 -- Guava, RangeSets, default typing 
 * 2026-10-24 (sat)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6315 -- Map key deserializers should apply same type checks as bean deserializers
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6329 -- minor gadged block-list update
