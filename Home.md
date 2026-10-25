@@ -1069,3 +1069,5 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/244 -- Guava `Multimap` / `RangeMap` / `Cache` with `Object` values serialize each value as `{}` even when root type is given
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/249 -- Add `jackson-datatype-fastutil` module (#38)
     * Merged https://github.com/FasterXML/jackson-datatypes-collections/pull/277 -- Guava, RangeSets, default typing 
+* 2026-10-24 (sat)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6315 -- Map key deserializers should apply same type checks as bean deserializers
