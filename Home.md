@@ -1077,3 +1077,4 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/767 -- CSV, UTF-8 overlong catching
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/768 -- YAML, UTF-8 overlong catching
     * Merged fix for https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/69 -- Jakarta-RS-providers, `MappingIterator`
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/918 -- Apply `XmlNameProcessor` consistently to all written element/attribute names
