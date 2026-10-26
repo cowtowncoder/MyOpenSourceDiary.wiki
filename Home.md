@@ -1079,4 +1079,5 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/918 -- Apply `XmlNameProcessor` consistently to all written element/attribute names
     * Merged fix for https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/69 -- Jakarta-RS-providers, `MappingIterator`
 * 2026-10-26 (mon)
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/921/ -- Escape colon in XML names written by escaping `XmlNameProcessors`
     * Fixed https://github.com/FasterXML/jackson-jaxrs-providers/issues/234 -- JAX-RS-provider equivalent for `MappingIterator` fix for Jakarta-RS-provider issue [\#69] (see above) 
