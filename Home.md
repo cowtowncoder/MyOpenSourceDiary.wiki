@@ -1076,3 +1076,4 @@ fraction and long-name loops
 * 2026-10-25 (sun)
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/767 -- CSV, UTF-8 overlong catching
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/768 -- YAML, UTF-8 overlong catching
+    * Merged fix for https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/69 -- Jakarta-RS-providers, `MappingIterator`
