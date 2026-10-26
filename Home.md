@@ -1076,5 +1076,7 @@ fraction and long-name loops
 * 2026-10-25 (sun)
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/767 -- CSV, UTF-8 overlong catching
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/768 -- YAML, UTF-8 overlong catching
-    * Merged fix for https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/69 -- Jakarta-RS-providers, `MappingIterator`
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/918 -- Apply `XmlNameProcessor` consistently to all written element/attribute names
+    * Merged fix for https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/69 -- Jakarta-RS-providers, `MappingIterator`
+* 2026-10-26 (mon)
+    * Fixed https://github.com/FasterXML/jackson-jaxrs-providers/issues/234 -- JAX-RS-provider equivalent for `MappingIterator` fix for Jakarta-RS-provider issue [\#69] (see above) 
