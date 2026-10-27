@@ -1080,6 +1080,8 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/69 -- Jakarta-RS-providers, `MappingIterator`
 * 2026-10-26 (mon)
     * Fixed https://github.com/FasterXML/jackson-core/issues/1798 -- `BinaryNameMatcher` does not pad partial quads: binary parsers match NUL-containing names to known properties
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/870 -- CBOR, 0xFF masking
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/871 -- Smile, 0xFF masking
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/873 -- SmileParser.nextFieldName()
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/874 -- Protobuf: `nextName()` / `nextNameMatch()` do not skip an unread string value, decode its bytes as the next tag
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/876 -- CBOR, nextNameMatch(), NULs
