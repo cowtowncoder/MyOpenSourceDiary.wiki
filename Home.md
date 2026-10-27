@@ -1080,6 +1080,8 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-jakarta-rs-providers/issues/69 -- Jakarta-RS-providers, `MappingIterator`
 * 2026-10-26 (mon)
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/873 -- SmileParser.nextFieldName()
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/874 -- Protobuf: `nextName()` / `nextNameMatch()` do not skip an unread string value, decode its bytes as the next tag
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/876 -- CBOR, nextNameMatch(), NULs
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/879 -- Protobuf: `nextName()` / `nextNameMatch()` fast paths skip per-token state reset done by `nextToken()` (stale number, wrong token location)
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/921/ -- Escape colon in XML names written by escaping `XmlNameProcessors`
     * Fixed https://github.com/FasterXML/jackson-jaxrs-providers/issues/234 -- JAX-RS-provider equivalent for `MappingIterator` fix for Jakarta-RS-provider issue [\#69] (see above) 
