@@ -1090,3 +1090,5 @@ fraction and long-name loops
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/882 -- CBOR: `nextNameMatch()` does not pop stringref nesting on `END_OBJECT`, resolves later stringrefs against wrong namespace 
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/921/ -- Escape colon in XML names written by escaping `XmlNameProcessors`
     * Fixed https://github.com/FasterXML/jackson-jaxrs-providers/issues/234 -- JAX-RS-provider equivalent for `MappingIterator` fix for Jakarta-RS-provider issue [\#69] (see above) 
+* 2026-10-27 (tue)
+    * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/203 -- Joda `DateTime`/`Instant` textual version, overflows.
