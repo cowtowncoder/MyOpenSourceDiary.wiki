@@ -1103,4 +1103,5 @@ fraction and long-name loops
 * 2026-10-28 (wed)
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/issues/889 -- Speed up UTF-8 validation in Smile: check 3- and 4-byte sequences with a second-byte range lookup keyed on lead byte
     * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/204 -- Reject out-of-range year for `LocalDate`/`LocalDateTime` String, Array and key values
+    * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/2 -- Guava Multiset ser, deser
 
