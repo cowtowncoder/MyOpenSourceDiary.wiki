@@ -1094,4 +1094,5 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/860 -- Overlong UTF-8 in text values for CBOR
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/861 -- Overlong UTF-8 in text values for Smile
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/885 -- Cheap validation of short Smile ASCII property names, to prevent symbol table by-pass
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/888 -- `nextFieldName(SerializableString)` matches against JSON-escaped name bytes (`asQuotedUTF8()`) (CBOR, Smile)
     * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/203 -- Joda `DateTime`/`Instant` textual version, overflows.
