@@ -1091,8 +1091,9 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/921/ -- Escape colon in XML names written by escaping `XmlNameProcessors`
     * Fixed https://github.com/FasterXML/jackson-jaxrs-providers/issues/234 -- JAX-RS-provider equivalent for `MappingIterator` fix for Jakarta-RS-provider issue [\#69] (see above) 
 * 2026-10-27 (tue)
-    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/860 -- Overlong UTF-8 in text values for CBOR
-    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/861 -- Overlong UTF-8 in text values for Smile
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/860 -- Overlong UTF-8 in CBOR text values
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/861 -- Overlong UTF-8 in Smile text values
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/862 -- Overlong UTF-8 in Avro text values
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/885 -- Cheap validation of short Smile ASCII property names, to prevent symbol table by-pass
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/888 -- `nextFieldName(SerializableString)` matches against JSON-escaped name bytes (`asQuotedUTF8()`) (CBOR, Smile)
     * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/203 -- Joda `DateTime`/`Instant` textual version, overflows.
