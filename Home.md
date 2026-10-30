@@ -1112,6 +1112,7 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-core/pull/1792 -- Validate maxStringLength for string values in `getString(Writer)`
     * Merged https://github.com/FasterXML/jackson-core/pull/1802 -- BufferRecyclers, padding
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6324 -- ObjectId, Alias fix
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6325 -- `NullPointerException` when a `@JsonCreator` returns `null` and the input has an Object Id forward reference
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6338 -- readerForUpdating() ignores @JsonSetter(nulls = Nulls.SKIP) for creator properties
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6339 -- Enum, Aliases, merging
     * Merged fix for https://github.com/FasterXML/jackson-modules-base/issues/363 -- BlackBird, null skipping
