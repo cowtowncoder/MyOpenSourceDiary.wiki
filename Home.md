@@ -1107,3 +1107,4 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/2 -- Guava Multiset ser, deser
 * 2026-10-29 (thu)
     * Merged https://github.com/FasterXML/jackson-core/pull/1687 -- Add `StripedArrayPool` and virtual-thread-aware `HybridPool` recycler pools
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6350 -- `allowSubTypesWithExplicitDeserializer()` denies `java.sql.Date` and `java.sql.Timestamp`: `hasExplicitDeserializerFor()` returns `false` for them
