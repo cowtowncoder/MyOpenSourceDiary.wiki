@@ -1108,3 +1108,5 @@ fraction and long-name loops
 * 2026-10-29 (thu)
     * Merged https://github.com/FasterXML/jackson-core/pull/1687 -- Add `StripedArrayPool` and virtual-thread-aware `HybridPool` recycler pools
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6350 -- `allowSubTypesWithExplicitDeserializer()` denies `java.sql.Date` and `java.sql.Timestamp`: `hasExplicitDeserializerFor()` returns `false` for them
+* 2026-10-30 (fri)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1792 -- Validate maxStringLength for string values in `getString(Writer)`
