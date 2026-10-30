@@ -1114,6 +1114,7 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6324 -- ObjectId, Alias fix
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6325 -- `NullPointerException` when a `@JsonCreator` returns `null` and the input has an Object Id forward reference
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6338 -- readerForUpdating() ignores @JsonSetter(nulls = Nulls.SKIP) for creator properties
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6210 -- `@JsonAlias` ignored in enum if `@JsonValue` is present
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6339 -- Enum, Aliases, merging
     * Merged fix for https://github.com/FasterXML/jackson-modules-base/issues/363 -- BlackBird, null skipping
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/364 -- BlackBird, generated setters for Builders
