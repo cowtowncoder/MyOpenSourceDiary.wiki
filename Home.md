@@ -1112,3 +1112,4 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-core/pull/1792 -- Validate maxStringLength for string values in `getString(Writer)`
     * Merged https://github.com/FasterXML/jackson-core/pull/1802 -- BufferRecyclers, padding
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6324 -- ObjectId, Alias fix
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6339 -- Enum, Aliases, merging
