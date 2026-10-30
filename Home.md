@@ -1113,4 +1113,5 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-core/pull/1802 -- BufferRecyclers, padding
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6324 -- ObjectId, Alias fix
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6339 -- Enum, Aliases, merging
+    * Merged fix for https://github.com/FasterXML/jackson-modules-base/issues/363 -- BlackBird, null skipping
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/364 -- BlackBird, generated setters for Builders
