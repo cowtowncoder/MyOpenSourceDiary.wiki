@@ -1115,3 +1115,4 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6339 -- Enum, Aliases, merging
     * Merged fix for https://github.com/FasterXML/jackson-modules-base/issues/363 -- BlackBird, null skipping
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/364 -- BlackBird, generated setters for Builders
+    * Merged https://github.com/FasterXML/jackson-modules-base/pull/367 -- Blackbird: avoid retrying failed bean setters
