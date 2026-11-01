@@ -1127,4 +1127,5 @@ fraction and long-name loops
 
 * 2026-11-01 (sun)
     * Merged https://github.com/FasterXML/jackson-databind/pull/6364 -- report "input name" for property exceptions (instead of "canonical" property name)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6365 -- `JsonMapper.builder().filterProvider(...).build()` throws NPE when a `SimpleFilterProvider` has a `null` filter
     * Merged fix for https://github.com/FasterXML/jackson-jr/issues/223 -- Reading `List<List<X>>` or `List<String[]>` never returns when an element isn't an array
