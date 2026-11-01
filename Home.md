@@ -1120,3 +1120,5 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-modules-base/issues/363 -- BlackBird, null skipping
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/364 -- BlackBird, generated setters for Builders
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/367 -- Blackbird: avoid retrying failed bean setters
+* 2026-10-31 (sat)
+    * Merged https://github.com/FasterXML/jackson-modules-base/pull/359 -- BlackBird rewrite for Jackson 3.3 / JDK 25
