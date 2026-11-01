@@ -1122,3 +1122,8 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/367 -- Blackbird: avoid retrying failed bean setters
 * 2026-10-31 (sat)
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/359 -- BlackBird rewrite for Jackson 3.3 / JDK 25
+
+### November
+
+* 2026-11-01 (sun)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6364 -- report "input name" for property exceptions (instead of "canonical" property name)
