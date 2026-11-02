@@ -1128,6 +1128,7 @@ fraction and long-name loops
 * 2026-11-01 (sun)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6219 -- Vanilla `BeanDeserializer` fast path never used with default settings in 3.x (due to `MapperFeature.DEFAULT_VIEW_INCLUSION` default change)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6357 -- Property-based creator loop (and vanilla loop after unknown property) silently stop on unexpected token within Object, leaving parser mid-Object
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6363 -- `@JsonFormat(shape = ARRAY)` Builder loses property values when not using vanilla processing (e.g. with active View): `deserializeSetAndReturn()` result ignored
     * Merged https://github.com/FasterXML/jackson-databind/pull/6364 -- report "input name" for property exceptions (instead of "canonical" property name)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6365 -- `JsonMapper.builder().filterProvider(...).build()` throws NPE when a `SimpleFilterProvider` has a `null` filter
     * Merged fix for https://github.com/FasterXML/jackson-jr/issues/223 -- Reading `List<List<X>>` or `List<String[]>` never returns when an element isn't an array
