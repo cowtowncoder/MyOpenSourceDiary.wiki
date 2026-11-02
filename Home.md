@@ -1131,6 +1131,7 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6363 -- `@JsonFormat(shape = ARRAY)` Builder loses property values when not using vanilla processing (e.g. with active View): `deserializeSetAndReturn()` result ignored
     * Merged https://github.com/FasterXML/jackson-databind/pull/6364 -- report "input name" for property exceptions (instead of "canonical" property name)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6365 -- `JsonMapper.builder().filterProvider(...).build()` throws NPE when a `SimpleFilterProvider` has a `null` filter
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6366 -- `NullPointerException` ("Null 'propertyType' passed") deserializing raw `Map.Entry` with a `Shape.POJO` config override
     * Merged fix for https://github.com/FasterXML/jackson-jr/issues/223 -- Reading `List<List<X>>` or `List<String[]>` never returns when an element isn't an array
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/368 -- Report property name as found in input in deserialization error paths
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/371 -- sync with databind's "vanilla" check wrt Afterburner
