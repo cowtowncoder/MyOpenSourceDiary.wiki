@@ -1142,6 +1142,7 @@ fraction and long-name loops
 * 2026-11-03 (tue)
     * Merged https://github.com/FasterXML/jackson-core/pull/1804 -- Validate Async numbers on buffer boundary
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1813 -- getFloatValue(), loss of Double
+    * Fixed https://github.com/FasterXML/jackson-core/issues/1814 -- `getBigIntegerValue()` fails after `getNumberType()`, `getDoubleValue()`/`getFloatValue()` for `BigInteger`
     * Fixed https://github.com/FasterXML/jackson-core/issues/1815 -- Stale BigDecimal from JsonParser
     * Merged https://github.com/FasterXML/jackson-databind/pull/6372 -- Preserve immutable builder updates for unwrapped properties
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6385 -- Record, update, non-public accessors
