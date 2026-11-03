@@ -1138,3 +1138,4 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/371 -- sync with databind's "vanilla" check wrt Afterburner
 * 2026-11-02 (mon)
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/773 -- minor YAML fixes
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6391 -- Fix [\#6374]: skip structured extra values in array-shaped builders
