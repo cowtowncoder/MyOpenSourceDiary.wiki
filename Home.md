@@ -1141,3 +1141,5 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-databind/pull/6391 -- Fix [\#6374]: skip structured extra values in array-shaped builders
 * 2026-11-03 (tue)
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/375 -- BlackBird, optimized "double" accessors
+    * Merged https://github.com/FasterXML/jackson-modules-base/pull/376 -- update test corpus readme, ignore bnd multi-release warning
+    * Fixed https://github.com/FasterXML/jackson-modules-base/pull/377 -- Don't generate getters for inaccessible getters made accessible
