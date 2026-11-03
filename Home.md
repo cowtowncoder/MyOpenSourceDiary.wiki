@@ -1143,3 +1143,4 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/375 -- BlackBird, optimized "double" accessors
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/376 -- update test corpus readme, ignore bnd multi-release warning
     * Fixed https://github.com/FasterXML/jackson-modules-base/pull/377 -- Don't generate getters for inaccessible getters made accessible
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/6399 -- No `@JacksonStdImpl` on `NullSerializer`
