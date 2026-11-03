@@ -1142,6 +1142,7 @@ fraction and long-name loops
 * 2026-11-03 (tue)
     * Merged https://github.com/FasterXML/jackson-core/pull/1804 -- Validate Async numbers on buffer boundary
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1813 -- getFloatValue(), loss of Double
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6372 -- Preserve immutable builder updates for unwrapped properties
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6399 -- No `@JacksonStdImpl` on `NullSerializer`
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/375 -- BlackBird, optimized "double" accessors
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/376 -- update test corpus readme, ignore bnd multi-release warning
