@@ -1151,3 +1151,5 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/375 -- BlackBird, optimized "double" accessors
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/376 -- update test corpus readme, ignore bnd multi-release warning
     * Fixed https://github.com/FasterXML/jackson-modules-base/pull/377 -- Don't generate getters for inaccessible getters made accessible
+* 2026-11-04 (wed)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1800 -- Don't read past end of `byte[]` slice for UTF-16 input in `ByteSourceJsonBootstrapper`
