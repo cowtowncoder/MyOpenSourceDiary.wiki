@@ -1152,5 +1152,6 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/376 -- update test corpus readme, ignore bnd multi-release warning
     * Fixed https://github.com/FasterXML/jackson-modules-base/pull/377 -- Don't generate getters for inaccessible getters made accessible
 * 2026-11-04 (wed)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1775 -- UTF-8 JsonGenerator, scan + bulk-copy fast path for longer String values
     * Merged https://github.com/FasterXML/jackson-core/pull/1800 -- Don't read past end of `byte[]` slice for UTF-16 input in `ByteSourceJsonBootstrapper`
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6394 -- `@JsonFormat(shape = ARRAY)` deserialization hangs when input ends before `END_ARRAY` while skipping extra values
