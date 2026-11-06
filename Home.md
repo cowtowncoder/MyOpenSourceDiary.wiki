@@ -1163,3 +1163,4 @@ fraction and long-name loops
 * 2026-11-06 (fri)
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/896 -- Avro, skip-with-negative
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/781 -- TOM name-write error handling
+    * Backported https://github.com/FasterXML/jackson-dataformats-text/issues/663 in 2.23 -- TOML long64 decoding
