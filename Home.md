@@ -1158,3 +1158,4 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6394 -- `@JsonFormat(shape = ARRAY)` deserialization hangs when input ends before `END_ARRAY` while skipping extra values
 * 2026-11-05 (thu)
     * Merged https://github.com/FasterXML/jackson-core/pull/1801/ -- UTF-32, block surrogates
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/895 -- Max nesting depth, async Smile parser
