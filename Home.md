@@ -1159,4 +1159,5 @@ fraction and long-name loops
 * 2026-11-05 (thu)
     * Merged https://github.com/FasterXML/jackson-core/pull/1801/ -- UTF-32, block surrogates
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/895 -- Max nesting depth, async Smile parser
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/896 -- Avro, skip-with-negative
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/770 -- TOML parsing improvements
