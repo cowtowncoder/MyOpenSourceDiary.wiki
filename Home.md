@@ -1167,3 +1167,5 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/896 -- Avro, skip-with-negative
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/781 -- TOM name-write error handling
     * Backported https://github.com/FasterXML/jackson-dataformats-text/issues/663 in 2.23 -- TOML long64 decoding
+* 2026-11-07 (sat)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/6410 -- Object Ids should NOT be affected by JSON Views or `@JsonFilter`
