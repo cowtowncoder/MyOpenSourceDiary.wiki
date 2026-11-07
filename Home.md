@@ -1161,6 +1161,7 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/895 -- Max nesting depth, async Smile parser
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/770 -- TOML parsing improvements
 * 2026-11-06 (fri)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6332 -- `@JsonUnwrapped` drops/rejects the type id property of a polymorphic unwrapped value
     * Merged fix for github.com/FasterXML/jackson-databind/issues/6375 -- Wrap non-Jackson exceptions from `BeanDeserializerBase.handleUnknownProperty()`
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6398 -- `@JsonFormat(shape = ARRAY)` builder: `null` from `DeserializationProblemHandler` causes `NullPointerException`
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/896 -- Avro, skip-with-negative
