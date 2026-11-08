@@ -1168,5 +1168,10 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/781 -- TOM name-write error handling
     * Backported https://github.com/FasterXML/jackson-dataformats-text/issues/663 in 2.23 -- TOML long64 decoding
 * 2026-11-07 (sat)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6310 -- coerce a `null` Enum `toString()` into "" for Map keys
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6410 -- Object Ids should NOT be affected by JSON Views or `@JsonFilter`
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/901 -- Avro, eager String alloc for Apache Avro
+    * Released:
+         * https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.23
+         * https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.3
+
