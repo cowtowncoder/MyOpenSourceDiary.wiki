@@ -1174,4 +1174,7 @@ fraction and long-name loops
     * Released:
          * https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.23
          * https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.3
+* 2026-11-08 (sun): Fixing 3.3/3.x builds; jackson-integration-tests; ran `jackson-benchmarks`
+* 2026-11-09 (mon)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6407 -- Immutable builders dropping properties
 
