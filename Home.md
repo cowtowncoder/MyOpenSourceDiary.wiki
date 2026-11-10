@@ -1177,4 +1177,4 @@ fraction and long-name loops
 * 2026-11-08 (sun): Fixing 3.3/3.x builds; jackson-integration-tests; ran `jackson-benchmarks`
 * 2026-11-09 (mon)
     * Merged https://github.com/FasterXML/jackson-databind/pull/6407 -- Immutable builders dropping properties
-
+    * Fixed https://github.com/FasterXML/jackson-datatypes-misc/issues/105 -- Bump `org.json:json` dependency to latest, `20260814`
