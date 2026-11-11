@@ -1179,4 +1179,5 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-databind/pull/6407 -- Immutable builders dropping properties
     * Fixed https://github.com/FasterXML/jackson-datatypes-misc/issues/105 -- Bump `org.json:json` dependency to latest, `20260814`
 * 2026-11-10 (tue)
-    * Fixed https://github.com/FasterXML/jackson-databind/issues/6413 -- Consolidate "effective input names" for `@JsonUnwrapped` properties (include polymorphic type id) instead of special-casing in `UnwrappedPropertyHandler`
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6413 -- Consolidate "effective input names" for `@JsonUnwrapped` properties (include polymorphic type id) instead of special-casing in `UnwrappedPropertyHandler`
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6303 -- `IllegalArgumentException` thrown by a setter is reported as a type mismatch
