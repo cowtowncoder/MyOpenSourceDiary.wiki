@@ -1181,3 +1181,4 @@ fraction and long-name loops
 * 2026-11-10 (tue)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6413 -- Consolidate "effective input names" for `@JsonUnwrapped` properties (include polymorphic type id) instead of special-casing in `UnwrappedPropertyHandler`
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6303 -- `IllegalArgumentException` thrown by a setter is reported as a type mismatch
+    * Fixed/merged https://github.com/FasterXML/jackson-databind/pull/6422 -- Make `MapperFeature.BLOCK_UNSAFE_POLYMORPHIC_BASE_TYPES` apply to Default Typing
