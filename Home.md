@@ -1185,4 +1185,5 @@ fraction and long-name loops
     * Fixed/merged https://github.com/FasterXML/jackson-databind/pull/6422 -- Make `MapperFeature.BLOCK_UNSAFE_POLYMORPHIC_BASE_TYPES` apply to Default Typing
     * Merged https://github.com/FasterXML/jackson-databind/pull/6423 -- IgnoreProperties, Any-setters refactoring
 * 2026-11-11 (wed)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6276 -- `@JsonApplyView` with unwrapped, any-setters
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6326 -- NPE in `SerializationContext.findKeySerializer()` when `SerializerFactory.createKeySerializer()` returns `null`, which its Javadoc allows
