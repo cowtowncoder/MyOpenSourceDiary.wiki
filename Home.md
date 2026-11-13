@@ -1194,3 +1194,5 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/935 -- sync XML module with latest databind
     * Merged fix for https://github.com/FasterXML/jackson-modules-base/issues/378 -- Generic Types, Record codegen gated off for generic record components
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/382 -- sync Blackbird tests with latest databind
+* 2026-11-13 (fri)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6437 -- `OptionalInt`/`OptionalLong`/`OptionalDouble` deserializers report `AccessPattern.ALWAYS_NULL` but return an empty Optional
