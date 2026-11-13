@@ -1189,3 +1189,5 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6326 -- NPE in `SerializationContext.findKeySerializer()` when `SerializerFactory.createKeySerializer()` returns `null`, which its Javadoc allows
     * Merged https://github.com/FasterXML/jackson-databind/pull/6430 -- Null `AnnotationIntrospector` handling
     * Merged https://github.com/FasterXML/jackson-databind/pull/6431 -- Remove unnecessary null checks
+* 2026-11-12 (thu)
+    * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/935 -- sync XML with latest databind
