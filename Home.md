@@ -1192,4 +1192,5 @@ fraction and long-name loops
 * 2026-11-12 (thu)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6426 -- 3.1 regression with MethodHandles, arity
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/935 -- sync XML module with latest databind
+    * Merged fix for https://github.com/FasterXML/jackson-modules-base/issues/378 -- Generic Types, Record codegen gated off for generic record components
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/382 -- sync Blackbird tests with latest databind
