@@ -1190,5 +1190,6 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-databind/pull/6430 -- Null `AnnotationIntrospector` handling
     * Merged https://github.com/FasterXML/jackson-databind/pull/6431 -- Remove unnecessary null checks
 * 2026-11-12 (thu)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6426 -- 3.1 regression with MethodHandles, arity
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/935 -- sync XML module with latest databind
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/382 -- sync Blackbird tests with latest databind
