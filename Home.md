@@ -1196,3 +1196,5 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/382 -- sync Blackbird tests with latest databind
 * 2026-11-13 (fri)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6437 -- `OptionalInt`/`OptionalLong`/`OptionalDouble` deserializers report `AccessPattern.ALWAYS_NULL` but return an empty Optional
+* 2026-11-14 (sat)
+    * Merged fix for https://github.com/FasterXML/jackson-modules-base/issues/380 -- Blackbird 3.3.0: record codegen falls back to stock creator when a component is absent
