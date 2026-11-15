@@ -1204,4 +1204,5 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-modules-base/issues/380 -- Blackbird 3.3.0: record codegen falls back to stock creator when a component is absent
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/383 -- Blackbird optimization
 * 2026-11-15 (sun)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6395 -- `StdConvertingSerializer` looks up and contextualizes delegate serializer for every value when converter output type is dynamic
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6449 -- Add lookup-then-resolve helper for dynamic serializers in `StdDynamicSerializer`/`StdContainerSerializer`
