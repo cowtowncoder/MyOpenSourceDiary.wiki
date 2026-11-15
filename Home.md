@@ -1200,5 +1200,6 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6164 -- Enum, Scalar-vs-Object
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6392 -- `JsonValueSerializer` re-resolves serializer for every dynamically typed `@JsonValue` result, filling its cache with duplicates
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6443 -- JsonNode, JDK Serialization error handling
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6447 -- `EnumSet` serializers re-resolved for every value: dynamic serializer maps never hit for `EnumSet` subclasses
     * Merged fix for https://github.com/FasterXML/jackson-modules-base/issues/380 -- Blackbird 3.3.0: record codegen falls back to stock creator when a component is absent
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/383 -- Blackbird optimization
