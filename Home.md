@@ -1208,3 +1208,4 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6299 -- Malformed JSON (or failure) for a single-element container whose only element is filtered with `APPLY_JSON_INCLUDE_FOR_CONTAINERS` + `WRITE_SINGLE_ELEM_ARRAYS_UNWRAPPED`
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6395 -- `StdConvertingSerializer` looks up and contextualizes delegate serializer for every value when converter output type is dynamic
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6449 -- Add lookup-then-resolve helper for dynamic serializers in `StdDynamicSerializer`/`StdContainerSerializer`
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6455 -- `@JsonSerialize(contentUsing)` on `Collection<String>` drops content `@JsonInclude` and `@JsonFormat` settings
