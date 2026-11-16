@@ -1205,5 +1205,6 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/383 -- Blackbird optimization
 * 2026-11-15 (sun)
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1827 -- Custom `CharacterEscapes` drop escaping of non-default `quoteChar`
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6299 -- Malformed JSON (or failure) for a single-element container whose only element is filtered with `APPLY_JSON_INCLUDE_FOR_CONTAINERS` + `WRITE_SINGLE_ELEM_ARRAYS_UNWRAPPED`
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6395 -- `StdConvertingSerializer` looks up and contextualizes delegate serializer for every value when converter output type is dynamic
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6449 -- Add lookup-then-resolve helper for dynamic serializers in `StdDynamicSerializer`/`StdContainerSerializer`
