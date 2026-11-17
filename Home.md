@@ -1211,3 +1211,4 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-databind/pull/6455 -- `@JsonSerialize(contentUsing)` on `Collection<String>` drops content `@JsonInclude` and `@JsonFormat` settings
 * 2026-11-16 (mon)
     * Fixed https://github.com/FasterXML/jackson-core/issues/1828 -- `JsonParser.getDecimalValue()` throws raw `NumberFormatException` for out-of-range exponent (instead of `StreamReadException`)
+    * Filed and fixed https://github.com/FasterXML/jackson-databind/issues/6457 -- Allow Module to indicate opt-out of auto-registration
