@@ -1212,3 +1212,6 @@ fraction and long-name loops
 * 2026-11-16 (mon)
     * Fixed https://github.com/FasterXML/jackson-core/issues/1828 -- `JsonParser.getDecimalValue()` throws raw `NumberFormatException` for out-of-range exponent (instead of `StreamReadException`)
     * Filed and fixed https://github.com/FasterXML/jackson-databind/issues/6457 -- Allow Module to indicate opt-out of auto-registration
+* 2026-11-17 (tue): Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/906 -- Do not initialize class named by Avro schema when resolving its full name
+* 2026-11-18 (wed)
+    * 
