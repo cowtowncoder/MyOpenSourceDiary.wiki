@@ -1214,4 +1214,6 @@ fraction and long-name loops
     * Filed and fixed https://github.com/FasterXML/jackson-databind/issues/6457 -- Allow Module to indicate opt-out of auto-registration
 * 2026-11-17 (tue): Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/906 -- Do not initialize class named by Avro schema when resolving its full name
 * 2026-11-18 (wed)
-    * 
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6463 -- `TypeFactory.constructSpecializedType()` throws `IndexOutOfBoundsException` for a raw nested type argument in the subtype's supertype
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/908 -- Avro, Type/Class caching wrt ClassLoaders
+* 2026-11-20 (fri)
