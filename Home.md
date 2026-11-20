@@ -1217,3 +1217,4 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6463 -- `TypeFactory.constructSpecializedType()` throws `IndexOutOfBoundsException` for a raw nested type argument in the subtype's supertype
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/908 -- Avro, Type/Class caching wrt ClassLoaders
 * 2026-11-20 (fri)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6461 -- ReferenceTypeDeserializer, NPE
