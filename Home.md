@@ -1222,4 +1222,5 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6469 -- POJONode, numeric conversions
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6474 -- `POJONode.asBigInteger()` returns wrong values for wrapped NaN, infinities and out-of-`long`-range doubles
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6475 -- `POJONode.asDouble()` fails for a wrapped `Float.NaN` (but not `Double.NaN`)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/6476 -- `POJONode.asDecimal()` loses precision for wrapped `AtomicLong` (and other integral `Number`s that are not boxed primitives)
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/907 -- Ion, slow BigDecimal decoding
