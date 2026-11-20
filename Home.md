@@ -1219,4 +1219,5 @@ fraction and long-name loops
 * 2026-11-20 (fri)
     * Merged https://github.com/FasterXML/jackson-databind/pull/6460 -- Added Test Coverage for `Optional` Inclusion rules on serialization
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6461 -- ReferenceTypeDeserializer, NPE
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6469 -- POJONode, numeric conversions
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/907 -- Ion, slow BigDecimal decoding
