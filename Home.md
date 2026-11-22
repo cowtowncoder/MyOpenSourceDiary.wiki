@@ -1225,4 +1225,5 @@ fraction and long-name loops
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6476 -- `POJONode.asDecimal()` loses precision for wrapped `AtomicLong` (and other integral `Number`s that are not boxed primitives)
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/907 -- Ion, slow BigDecimal decoding
 * 2026-11-21 (sat)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6445 -- `@JsonMerge` does not work properly for `EnumMap`
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/911 -- Enforce maxNestingDepth when reading IonValue
