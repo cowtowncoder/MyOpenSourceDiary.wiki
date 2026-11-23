@@ -1233,3 +1233,4 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/912 -- Do not read CBOR 32-bit lengths >= 2^31 as indefinite length
 * 2026-11-23 (mon)
     * Merged https://github.com/FasterXML/jackson-core/pull/1835 -- Fix for symbol table fill-over
+    * Merged https://github.com/FasterXML/jackson-core/pull/1837 -- getTextCharacters(), constraints check
