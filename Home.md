@@ -1228,4 +1228,5 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6445 -- `@JsonMerge` does not work properly for `EnumMap`
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/911 -- Enforce maxNestingDepth when reading IonValue
 * 2026-11-22 (sun)
+    * Merged fix for https://github.com/FasterXML/jackson-core/issues/1158 -- Allow suppresion of source information in exception messages
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/912 -- Do not read CBOR 32-bit lengths >= 2^31 as indefinite length
