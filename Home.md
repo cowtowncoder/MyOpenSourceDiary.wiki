@@ -1237,3 +1237,6 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-core/pull/1838 -- Escape custom quote char in `SerializableString` name and value writes
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/1591 -- `ObjectReader.convertValue()`
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/915 -- Skipping of zero-bytes Array elements
+* 2026-11-24 (tue)
+    * Released https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.21.9
+    * Released https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.1.9
