@@ -1235,3 +1235,4 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-core/pull/1835 -- Fix for symbol table fill-over
     * Merged https://github.com/FasterXML/jackson-core/pull/1837 -- getTextCharacters(), constraints check
     * Merged https://github.com/FasterXML/jackson-core/pull/1838 -- Escape custom quote char in `SerializableString` name and value writes
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/915 -- Skipping of zero-bytes Array elements
