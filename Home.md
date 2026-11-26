@@ -1249,3 +1249,4 @@ fraction and long-name loops
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6496 -- Polymorphic type validation should use resolved content types if possible (not raw)
     * Merged https://github.com/FasterXML/jackson-databind/pull/6498 -- Clean up after [#6490] (see above), for 3.x (3.4.0)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6499 -- `@JsonSetter(contentNulls)` on `Map.Entry` property not applied to entry value, but propagates into nested container value
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/792 -- Honor `StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` for CSV, YAML, TOML locations
