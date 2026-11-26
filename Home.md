@@ -1254,3 +1254,4 @@ fraction and long-name loops
 * 2026-11-26 (thu)
     * Merged https://github.com/FasterXML/jackson-core/pull/1831 -- Non-blocking parser accepts `}` after `:` or `,` at a feed boundary
     * Merged https://github.com/FasterXML/jackson-core/pull/1839 -- Skip Objects in excluded Array elements in FilteringGeneratorDelegate
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/793 -- CSV tests, error message improvements
