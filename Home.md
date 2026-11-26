@@ -1242,4 +1242,4 @@ fraction and long-name loops
     * Released https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.1.9
 * 2026-11-25 (wed)
     * Merged https://github.com/FasterXML/java-classmate/pull/143 -- LRUMap access order fix
-
+    * Merged https://github.com/FasterXML/java-classmate/pull/144 -- Code Coverage diff/delta for CI
