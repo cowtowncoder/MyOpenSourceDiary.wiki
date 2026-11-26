@@ -1252,4 +1252,5 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/792 -- Honor `StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` for CSV, YAML, TOML locations
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/938 -- Honor `StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` for XML locations
 * 2026-11-26 (thu)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1831 -- Non-blocking parser accepts `}` after `:` or `,` at a feed boundary
     * Merged https://github.com/FasterXML/jackson-core/pull/1839 -- Skip Objects in excluded Array elements in FilteringGeneratorDelegate
