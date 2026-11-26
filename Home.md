@@ -1245,5 +1245,6 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/java-classmate/pull/144 -- Code Coverage diff/delta for CI
     * Fixed https://github.com/FasterXML/jackson-databind/issues/5742 -- `JsonSetter.contentNulls` propagates unexpectedly into nested structures
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6490 -- `@JsonAnySetter` on a method creates and adapts a new `MethodHandle` per call (`AnnotatedMethod.callOnWith`)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/6496 -- Polymorphic type validation should use resolved content types if possible (not raw)
     * Merged https://github.com/FasterXML/jackson-databind/pull/6498 -- Clean up after [#6490] (see above), for 3.x (3.4.0)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6499 -- `@JsonSetter(contentNulls)` on `Map.Entry` property not applied to entry value, but propagates into nested container value
