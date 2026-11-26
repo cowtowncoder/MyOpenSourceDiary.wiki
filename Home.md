@@ -1243,3 +1243,4 @@ fraction and long-name loops
 * 2026-11-25 (wed)
     * Merged https://github.com/FasterXML/java-classmate/pull/143 -- LRUMap access order fix
     * Merged https://github.com/FasterXML/java-classmate/pull/144 -- Code Coverage diff/delta for CI
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6490 -- `@JsonAnySetter` on a method creates and adapts a new `MethodHandle` per call (`AnnotatedMethod.callOnWith`)
