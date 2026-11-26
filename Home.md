@@ -1251,3 +1251,5 @@ fraction and long-name loops
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6499 -- `@JsonSetter(contentNulls)` on `Map.Entry` property not applied to entry value, but propagates into nested container value
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/792 -- Honor `StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` for CSV, YAML, TOML locations
     * Merged https://github.com/FasterXML/jackson-dataformat-xml/pull/938 -- Honor `StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` for XML locations
+* 2026-11-26 (thu)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1839 -- Skip Objects in excluded Array elements in FilteringGeneratorDelegate
