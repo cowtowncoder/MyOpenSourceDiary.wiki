@@ -1259,3 +1259,4 @@ fraction and long-name loops
 * 2026-11-28 (sat): Merged https://github.com/FasterXML/jackson-dataformats-text/pull/794 -- backport of TOML fix from earlier
 * 2026-11-29 (sun)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6482 -- Avoid re-buffering content read from `TokenBuffer` into another `TokenBuffer` [GHSA-wvjw-39xc-4jxc]
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6509 -- additional tests wrt [#6482] ^^^
