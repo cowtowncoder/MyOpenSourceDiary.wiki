@@ -1259,6 +1259,7 @@ fraction and long-name loops
 * 2026-11-28 (sat): Merged https://github.com/FasterXML/jackson-dataformats-text/pull/794 -- backport of TOML fix from earlier
 * 2026-11-29 (sun)
     * Merged https://github.com/FasterXML/jackson/pull/381 -- Add reusable CLA nudge workflow
+    * Merged https://github.com/FasterXML/jackson-core/pull/1841 -- BinaryNameMatcher, improved hashing
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1844 -- Reduce initial buffer allocation for small Base64 inputs
     * Merged https://github.com/FasterXML/jackson-core/pull/1846 -- `FilteringParserDelegate` drops property name with `INCLUDE_NON_NULL`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6482 -- Avoid re-buffering content read from `TokenBuffer` into another `TokenBuffer` [GHSA-wvjw-39xc-4jxc]
