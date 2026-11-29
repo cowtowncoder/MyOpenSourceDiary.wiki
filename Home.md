@@ -1260,6 +1260,7 @@ fraction and long-name loops
 * 2026-11-29 (sun)
     * Merged https://github.com/FasterXML/jackson/pull/381 -- Add reusable CLA nudge workflow
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1844 -- Reduce initial buffer allocation for small Base64 inputs
+    * Merged https://github.com/FasterXML/jackson-core/pull/1846 -- `FilteringParserDelegate` drops property name with `INCLUDE_NON_NULL`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6482 -- Avoid re-buffering content read from `TokenBuffer` into another `TokenBuffer` [GHSA-wvjw-39xc-4jxc]
     * Merged https://github.com/FasterXML/jackson-databind/pull/6509 -- additional tests wrt [#6482] ^^^
     * Merged fix for https://github.com/FasterXML/jackson-jr/issues/229 -- `JSON.beanFrom(Map.class, ...)` fails with `IndexOutOfBoundsException`
