@@ -1256,3 +1256,5 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-core/pull/1839 -- Skip Objects in excluded Array elements in FilteringGeneratorDelegate
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6484 -- `configureForJackson2()` is missing `MapperFeature.DEFAULT_VIEW_INCLUSION` setting
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/793 -- CSV tests, error message improvements
+* 2026-11-28 (sat)
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/794 -- backport of TOML fix from earlier
