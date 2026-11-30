@@ -1266,4 +1266,5 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-core/pull/1846 -- `FilteringParserDelegate` drops property name with `INCLUDE_NON_NULL`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6482 -- Avoid re-buffering content read from `TokenBuffer` into another `TokenBuffer` [GHSA-wvjw-39xc-4jxc]
     * Merged https://github.com/FasterXML/jackson-databind/pull/6509 -- additional tests wrt [#6482] ^^^
+    * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/343 -- Avro "single-object encoding" decoding fail
     * Merged fix for https://github.com/FasterXML/jackson-jr/issues/229 -- `JSON.beanFrom(Map.class, ...)` fails with `IndexOutOfBoundsException`
