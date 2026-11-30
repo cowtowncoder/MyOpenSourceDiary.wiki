@@ -1260,6 +1260,7 @@ fraction and long-name loops
 * 2026-11-29 (sun)
     * Merged https://github.com/FasterXML/jackson/pull/381 -- Add reusable CLA nudge workflow
     * Fixed https://github.com/FasterXML/jackson-core/issues/1761 -- `UTF8DataInputJsonParser` reports end-of-input as `JacksonIOException` instead of `UnexpectedEndOfInputException`
+    * Merged https://github.com/FasterXML/jackson-core/pull/1840 -- Improve `ByteQuadsCanonicalizer` hash mixing for long property names [GHSA-qfgh-52x5-cx93]
     * Merged https://github.com/FasterXML/jackson-core/pull/1841 -- BinaryNameMatcher, improved hashing
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1844 -- Reduce initial buffer allocation for small Base64 inputs
     * Merged https://github.com/FasterXML/jackson-core/pull/1846 -- `FilteringParserDelegate` drops property name with `INCLUDE_NON_NULL`
