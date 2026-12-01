@@ -1268,3 +1268,5 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-databind/pull/6509 -- additional tests wrt [#6482] ^^^
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-binary/issues/343 -- Avro "single-object encoding" decoding fail
     * Merged fix for https://github.com/FasterXML/jackson-jr/issues/229 -- `JSON.beanFrom(Map.class, ...)` fails with `IndexOutOfBoundsException`
+* 2026-11-30 (mon)
+    * Merged https://github.com/FasterXML/oss-parent/pull/273 -- animal-sniffer bump
