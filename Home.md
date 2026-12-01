@@ -1271,4 +1271,5 @@ fraction and long-name loops
 * 2026-11-30 (mon)
     * Merged https://github.com/FasterXML/jackson-databind/pull/6513/ -- Javadoc fixes on creator visibility
     * Merged fix for https://github.com/FasterXML/jackson-jr/issues/226 -- Reading `List<int[]>` or `int[][]` fails on `null` elements, misleading error for scalar elements
+    * Merged https://github.com/FasterXML/jackson-jr/pull/237 -- Number accessors, nulls
     * Merged https://github.com/FasterXML/oss-parent/pull/273 -- animal-sniffer bump
