@@ -1273,3 +1273,9 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-jr/issues/226 -- Reading `List<int[]>` or `int[][]` fails on `null` elements, misleading error for scalar elements
     * Merged https://github.com/FasterXML/jackson-jr/pull/237 -- Number accessors, nulls
     * Merged https://github.com/FasterXML/oss-parent/pull/273 -- animal-sniffer bump
+
+### December
+
+* 2026-12-01 (tue)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1851 -- `BinaryNameMatcher` unification
+
