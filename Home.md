@@ -1277,6 +1277,7 @@ fraction and long-name loops
 ### December
 
 * 2026-12-01 (tue)
+    * Merged https://github.com/FasterXML/jackson-annotations/pull/371 -- Javadoc fix
     * Merged https://github.com/FasterXML/jackson-core/pull/1851 -- `BinaryNameMatcher` unification
     * Merged https://github.com/FasterXML/jackson-databind/pull/6515 -- SOE for deep `JsonNode.at()`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6517 -- `@JsonFormat` on `@JsonValue` accessor ignored when accessor has explicit serializer (`@JsonSerialize(using=...)`)
