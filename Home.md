@@ -1279,3 +1279,4 @@ fraction and long-name loops
 * 2026-12-01 (tue)
     * Merged https://github.com/FasterXML/jackson-core/pull/1851 -- `BinaryNameMatcher` unification
     * Merged https://github.com/FasterXML/jackson-databind/pull/6515 -- SOE for deep `JsonNode.at()`
+    * Merged https://github.com/FasterXML/jackson-databind/issues/6519 -- Fix to `@JsonValue`, accessors
