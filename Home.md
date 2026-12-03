@@ -1283,4 +1283,5 @@ fraction and long-name loops
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6517 -- `@JsonFormat` on `@JsonValue` accessor ignored when accessor has explicit serializer (`@JsonSerialize(using=...)`)
     * Merged https://github.com/FasterXML/jackson-databind/issues/6519 -- Fix to `@JsonValue`, accessors
 * 2026-12-02 (wed)
-    * Merge fix for https://github.com/FasterXML/jackson-core/issues/1849-- Non-blocking parser rejects keyword literal immediately followed by `[` or `{`
+    * Merged fix for https://github.com/FasterXML/jackson-core/issues/1849-- Non-blocking parser rejects keyword literal immediately followed by `[` or `{`
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6260 -- Support `@JsonView` for `@JsonAnySetter` deserialization
