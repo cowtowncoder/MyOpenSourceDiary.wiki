@@ -1289,3 +1289,4 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6520 -- `SequenceWriter.close()` skips closing its owned generator if `writeEndArray()` fails
     * Merged https://github.com/FasterXML/jackson-databind/pull/6526 -- UUID deser perf improvement
     * Merged https://github.com/FasterXML/jackson-databind/pull/6527 -- java.util.Date etc perf improvements
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6529 -- `List<String>` silently flattens nested arrays
