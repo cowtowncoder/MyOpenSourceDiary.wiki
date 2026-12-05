@@ -1285,3 +1285,5 @@ fraction and long-name loops
 * 2026-12-02 (wed)
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1849-- Non-blocking parser rejects keyword literal immediately followed by `[` or `{`
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6260 -- Support `@JsonView` for `@JsonAnySetter` deserialization
+* 2026-12-05 (sat)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6526 -- UUID deser perf improvement
