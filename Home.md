@@ -1287,6 +1287,7 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6260 -- Support `@JsonView` for `@JsonAnySetter` deserialization
 * 2026-12-05 (sat)
     * Merged https://github.com/FasterXML/jackson-core/pull/1857 -- XJB fast-float writing optimizations
+    * Merged fix for https://github.com/FasterXML/jackson-core/issues/1861 -- Non-blocking parser returns NOT_AVAILABLE after endOfInput() for content ending mid-token
     * Merged https://github.com/FasterXML/jackson-core/pull/1862 -- Optional RS skipping fixes
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6520 -- `SequenceWriter.close()` skips closing its owned generator if `writeEndArray()` fails
     * Merged https://github.com/FasterXML/jackson-databind/pull/6526 -- UUID deser perf improvement
