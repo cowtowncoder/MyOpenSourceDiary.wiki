@@ -1298,3 +1298,4 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-databind/pull/6541 -- Add `PolymorphicTypeValidator.isKnownSafeType()` and `BasicPolymorphicTypeValidator.Builder.allowIfSubTypeIsKnownSafe()`
     * Merged https://github.com/FasterXML/jackson-databind/pull/6545 -- Add `PolymorphicTypeValidator.isKnownSafeType()`, `BasicPolymorphicTypeValidator.Builder.allowIfSubTypeIsKnownSafe()`; make `DefaultBaseTypeLimitingValidator.UnsafeBaseTypes` public
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/920 -- Avro schema type ids can make `AvroMapper` instantiate any class on classpath for "untyped" (`java.lang.Object`) values
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/922 -- Dup Avro Type id calls
