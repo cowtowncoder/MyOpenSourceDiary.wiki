@@ -1293,3 +1293,5 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-databind/pull/6526 -- UUID deser perf improvement
     * Merged https://github.com/FasterXML/jackson-databind/pull/6527 -- java.util.Date etc perf improvements
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6529 -- `List<String>` silently flattens nested arrays
+* 2026-12-06 (sun)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6540 -- Make `DefaultBaseTypeLimitingValidator.UnsafeBaseTypes` public (was private)
