@@ -1296,4 +1296,4 @@ fraction and long-name loops
 * 2026-12-06 (sun): Merged https://github.com/FasterXML/jackson-databind/pull/6540 -- Make `DefaultBaseTypeLimitingValidator.UnsafeBaseTypes` public (was private)
 * 2026-12-07 (mon)
     * Merged https://github.com/FasterXML/jackson-databind/pull/6541 -- Add `PolymorphicTypeValidator.isKnownSafeType()` and `BasicPolymorphicTypeValidator.Builder.allowIfSubTypeIsKnownSafe()`
-
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/920 -- Avro schema type ids can make `AvroMapper` instantiate any class on classpath for "untyped" (`java.lang.Object`) values
