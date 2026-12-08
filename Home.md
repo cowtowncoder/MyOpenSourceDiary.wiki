@@ -1299,5 +1299,6 @@ fraction and long-name loops
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6542 -- ThrowableDeserializer dropping properties
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6544 -- Make `BasicPolymorphicTypeValidator` serializable with all default matchers
     * Merged https://github.com/FasterXML/jackson-databind/pull/6545 -- Add `PolymorphicTypeValidator.isKnownSafeType()`, `BasicPolymorphicTypeValidator.Builder.allowIfSubTypeIsKnownSafe()`; make `DefaultBaseTypeLimitingValidator.UnsafeBaseTypes` public
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/6553 -- Mapper, propertyNameLocale
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/920 -- Avro schema type ids can make `AvroMapper` instantiate any class on classpath for "untyped" (`java.lang.Object`) values
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/922 -- Dup Avro Type id calls
