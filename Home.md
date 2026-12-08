@@ -1295,6 +1295,7 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6529 -- `List<String>` silently flattens nested arrays
 * 2026-12-06 (sun): Merged https://github.com/FasterXML/jackson-databind/pull/6540 -- Make `DefaultBaseTypeLimitingValidator.UnsafeBaseTypes` public (was private)
 * 2026-12-07 (mon)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/6247 -- `ACCEPT_CASE_INSENSITIVE_PROPERTIES` not applied to `@JsonUnwrapped` properties
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6537 -- `StackOverflowError` during `createContextual` for cyclic `@JsonValue` types
     * Merged https://github.com/FasterXML/jackson-databind/pull/6541 -- Add `PolymorphicTypeValidator.isKnownSafeType()` and `BasicPolymorphicTypeValidator.Builder.allowIfSubTypeIsKnownSafe()`
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6542 -- ThrowableDeserializer dropping properties
