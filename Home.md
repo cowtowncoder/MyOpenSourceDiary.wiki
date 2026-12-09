@@ -1306,6 +1306,7 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/922 -- Dup Avro Type id calls
 * 2026-12-08 (tue)
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1866 -- Non-blocking `nextNameMatch()` returns `MATCH_END_OBJECT` on `NOT_AVAILABLE` after nested Object end
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6555 -- Prefer more specific return type in `AnnotatedMethodCollector`
     * Fixed https://github.com/FasterXML/jackson-databind/pull/6557 -- Speed up databind unit tests
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/923 -- Non-blocking `nextNameMatch()` returns `MATCH_END_OBJECT` on `NOT_AVAILABLE` after nested Object end
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/925 -- Speed up binary-formats test suite
