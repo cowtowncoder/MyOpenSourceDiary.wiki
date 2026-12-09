@@ -1304,3 +1304,5 @@ fraction and long-name loops
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6553 -- Mapper, propertyNameLocale
     * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/920 -- Avro schema type ids can make `AvroMapper` instantiate any class on classpath for "untyped" (`java.lang.Object`) values
     * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/922 -- Dup Avro Type id calls
+* 2026-12-08 (tue)
+    * Merged fix for https://github.com/FasterXML/jackson-core/issues/1866 -- Non-blocking `nextNameMatch()` returns `MATCH_END_OBJECT` on `NOT_AVAILABLE` after nested Object end
