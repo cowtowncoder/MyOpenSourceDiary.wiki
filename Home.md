@@ -1307,5 +1307,8 @@ fraction and long-name loops
 * 2026-12-08 (tue)
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1866 -- Non-blocking `nextNameMatch()` returns `MATCH_END_OBJECT` on `NOT_AVAILABLE` after nested Object end
     * Fixed https://github.com/FasterXML/jackson-databind/pull/6557 -- Speed up databind unit tests
-    * Fix https://github.com/FasterXML/jackson-dataformats-binary/issues/923 -- Non-blocking `nextNameMatch()` returns `MATCH_END_OBJECT` on `NOT_AVAILABLE` after nested Object end
-    * Fix https://github.com/FasterXML/jackson-dataformats-binary/pull/925 -- Speed up binary-formats test suite
+    * Fixed https://github.com/FasterXML/jackson-dataformats-binary/issues/923 -- Non-blocking `nextNameMatch()` returns `MATCH_END_OBJECT` on `NOT_AVAILABLE` after nested Object end
+    * Merged https://github.com/FasterXML/jackson-dataformats-binary/pull/925 -- Speed up binary-formats test suite
+    * Merged https://github.com/FasterXML/jackson-jaxrs-providers/pull/241 -- Speed up CI/test suite
+    * Merged https://github.com/FasterXML/jackson-modules-base/pull/385 -- Speed up CI/test suite
+
