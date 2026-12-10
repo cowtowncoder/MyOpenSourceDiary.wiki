@@ -1315,6 +1315,7 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-modules-base/pull/385 -- Speed up CI/test suite
 * 2026-12-09 (wed)
     * Merged https://github.com/FasterXML/jackson-core/pull/1865 -- `JsonGeneratorDelegate.setCharacterEscapes()`
+    * Fixed https://github.com/FasterXML/jackson-core/issues/1867 -- More `JsonGeneratorDelegate` delegation coverage
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/795 -- CSV Max Columns config option
     * https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/90 -- Further CI speed up w/ caching changes
         * and many more in this area
