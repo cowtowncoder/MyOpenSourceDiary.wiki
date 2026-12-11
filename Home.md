@@ -1320,3 +1320,7 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/795 -- CSV Max Columns config option
     * https://github.com/FasterXML/jackson-jakarta-rs-providers/pull/90 -- Further CI speed up w/ caching changes
         * and many more in this area
+* 2026-12-10 (thu): TONS of CI, Unit test improvement PRs; not listed here
+* 2026-12-11 (fri)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1905 -- Stale `currentToken()` in `FilteringParserDelegate` for empty Array/Object
+
