@@ -1324,4 +1324,5 @@ fraction and long-name loops
 * 2026-12-11 (fri)
     * MANY more `jackson-databind` unit test refactoring prs
     * Merged https://github.com/FasterXML/jackson-core/pull/1905 -- Stale `currentToken()` in `FilteringParserDelegate` for empty Array/Object
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6563 -- Fix for GHSA for `Id.DEDUCTION`, Type Id in JSON Array
 
