@@ -1322,5 +1322,6 @@ fraction and long-name loops
         * and many more in this area
 * 2026-12-10 (thu): TONS of CI, Unit test improvement PRs; not listed here
 * 2026-12-11 (fri)
+    * MANY more `jackson-databind` unit test refactoring prs
     * Merged https://github.com/FasterXML/jackson-core/pull/1905 -- Stale `currentToken()` in `FilteringParserDelegate` for empty Array/Object
 
