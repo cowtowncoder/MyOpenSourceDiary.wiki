@@ -1322,7 +1322,8 @@ fraction and long-name loops
         * and many more in this area
 * 2026-12-10 (thu): TONS of CI, Unit test improvement PRs; not listed here
 * 2026-12-11 (fri)
-    * MANY more `jackson-databind` unit test refactoring prs
+    * MANY more `jackson-databind` unit test and CI refactoring prs
     * Merged https://github.com/FasterXML/jackson-core/pull/1905 -- Stale `currentToken()` in `FilteringParserDelegate` for empty Array/Object
-    * Merged https://github.com/FasterXML/jackson-databind/pull/6563 -- Fix for GHSA for `Id.DEDUCTION`, Type Id in JSON Array
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6563 -- Fix for GHSA/CVE for `Id.DEDUCTION`, Type Id in JSON Array
+    * Merged fix for https://github.com/FasterXML/jackson-modules-base/issues/390 -- Property inlined as scalar when its serializer or deserializer is the stock one of a different scalar type
 
