@@ -1326,4 +1326,10 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-core/pull/1905 -- Stale `currentToken()` in `FilteringParserDelegate` for empty Array/Object
     * Merged https://github.com/FasterXML/jackson-databind/pull/6563 -- Fix for GHSA/CVE for `Id.DEDUCTION`, Type Id in JSON Array
     * Merged fix for https://github.com/FasterXML/jackson-modules-base/issues/390 -- Property inlined as scalar when its serializer or deserializer is the stock one of a different scalar type
-
+* 2026-12-12 (sat)
+    * Released https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.18.13
+    * Released https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.21.10
+    * Released https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.23.1
+* 2026-12-13 (sun)
+    * Released https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.1.10
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6643 -- `BeanPropertyWriter` accessors
