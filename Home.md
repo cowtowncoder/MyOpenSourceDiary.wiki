@@ -1335,6 +1335,7 @@ fraction and long-name loops
     * Released https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.3.1
     * Merged https://github.com/FasterXML/jackson-databind/pull/6643 -- `BeanPropertyWriter` accessors
 * 2026-12-14 (mon)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1916 -- Javadoc improvement for maxNestingDepth, streamRead/WriteConstraints
     * Merged https://github.com/FasterXML/jackson-databind/pull/6644 -- Reduce Stack Frames by databind recursion
     * Merged https://github.com/FasterXML/jackson-databind/pull/6645 -- Reduce Stack Frames by databind recursion
     * Merged https://github.com/FasterXML/jackson-databind/pull/6646 -- Reduce Stack Frames by databind recursion
