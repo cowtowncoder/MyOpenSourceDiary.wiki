@@ -1332,4 +1332,9 @@ fraction and long-name loops
     * Released https://github.com/FasterXML/jackson/wiki/Jackson-Release-2.23.1
 * 2026-12-13 (sun)
     * Released https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.1.10
+    * Released https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.3.1
     * Merged https://github.com/FasterXML/jackson-databind/pull/6643 -- `BeanPropertyWriter` accessors
+* 2026-12-14 (mon)
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6644 -- Reduce Stack Frames by databind recursion
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6645 -- Reduce Stack Frames by databind recursion
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6646 -- Reduce Stack Frames by databind recursion
