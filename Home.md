@@ -1342,3 +1342,4 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-databind/pull/6645 -- Reduce Stack Frames by databind recursion
     * Merged https://github.com/FasterXML/jackson-databind/pull/6646 -- Reduce Stack Frames by databind recursion
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/814 -- CSV, context closing
+    * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/820 -- CsvParser.close(), isClosed() fix
