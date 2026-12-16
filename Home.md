@@ -1349,4 +1349,5 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6632 -- Double/Float to Int/Long failing in edges
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6652 -- Integral input uses the delegating creator even when a `long` creator exists
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6654 -- ClassUtil.getRootCause(), cycles
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6656 -- TypedName, hashCode()
     * Merged https://github.com/FasterXML/jackson-databind/pull/6677 -- TokenBuffer, Float/Long edge cases
