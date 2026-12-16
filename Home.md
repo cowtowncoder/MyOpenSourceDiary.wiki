@@ -1344,4 +1344,5 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/814 -- CSV, context closing
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/820 -- CsvParser.close(), isClosed() fix
 * 2026-12-15 (tue)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6558 -- Inconsistent `get{Byte,Short,Int,Long,BigInteger}Value()` behavior on fractional `VALUE_NUMBER_FLOAT` between `TreeTraversingParser`, other `JsonParser` implementations, and `JsonParser` Javadoc
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6632 -- Double/Float to Int/Long failing in edges
