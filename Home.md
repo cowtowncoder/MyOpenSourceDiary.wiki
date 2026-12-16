@@ -1348,3 +1348,4 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6558 -- Inconsistent `get{Byte,Short,Int,Long,BigInteger}Value()` behavior on fractional `VALUE_NUMBER_FLOAT` between `TreeTraversingParser`, other `JsonParser` implementations, and `JsonParser` Javadoc
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6632 -- Double/Float to Int/Long failing in edges
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6652 -- Integral input uses the delegating creator even when a `long` creator exists
+    * Merged https://github.com/FasterXML/jackson-databind/pull/6677 -- TokenBuffer, Float/Long edge cases
