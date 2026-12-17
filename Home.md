@@ -1352,4 +1352,5 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6656 -- NamedType, hashCode()
     * Merged https://github.com/FasterXML/jackson-databind/pull/6677 -- TokenBuffer, Float/Long edge cases
 * 2026-12-16 (wed)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6516 -- speed up `java.time` reading/writing
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6655 -- TokenBuffer.writeBinary() bounds checks
