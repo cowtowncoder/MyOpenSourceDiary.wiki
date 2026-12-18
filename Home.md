@@ -1356,5 +1356,6 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6655 -- TokenBuffer.writeBinary() bounds checks
 * 2026-12-17 (thu)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6493 -- `FloatNode.canConvertToExactIntegral()` returns `false` for integral values outside of `int` range
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6534 -- `DateTimeFeature.WRITE_UTC_AS_OFFSET` is ignored by `DateTimeSerializerBase.createContextual` when `@JsonFormat(shape = STRING)` / `locale` / `timezone` is set
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6648 -- `RawValue` wrapping a `String` writes nothing under polymorphic typing, producing invalid JSON
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6650 -- `LocalDateTime` array with a negative fraction wraps to a large positive nanosecond value
