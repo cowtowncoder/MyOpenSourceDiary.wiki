@@ -1363,3 +1363,5 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6651 -- Merging duplicate properties into a `List` loses an earlier `null` value (`UntypedObjectDeserializerNR`)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6653 -- `ORDER_MAP_ENTRIES_BY_KEYS` fails with NPE for a `null` key in a non-`HashMap` map
     * Merged https://github.com/FasterXML/jackson-databind/pull/6682 -- Apply type ids, filters and inclusion to `null`-keyed Map entry with `ORDER_MAP_ENTRIES_BY_KEYS`
+* 2026-12-18 (fri)
+    * Merged https://github.com/FasterXML/jackson-annotations/pull/378 -- Add `JsonFormat.Feature.FAIL_ON_DUPLICATE_SET_ELEMENTS`
