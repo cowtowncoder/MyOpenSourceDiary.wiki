@@ -1354,3 +1354,5 @@ fraction and long-name loops
 * 2026-12-16 (wed)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6516 -- speed up `java.time` reading/writing
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6655 -- TokenBuffer.writeBinary() bounds checks
+* 2026-12-17 (thu)
+    * Fixed https://github.com/FasterXML/jackson-databind/issues/6493 -- `FloatNode.canConvertToExactIntegral()` returns `false` for integral values outside of `int` range
