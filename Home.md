@@ -1360,5 +1360,6 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6534 -- `DateTimeFeature.WRITE_UTC_AS_OFFSET` is ignored by `DateTimeSerializerBase.createContextual` when `@JsonFormat(shape = STRING)` / `locale` / `timezone` is set
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6648 -- `RawValue` wrapping a `String` writes nothing under polymorphic typing, producing invalid JSON
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6650 -- `LocalDateTime` array with a negative fraction wraps to a large positive nanosecond value
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6651 -- Merging duplicate properties into a `List` loses an earlier `null` value (`UntypedObjectDeserializerNR`)
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6653 -- `ORDER_MAP_ENTRIES_BY_KEYS` fails with NPE for a `null` key in a non-`HashMap` map
     * Merged https://github.com/FasterXML/jackson-databind/pull/6682 -- Apply type ids, filters and inclusion to `null`-keyed Map entry with `ORDER_MAP_ENTRIES_BY_KEYS`
