@@ -1365,3 +1365,4 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-databind/pull/6682 -- Apply type ids, filters and inclusion to `null`-keyed Map entry with `ORDER_MAP_ENTRIES_BY_KEYS`
 * 2026-12-18 (fri)
     * Merged https://github.com/FasterXML/jackson-annotations/pull/378 -- Add `JsonFormat.Feature.FAIL_ON_DUPLICATE_SET_ELEMENTS`
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6177 -- Add opt-in failure for duplicate elements when deserializing JSON arrays into Set types
