@@ -1356,3 +1356,4 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6655 -- TokenBuffer.writeBinary() bounds checks
 * 2026-12-17 (thu)
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6493 -- `FloatNode.canConvertToExactIntegral()` returns `false` for integral values outside of `int` range
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6650 -- `LocalDateTime` array with a negative fraction wraps to a large positive nanosecond value
