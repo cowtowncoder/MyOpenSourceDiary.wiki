@@ -1367,3 +1367,4 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-annotations/pull/378 -- Add `JsonFormat.Feature.FAIL_ON_DUPLICATE_SET_ELEMENTS`
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6177 -- Add opt-in failure for duplicate elements when deserializing JSON arrays into Set types
     * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6638 -- `Locale` deserializer does not read `Locale.toString()` form with script or extensions (`"zh_TW_#Hant"`), as written by 2.x (3.x regression)
+    * Merged fix for https://github.com/FasterXML/jackson-datatype-joda/issues/220 -- `@JsonFormat(pattern)` drops format time zone, making `DateTime`/`Instant` (de)serialization depend on JVM default zone
