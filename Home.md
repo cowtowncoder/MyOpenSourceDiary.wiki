@@ -1373,6 +1373,7 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-datatypes-collections/issues/246 -- Guava `RangeMap` cannot be deserialized as `Object` with default typing (no key deserializer for `Comparable`)
     * Merged fix for https://github.com/FasterXML/jackson-modules-base/issues/412 -- Blackbird, multiple absent-value reads
 * 2026-12-19 (sat)
+    * Merged fix for https://github.com/FasterXML/jackson-databind/issues/6201 -- `@JacksonInject(useInput = OptBoolean.FALSE)` ignored for Field and Setter properties
     * Fixed https://github.com/FasterXML/jackson-databind/issues/6695 -- Simplify/unify @JacksonInject/props handling
     * Merged https://github.com/FasterXML/jackson-databind/pull/6698 -- `AnnotatedClass`, fields caching
     * Merged fix for https://github.com/FasterXML/jackson-datatype-joda/issues/223 -- `@JsonFormat(locale)` equal to JVM default locale is not treated as explicit, gets replaced by context locale
