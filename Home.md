@@ -1378,3 +1378,5 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-databind/pull/6698 -- `AnnotatedClass`, fields caching
     * Merged https://github.com/FasterXML/jackson-databind/pull/6702 -- Inject value for Field/Setter with `@JacksonInject(useInput=TRUE)` if no input; use property definition for Creator injection
     * Merged fix for https://github.com/FasterXML/jackson-datatype-joda/issues/223 -- `@JsonFormat(locale)` equal to JVM default locale is not treated as explicit, gets replaced by context locale
+* 2026-12-20 (sun)
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/778 -- CSV, comment encoding
