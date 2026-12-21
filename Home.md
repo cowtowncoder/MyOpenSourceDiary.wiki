@@ -1381,4 +1381,5 @@ fraction and long-name loops
 * 2026-12-20 (sun)
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/778 -- CSV, comment encoding
     * Merged https://github.com/FasterXML/jackson-dataformats-text/issues/798 -- `JavaPropsGenerator` does not escape path separator in property names, so output with `pathSeparatorEscapeChar` does not read back
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/813 -- `JPropPathSplitter`: honor schema prefix for all splitter types
     * Merged fix for https://github.com/FasterXML/jackson-dataformats-text/issues/823 -- Duplicate CSV header columns not detected when `CASE_INSENSITIVE_HEADERS` resolves them to the same schema column
