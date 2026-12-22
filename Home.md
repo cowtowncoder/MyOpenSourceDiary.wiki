@@ -1386,3 +1386,4 @@ fraction and long-name loops
 * 2026-12-21 (mon)
     * Merged https://github.com/FasterXML/jackson-core/pull/1931 -- Enforce `maxDocumentLength` on every byte read for `DataInput` parser
     * Merged https://github.com/FasterXML/jackson-core/pull/1933 -- Remove Boost LICENSE note for FastDoubleParser
+    * Merged fix for https://github.com/FasterXML/jackson-core/issues/1934 -- `JsonParser.getDecimalValue()` fails for hex integer after `getDoubleValue()`/`getFloatValue()`
