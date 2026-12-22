@@ -1389,4 +1389,5 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/jackson-core/issues/1934 -- `JsonParser.getDecimalValue()` fails for hex integer after `getDoubleValue()`/`getFloatValue()`
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/828 -- Properties/TOML, generator.writeNumber(String), escaping
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/829 -- `YAMLAnchorReplayingParser` resolves aliases against anchors of earlier documents
+    * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/833 -- Limit total events replayed for aliases in `YAMLAnchorReplayingParser` [GHSA-69r6-pqjf-63xx]
     * Merged https://github.com/FasterXML/jackson-integration-tests/pull/57 -- Improve GradleTest caching
