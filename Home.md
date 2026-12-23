@@ -1392,3 +1392,5 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/833 -- Limit total events replayed for aliases in `YAMLAnchorReplayingParser` [GHSA-69r6-pqjf-63xx]
     * Merged https://github.com/FasterXML/jackson-dataformats-text/pull/834 -- Make `YAMLAnchorReplayingParser` limits configurable
     * Merged https://github.com/FasterXML/jackson-integration-tests/pull/57 -- Improve GradleTest caching
+* 2026-12-22 (tue)
+    * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/836 -- `YAMLFactory` constructed with builder is not JDK serializable (since 3.2)
