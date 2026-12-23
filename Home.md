@@ -1403,6 +1403,7 @@ fraction and long-name loops
     * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/225 -- Reject empty Map key instead of deserializing it as a null key
     * Merged fix for https://github.com/cowtowncoder/java-uuid-generator/issues/149 -- EthernetAddress(long) retains bits outside the documented address range
     * Merged https://github.com/cowtowncoder/java-uuid-generator/pull/153 -- Seed clock sequence and Jug dummy node id from SecureRandom
+    * Merged https://github.com/cowtowncoder/java-uuid-generator/pull/154 -- Reduced random-ness due to indexing bug
     * Merged https://github.com/cowtowncoder/java-uuid-generator/pull/155 -- Reject trailing groups in EthernetAddress string parsing
     * Fixed https://github.com/cowtowncoder/java-uuid-generator/pull/157 -- CodeCoverage diffs for prs
     * Fixed https://github.com/cowtowncoder/java-uuid-generator/pull/158 -- Fragile CI wrt Maven
