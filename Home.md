@@ -1399,4 +1399,5 @@ fraction and long-name loops
     * Fixed https://github.com/FasterXML/jackson-databind/pull/6712 -- StdDeserializer etc refactoring
     * Fixed https://github.com/FasterXML/jackson-databind/pull/6713 -- Reuse `StdSerializer` helper methods from sub-classes; unify content inclusion handling
     * Fixed https://github.com/FasterXML/jackson-databind/pull/6714 -- NON_ABSENT handling
+    * Fixed https://github.com/FasterXML/jackson-databind/pull/6715 -- Fix serialization of `EnumSet` with unknown element type, content inclusion `NON_DEFAULT`
     * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/225 -- Reject empty Map key instead of deserializing it as a null key
