@@ -1395,3 +1395,5 @@ fraction and long-name loops
 * 2026-12-22 (tue)
     * Merged https://github.com/FasterXML/jackson-annotations/pull/380 -- Make `ObjectIdGenerator.IdKey` implement `Comparable`
     * Fixed https://github.com/FasterXML/jackson-dataformats-text/issues/836 -- `YAMLFactory` constructed with builder is not JDK serializable (since 3.2)
+* 2026-12-23 (wed)
+    * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/225 -- Reject empty Map key instead of deserializing it as a null key
