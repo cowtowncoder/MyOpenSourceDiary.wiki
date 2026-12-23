@@ -1407,4 +1407,4 @@ fraction and long-name loops
     * Merged https://github.com/cowtowncoder/java-uuid-generator/pull/155 -- Reject trailing groups in EthernetAddress string parsing
     * Fixed https://github.com/cowtowncoder/java-uuid-generator/pull/157 -- CodeCoverage diffs for prs
     * Fixed https://github.com/cowtowncoder/java-uuid-generator/pull/158 -- Fragile CI wrt Maven
-    * Merged fix for github.com/FasterXML/woodstox/issues/344 -- Avoid double copy of attribute values and namespace URIs in `AttributeCollector`
+    * Merged fix for https://github.com/FasterXML/woodstox/issues/344 -- Avoid double copy of attribute values and namespace URIs in `AttributeCollector`
