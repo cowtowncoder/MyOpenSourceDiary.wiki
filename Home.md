@@ -1401,3 +1401,9 @@ fraction and long-name loops
     * Fixed https://github.com/FasterXML/jackson-databind/pull/6714 -- NON_ABSENT handling
     * Fixed https://github.com/FasterXML/jackson-databind/pull/6715 -- Fix serialization of `EnumSet` with unknown element type, content inclusion `NON_DEFAULT`
     * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/225 -- Reject empty Map key instead of deserializing it as a null key
+    * Merged fix for https://github.com/cowtowncoder/java-uuid-generator/issues/149 -- EthernetAddress(long) retains bits outside the documented address range
+    * Merged https://github.com/cowtowncoder/java-uuid-generator/pull/153 -- Seed clock sequence and Jug dummy node id from SecureRandom
+    * Merged https://github.com/cowtowncoder/java-uuid-generator/pull/155 -- Reject trailing groups in EthernetAddress string parsing
+    * Fixed https://github.com/cowtowncoder/java-uuid-generator/pull/157 -- CodeCoverage diffs for prs
+    * Fixed https://github.com/cowtowncoder/java-uuid-generator/pull/158 -- Fragile CI wrt Maven
+    * Merged fix for github.com/FasterXML/woodstox/issues/344 -- Avoid double copy of attribute values and namespace URIs in `AttributeCollector`
