@@ -1400,6 +1400,7 @@ fraction and long-name loops
     * Fixed https://github.com/FasterXML/jackson-databind/pull/6713 -- Reuse `StdSerializer` helper methods from sub-classes; unify content inclusion handling
     * Fixed https://github.com/FasterXML/jackson-databind/pull/6714 -- NON_ABSENT handling
     * Fixed https://github.com/FasterXML/jackson-databind/pull/6715 -- Fix serialization of `EnumSet` with unknown element type, content inclusion `NON_DEFAULT`
+    * Fixed https://github.com/FasterXML/jackson-databind/pull/6716 -- `InetAddress`, `@JsonFormat(shape=NUMBER)` Javadoc, tests
     * Merged https://github.com/FasterXML/jackson-datatype-joda/pull/225 -- Reject empty Map key instead of deserializing it as a null key
     * Merged fix for https://github.com/cowtowncoder/java-uuid-generator/issues/149 -- EthernetAddress(long) retains bits outside the documented address range
     * Merged https://github.com/cowtowncoder/java-uuid-generator/pull/153 -- Seed clock sequence and Jug dummy node id from SecureRandom
