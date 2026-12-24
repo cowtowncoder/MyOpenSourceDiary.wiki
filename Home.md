@@ -1410,4 +1410,5 @@ fraction and long-name loops
     * Fixed https://github.com/cowtowncoder/java-uuid-generator/pull/157 -- CodeCoverage diffs for prs
     * Fixed https://github.com/cowtowncoder/java-uuid-generator/pull/158 -- Fragile CI wrt Maven
     * Merged fix for https://github.com/FasterXML/woodstox/issues/313 -- Improve performance of `BasicStreamReader.readTextSecondary()` by using bulk-copy
+    * Merged fix for https://github.com/FasterXML/woodstox/issues/339 -- Performance: add fast path to `BasicStreamReader.readEndElem()`
     * Merged fix for https://github.com/FasterXML/woodstox/issues/344 -- Avoid double copy of attribute values and namespace URIs in `AttributeCollector`
