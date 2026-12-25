@@ -1415,3 +1415,4 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/woodstox/issues/344 -- Avoid double copy of attribute values and namespace URIs in `AttributeCollector`
 * 2026-12-24 (thu)
     * Merged https://github.com/FasterXML/jackson-core/pull/1936 -- Improve `ByteQuadsCanonicalizer` hash mixing for 2-quad property names
+    * Merged https://github.com/FasterXML/jackson-core/pull/1938 -- Improve `ByteQuadsCanonicalizer` hash mixing for names of 3 or more quads
