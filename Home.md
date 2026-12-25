@@ -1413,3 +1413,5 @@ fraction and long-name loops
     * Merged fix for https://github.com/FasterXML/woodstox/issues/313 -- Improve performance of `BasicStreamReader.readTextSecondary()` by using bulk-copy
     * Merged fix for https://github.com/FasterXML/woodstox/issues/339 -- Performance: add fast path to `BasicStreamReader.readEndElem()`
     * Merged fix for https://github.com/FasterXML/woodstox/issues/344 -- Avoid double copy of attribute values and namespace URIs in `AttributeCollector`
+* 2026-12-24 (thu)
+    * Merged https://github.com/FasterXML/jackson-core/pull/1936 -- Improve `ByteQuadsCanonicalizer` hash mixing for 2-quad property names
